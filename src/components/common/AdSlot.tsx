@@ -39,8 +39,11 @@ export function AdSlot({
   const { t } = useTranslation();
   const pushedRef = useRef(false);
 
-  const clientId = (import.meta.env.VITE_ADSENSE_CLIENT ?? '').trim();
-  const enabled = import.meta.env.VITE_ADSENSE_ENABLED === 'true';
+  const rawClient = (import.meta.env.VITE_ADSENSE_CLIENT ?? '').trim();
+  const clientMatch = rawClient.match(/^(?:ca-)?(pub-\d+)$/i);
+  const matchedPub = clientMatch?.[1];
+  const clientId = matchedPub ? `ca-${matchedPub.toLowerCase()}` : '';
+  const enabled = (import.meta.env.VITE_ADSENSE_ENABLED ?? '').trim() === 'true';
   const canRender =
     enabled &&
     Boolean(clientId) &&

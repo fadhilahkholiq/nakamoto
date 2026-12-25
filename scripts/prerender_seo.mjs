@@ -10,8 +10,79 @@ const CURATED_PATH = path.join(ROOT_DIR, 'public', 'curated.json');
 const PATHS_PATH = path.join(ROOT_DIR, 'public', 'paths.json');
 const ABOUT_FAQ_PATH = path.join(ROOT_DIR, 'src', 'i18n', 'aboutFaq.json');
 
+function parseEnvValue(rawValue) {
+  const trimmed = rawValue.trim();
+  if (!trimmed) {
+    return '';
+  }
+  const quote = trimmed[0];
+  if ((quote === '"' || quote === "'") && trimmed.length >= 2) {
+    const closingIdx = trimmed.indexOf(quote, 1);
+    if (closingIdx !== -1) {
+      return trimmed.slice(1, closingIdx).trim();
+    }
+  }
+  const inlineCommentIdx = trimmed.search(/\s+#/);
+  return (inlineCommentIdx === -1 ? trimmed : trimmed.slice(0, inlineCommentIdx)).trim();
+}
+
+function loadEnvFiles() {
+  // Match Vite production precedence without overwriting process.env (e.g., CI/Cloudflare).
+  const envFiles = ['.env.production.local', '.env.local', '.env.production', '.env'];
+  const initialKeys = new Set(Object.keys(process.env));
+  const resolved = {};
+
+  for (const filename of [...envFiles].reverse()) {
+    const filePath = path.join(ROOT_DIR, filename);
+    if (!fs.existsSync(filePath)) {
+      continue;
+    }
+    const content = fs.readFileSync(filePath, 'utf8').replace(/^\uFEFF/, '');
+    for (const rawLine of content.split(/\r?\n/)) {
+      const line = rawLine.trim();
+      if (!line || line.startsWith('#')) {
+        continue;
+      }
+      const match = line.match(/^(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=(.*)$/);
+      if (!match) {
+        continue;
+      }
+      const key = match[1];
+      if (!initialKeys.has(key)) {
+        resolved[key] = parseEnvValue(match[2]);
+      }
+    }
+  }
+
+  for (const [key, value] of Object.entries(resolved)) {
+    process.env[key] = value;
+  }
+}
+
+function normalizeAdSenseClient(rawValue) {
+  const cleaned = String(rawValue || '').trim();
+  if (!cleaned) {
+    return { clientId: '', pubId: '' };
+  }
+  const pubMatch = cleaned.match(/^(?:ca-)?(pub-\d+)$/i);
+  if (pubMatch) {
+    const pubId = pubMatch[1].toLowerCase();
+    return { clientId: `ca-${pubId}`, pubId };
+  }
+  const digitsMatch = cleaned.match(/^(\d{10,24})$/);
+  if (digitsMatch) {
+    const pubId = `pub-${digitsMatch[1]}`;
+    return { clientId: `ca-${pubId}`, pubId };
+  }
+  return { clientId: '', pubId: '' };
+}
+
+loadEnvFiles();
+
 const SITE_URL = (process.env.VITE_SITE_URL || 'https://nakamoto.eu.org').replace(/\/+$/, '');
-const ADSENSE_CLIENT = (process.env.VITE_ADSENSE_CLIENT || '').trim();
+const { clientId: ADSENSE_CLIENT, pubId: ADSENSE_PUB_ID } = normalizeAdSenseClient(
+  process.env.VITE_ADSENSE_CLIENT,
+);
 
 function escapeHtml(value) {
   return String(value)
@@ -1098,6 +1169,10 @@ function buildSitemapXml(entries, lastmod) {
   ].join('\n');
 }
 
+function buildAdsTxt(pubId) {
+  return `google.com, ${pubId}, DIRECT, f08c47fec0942fa0\n`;
+}
+
 function buildRobotsTxt() {
   return [
     'User-agent: *',
@@ -1860,12 +1935,15 @@ function main() {
     sitemapEntries.push({ loc: enBookUrl, idUrl: idBookUrl, enUrl: enBookUrl });
   }
 
-  // 6. Write bilingual sitemap.xml and robots.txt.
+  // 6. Write bilingual sitemap.xml, robots.txt, and ads.txt (if AdSense client ID is configured).
   writeFileEnsureDir(path.join(DIST_DIR, 'sitemap.xml'), buildSitemapXml(sitemapEntries, lastmod));
   writeFileEnsureDir(path.join(DIST_DIR, 'robots.txt'), buildRobotsTxt());
+  if (ADSENSE_PUB_ID) {
+    writeFileEnsureDir(path.join(DIST_DIR, 'ads.txt'), buildAdsTxt(ADSENSE_PUB_ID));
+  }
 
   console.log(
-    `Pre-rendered 2 homepages, 2 categories pages, ${collections.length * 2} collection pages, ${readingPaths.length * 2} path pages, 2 about pages, 6 compliance pages (privacy, disclaimer, contact), ${books.length * 2} book pages, sitemap.xml (${sitemapEntries.length} URLs), and robots.txt for ${SITE_URL}.`,
+    `Pre-rendered 2 homepages, 2 categories pages, ${collections.length * 2} collection pages, ${readingPaths.length * 2} path pages, 2 about pages, 6 compliance pages (privacy, disclaimer, contact), ${books.length * 2} book pages, sitemap.xml (${sitemapEntries.length} URLs), robots.txt${ADSENSE_PUB_ID ? `, and ads.txt (${ADSENSE_PUB_ID})` : ''} for ${SITE_URL}.`,
   );
 }
 
