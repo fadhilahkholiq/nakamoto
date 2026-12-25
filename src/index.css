@@ -1,0 +1,251 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Hub & Core Brand Colors (WCAG 2.2 AA calibrated) */
+  --color-primary: #e60023;
+  --color-on-primary: #ffffff;
+  --color-primary-pressed: #cc001f;
+  --color-ink: #000000;
+  --color-ink-soft: #211922;
+  --color-body: #33332e;
+  --color-charcoal: #262622;
+  --color-mute: #62625b;
+  --color-ash: #6c6c65;
+  --color-stone: #c8c8c1;
+  --color-hairline: #dadad3;
+  --color-hairline-soft: #e5e5e0;
+  --color-border-control: #8d8d84;
+  --color-on-secondary: #000000;
+  --color-secondary-bg: #e5e5e0;
+  --color-secondary-pressed: #c8c8c1;
+  --color-canvas: #ffffff;
+  --color-surface-soft: #fbfbf9;
+  --color-surface-card: #f6f6f3;
+  --color-surface-elevated: #ffffff;
+  --color-surface-dark: #262622;
+  --color-on-dark: #ffffff;
+  --color-on-dark-mute: rgba(255, 255, 255, 0.78);
+  --color-focus-outer: #435ee5;
+  --color-focus-inner: #ffffff;
+  --color-success-deep: #103c25;
+  --color-success-pale: #c7f0da;
+  --color-error: #9e0a0a;
+  --color-error-deep: #cc001f;
+
+  /* Reader Surface Theme Tokens (designed raised surfaces + WCAG >= 3:1 control borders) */
+  --reader-light-bg: #ffffff;
+  --reader-light-surface: #fbfbf9;
+  --reader-light-ink: #262622;
+  --reader-light-mute: #62625b;
+  --reader-light-border: #e5e5e0;
+  --reader-light-border-ui: #8d8d84;
+  --reader-light-scan-filter: none;
+
+  --reader-sepia-bg: #f6f1e7;
+  --reader-sepia-surface: #efe8da;
+  --reader-sepia-ink: #3b2f24;
+  --reader-sepia-mute: #766556;
+  --reader-sepia-border: #e3d8c5;
+  --reader-sepia-border-ui: #8c7a67;
+  --reader-sepia-scan-filter: sepia(0.28) contrast(0.96) brightness(0.97);
+
+  --reader-dark-bg: #1c1c1a;
+  --reader-dark-surface: #262623;
+  --reader-dark-ink: #e5e5e0;
+  --reader-dark-mute: #9a9a94;
+  --reader-dark-border: #3a3a35;
+  --reader-dark-border-ui: #77776e;
+  --reader-dark-scan-filter: invert(0.88) hue-rotate(180deg) contrast(0.92);
+
+  /* Annotation & Highlight Tokens */
+  --highlight-amber-light: rgba(251, 191, 36, 0.35);
+  --highlight-amber-dark: rgba(251, 191, 36, 0.28);
+  --highlight-amber-swatch: #f59e0b;
+
+  --highlight-mint-light: rgba(52, 211, 153, 0.32);
+  --highlight-mint-dark: rgba(52, 211, 153, 0.25);
+  --highlight-mint-swatch: #10b981;
+
+  --highlight-rose-light: rgba(251, 113, 133, 0.30);
+  --highlight-rose-dark: rgba(251, 113, 133, 0.25);
+  --highlight-rose-swatch: #f43f5e;
+
+  --highlight-sky-light: rgba(56, 189, 248, 0.30);
+  --highlight-sky-dark: rgba(56, 189, 248, 0.25);
+  --highlight-sky-swatch: #0ea5e9;
+
+  /* Typography */
+  --font-primary: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-reading-serif: 'Newsreader', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --text-display-xl: 56px;
+  --text-display-lg: 40px;
+  --text-heading-xl: 28px;
+  --text-heading-lg: 22px;
+  --text-heading-md: 18px;
+  --text-body-md: 16px;
+  --text-body-strong: 16px;
+  --text-body-sm: 14px;
+  --text-body-sm-strong: 14px;
+  --text-caption-md: 12px;
+  --text-button-md: 14px;
+  --text-button-sm: 12px;
+
+  /* Spacing Scale */
+  --spacing-xxs: 4px;
+  --spacing-xs: 6px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+  --spacing-xxl: 32px;
+  --spacing-section: 56px;
+
+  /* Radius Scale */
+  --radius-none: 0px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Subtle Pin Elevation (cover hover only) */
+  --shadow-pin-hover: 0 12px 28px rgba(38, 38, 34, 0.12);
+
+  /* Custom Scrollbar Tokens */
+  --scrollbar-track: transparent;
+  --scrollbar-thumb: rgba(98, 98, 91, 0.30);
+  --scrollbar-thumb-hover: rgba(38, 38, 34, 0.52);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scrollbar-thumb-hover);
+}
+
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Hide scrollbars on sleek horizontal category strips */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-primary);
+    color: var(--color-body);
+    background-color: var(--color-canvas);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled),
+  [role='tab'] {
+    cursor: pointer;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-focus-outer);
+    outline-offset: 2px;
+  }
+}
+
+/* Proofreader mark highlight for editorial Hub copy (Rule 3) */
+.susunan-proof-mark {
+  font-family: var(--font-reading-serif);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--color-primary);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Reader theme classes */
+.reader-theme-light {
+  --reader-bg: var(--reader-light-bg);
+  --reader-surface: var(--reader-light-surface);
+  --reader-ink: var(--reader-light-ink);
+  --reader-mute: var(--reader-light-mute);
+  --reader-border: var(--reader-light-border);
+  --reader-border-ui: var(--reader-light-border-ui);
+  --reader-scan-filter: var(--reader-light-scan-filter);
+}
+
+.reader-theme-sepia {
+  --reader-bg: var(--reader-sepia-bg);
+  --reader-surface: var(--reader-sepia-surface);
+  --reader-ink: var(--reader-sepia-ink);
+  --reader-mute: var(--reader-sepia-mute);
+  --reader-border: var(--reader-sepia-border);
+  --reader-border-ui: var(--reader-sepia-border-ui);
+  --reader-scan-filter: var(--reader-sepia-scan-filter);
+  --scrollbar-thumb: rgba(118, 101, 86, 0.34);
+  --scrollbar-thumb-hover: rgba(59, 47, 36, 0.56);
+}
+
+.reader-theme-dark {
+  --reader-bg: var(--reader-dark-bg);
+  --reader-surface: var(--reader-dark-surface);
+  --reader-ink: var(--reader-dark-ink);
+  --reader-mute: var(--reader-dark-mute);
+  --reader-border: var(--reader-dark-border);
+  --reader-border-ui: var(--reader-dark-border-ui);
+  --reader-scan-filter: var(--reader-dark-scan-filter);
+  --scrollbar-thumb: rgba(229, 229, 224, 0.24);
+  --scrollbar-thumb-hover: rgba(229, 229, 224, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

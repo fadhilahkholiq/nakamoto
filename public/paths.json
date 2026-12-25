@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "paths": [
+    {
+      "slug": "pengantar-filsafat-dan-strategi-klasik",
+      "title": {
+        "id": "Filsafat, Etika, dan Strategi Klasik",
+        "en": "Classical Philosophy, Ethics, and Strategy"
+      },
+      "summary": {
+        "id": "Tiga karya pemikiran lintas peradaban dari dialog Athena, refleksi Stoa Romawi, hingga risalah strategi Tiongkok Kuno.",
+        "en": "Three foundational works of thought spanning Athenian dialogues, Roman Stoicism, and ancient Chinese strategy."
+      },
+      "audience_note": {
+        "id": "Cocok untuk pembaca yang baru mulai mengenal filsafat klasik dan ingin mencari buku pegangan etika praktis tanpa tersesat dalam istilah akademik yang terlalu teknis.",
+        "en": "Ideal for first-time readers of classical philosophy looking for practical ethics and strategic reflection without dense academic terminology."
+      },
+      "estimated_total_hours": 16,
+      "steps": [
+        {
+          "ocaid": "marcusaureliusan00marcrich",
+          "step_note": {
+            "id": "Mulai dengan catatan harian Marcus Aurelius yang ringkas dan dapat dibaca per paragraf sebelum tidur.",
+            "en": "Begin with Marcus Aurelius’s concise personal notebooks, easy to read one short reflection at a time."
+          }
+        },
+        {
+          "ocaid": "artofwaroldestmi00suntuoft",
+          "step_note": {
+            "id": "Lanjutkan ke tiga belas bab ringkas Sun Tzu tentang membaca situasi, kesiapan, dan pengendalian diri.",
+            "en": "Move on to Sun Tzu’s thirteen compact chapters on foresight, preparation, and restraint."
+          }
+        },
+        {
+          "ocaid": "republicofplat00plat",
+          "step_note": {
+            "id": "Tutup jalur ini dengan dialog Plato mengenai keadilan, kota ideal, dan alegori gua.",
+            "en": "Conclude with Plato’s extended dialogue on justice, civic order, and the allegory of the cave."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "fondasi-gotik-dan-fiksi-spekulatif",
+      "title": {
+        "id": "Akar Fiksi Gotik dan Imajinasi Ilmiah",
+        "en": "Roots of Gothic and Speculative Fiction"
+      },
+      "summary": {
+        "id": "Menelusuri pergeseran ketakutan abad ke-19 dari laboratorium eksperimental hingga penjelajahan waktu dan antariksa.",
+        "en": "Trace how 19th-century speculative fiction evolved from Gothic laboratories to time travel and planetary invasion."
+      },
+      "audience_note": {
+        "id": "Dirancang bagi penggemar fiksi spekulatif, horor sastra, dan sejarah sains yang ingin melihat bagaimana novel abad ke-19 melahirkan fiksi ilmiah modern.",
+        "en": "Tailored for fans of speculative fiction, literary horror, and the history of ideas who want to trace the roots of modern science fiction."
+      },
+      "estimated_total_hours": 24,
+      "steps": [
+        {
+          "ocaid": "frankensteinormo00shel_8",
+          "step_note": {
+            "id": "Titik awal fiksi ilmiah modern: tragedi ambisi pengetahuan dan tanggung jawab pencipta.",
+            "en": "The starting point of modern science fiction: a tragedy of scientific ambition and moral responsibility."
+          }
+        },
+        {
+          "ocaid": "dracula00stok_8",
+          "step_note": {
+            "id": "Struktur epistolari dari buku harian, surat, dan kliping koran yang membangun ketegangan perlahan.",
+            "en": "An epistolary mosaic of diaries, letters, and newspaper clippings that builds suspense chapter by chapter."
+          }
+        },
+        {
+          "ocaid": "timemachineinven00welluoft",
+          "step_note": {
+            "id": "Bacaan ringkas H. G. Wells yang mempopulerkan mesin waktu sebagai cermin ketimpangan sosial.",
+            "en": "H. G. Wells’s brisk novella turning mechanical time travel into a lens on class and evolution."
+          }
+        },
+        {
+          "ocaid": "laguerredesmonde00well",
+          "step_note": {
+            "id": "Tutup perjalanan dengan kisah kontak pertama yang membalik posisi manusia di alam semesta.",
+            "en": "Finish with an invasion narrative that upends Victorian certainty about human dominance."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pelayaran-epos-dan-samudra-luas",
+      "title": {
+        "id": "Pelayaran Epik dan Laut Lepas",
+        "en": "Epic Voyages and the Open Sea"
+      },
+      "summary": {
+        "id": "Empat perjalanan laut legendaris dari epos Yunani, perburuan harta karun, hingga samudra dalam.",
+        "en": "Four seafaring classics ranging from Homeric myth and treasure maps to whaling ships and submarines."
+      },
+      "audience_note": {
+        "id": "Pilihan tepat untuk pembaca kisah petualangan maritim yang ingin memadukan cerita cepat ala Stevenson dan Verne dengan epos klasik berskala besar.",
+        "en": "Great for adventure readers looking to pair fast-paced maritime tales by Stevenson and Verne with grand classical sea epics."
+      },
+      "estimated_total_hours": 30,
+      "steps": [
+        {
+          "ocaid": "treasureisland0000unse_k0j8",
+          "step_note": {
+            "id": "Pembuka penuh ritme cepat tentang peta harta karun dan pemberontakan di kapal Hispaniola.",
+            "en": "A briskly paced opener of treasure charts, sea shanties, and mutiny aboard the Hispaniola."
+          }
+        },
+        {
+          "ocaid": "cihm_77498",
+          "step_note": {
+            "id": "Menyelam bersama Kapten Nemo dan kapal selam Nautilus melintasi samudra abad ke-19.",
+            "en": "Descend with Captain Nemo aboard the Nautilus on an undersea expedition across 19th-century oceans."
+          }
+        },
+        {
+          "ocaid": "bwb_W9-CNP-717",
+          "step_note": {
+            "id": "Novel besar Herman Melville tentang obsesi Kapten Ahab dan ensiklopedia laut yang puitis.",
+            "en": "Herman Melville’s monumental study of obsession at sea, blending whaling lore with prose poetry."
+          }
+        },
+        {
+          "ocaid": "lodysse02hom",
+          "step_note": {
+            "id": "Kembali ke sumber segala kisah pulang: pengembaraan sepuluh tahun Odysseus menuju Ithaca.",
+            "en": "Return to the archetype of the sea journey: Odysseus’s ten-year voyage home to Ithaca."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "potret-masyarakat-dan-teka-teki-inggris",
+      "title": {
+        "id": "Potret Sosial, Imajinasi, dan Detektif Inggris",
+        "en": "Society, Wonder, and Detection in Britain"
+      },
+      "summary": {
+        "id": "Dari ruang tamu era Regency dan asrama Victoria hingga negeri cermin dan Baker Street.",
+        "en": "From Regency drawing rooms and Victorian moors to Wonderland and 221B Baker Street."
+      },
+      "audience_note": {
+        "id": "Direkomendasikan untuk pembaca yang menyukai komedi sosial, karakter berpendirian kuat, serta cerita misteri klasik yang bisa dinikmati satu kasus sekali duduk.",
+        "en": "Recommended for readers who enjoy sharp social wit, independent heroines, and classic detective stories easy to read one case at a sitting."
+      },
+      "estimated_total_hours": 22,
+      "steps": [
+        {
+          "ocaid": "alicesadventures0000unse_v7d2",
+          "step_note": {
+            "id": "Pembuka singkat penuh permainan logika, teka-teki bahasa, dan imajinasi absurd.",
+            "en": "A short, playful opener rich in wordplay, inverted logic, and Victorian whimsy."
+          }
+        },
+        {
+          "ocaid": "bwb_KS-179-237",
+          "step_note": {
+            "id": "Komedi sosial tajam Jane Austen tentang kelas, prasangka pertama, dan kemandirian pilihan.",
+            "en": "Jane Austen’s sharp comedy of manners on social rank, first impressions, and personal judgment."
+          }
+        },
+        {
+          "ocaid": "janeeyre0000bron_s6p5",
+          "step_note": {
+            "id": "Kisah keteguhan batin Jane Eyre menuntut martabat dan suara pribadi di era Victoria.",
+            "en": "Charlotte Brontë’s intense portrait of moral independence and self-respect."
+          }
+        },
+        {
+          "ocaid": "adventureofsherl0000unse",
+          "step_note": {
+            "id": "Dua belas kasus deduksi Sherlock Holmes yang cocok dibaca satu cerita tiap sore.",
+            "en": "Twelve self-contained Holmes mysteries ideal for reading one case at a sitting."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": {
+    "title": "Tentang Nakamoto & Panduan Domain Publik",
+    "subtitle": "Bagaimana Nakamoto menyajikan karya klasik secara terbuka, dengan rak serta catatan 100% lokal di browser tanpa login.",
+    "publicDomainHeading": "Apa itu buku domain publik?",
+    "publicDomainBody": "Karya domain publik adalah buku yang masa perlindungan hak ciptanya telah berakhir atau dilepaskan secara terbuka oleh pemegangnya, sehingga siapa pun bebas membaca, mengutip, dan menyebarkannya. Nakamoto hanya menampilkan edisi yang ditandai akses publik terbuka oleh Open Library serta tidak berstatus pinjaman atau terbatas di Internet Archive.",
+    "sourcesHeading": "Sumber arsip terbuka",
+    "sourcesBody": "Metadata bibliografi, sampul, dan informasi penulis berasal dari Open Library, sedangkan file teks EPUB, PDF, serta scan halaman resolusi tinggi disajikan langsung dari arsip terbuka Internet Archive.",
+    "privacyHeading": "Penyimpanan lokal tanpa server",
+    "privacyBody": "Nakamoto adalah web statis tanpa backend maupun login. Rak baca, posisi halaman terakhir, highlight, catatan pribadi, dan pengaturan tipografi disimpan 100% lokal di IndexedDB perangkat Anda dan tidak pernah dikirim ke server Nakamoto. Untuk menutup biaya operasional domain dan pemeliharaan, halaman katalog publik dapat menayangkan iklan pihak ketiga (Google AdSense), sementara Ruang Baca tetap 100% bebas iklan.",
+    "faqHeading": "Tanya Jawab",
+    "faqs": [
+      {
+        "question": "Apakah semua buku di Nakamoto gratis dan legal untuk dibaca?",
+        "answer": "Ya. Katalog kurasi maupun hasil pencarian hanya menyaring karya berstatus ebook_access:public di Open Library dan memverifikasi ke Internet Archive bahwa item tidak berstatus access-restricted-item maupun is_dark."
+      },
+      {
+        "question": "Mengapa sebagian buku dari hasil pencarian tidak memiliki tombol Mulai Baca?",
+        "answer": "Jika hasil verifikasi Internet Archive menunjukkan buku tersebut berstatus pinjaman (inlibrary atau access-restricted-item), Nakamoto menahannya agar tidak gagal dimuat dan menyediakan link langsung ke halaman resmi Open Library serta Internet Archive."
+      },
+      {
+        "question": "Apa perbedaan Mode Teks (EPUB) dan Mode Scan (IIIF)?",
+        "answer": "Mode Teks merender file EPUB dengan ukuran huruf, jarak baris, lebar kolom, dan highlight kalimat yang dapat disesuaikan. Mode Scan menampilkan foto halaman asli buku melalui IIIF Image API lengkap dengan zoom serta tema Light, Sepia, dan Dark."
+      },
+      {
+        "question": "Apa yang terjadi jika sebuah buku tidak memiliki file EPUB?",
+        "answer": "Ruang baca Nakamoto secara otomatis beralih ke Mode Scan IIIF dengan pemberitahuan singkat tanpa menampilkan layar kosong."
+      },
+      {
+        "question": "Di mana rak buku dan catatan pribadi saya disimpan?",
+        "answer": "Seluruh data rak, progres baca, highlight, dan catatan disimpan secara lokal di browser Anda. Mengganti bahasa antara Indonesia dan Inggris tidak menghapus atau memisahkan data tersebut."
+      },
+      {
+        "question": "Bagaimana cara memindahkan rak dan catatan ke perangkat lain?",
+        "answer": "Buka halaman Rak Saya, lalu klik Ekspor Backup untuk mengunduh file JSON lengkap. Pada perangkat baru, gunakan Restore Backup dengan mode Gabung (Merge) atau Timpa Total (Replace)."
+      },
+      {
+        "question": "Bisakah saya mengekspor highlight dan catatan untuk keperluan riset?",
+        "answer": "Ya. Anda dapat mengekspor catatan per buku dari panel Catatan di ruang baca atau mengekspor seluruh catatan lintas buku dari halaman Rak Saya ke format Markdown (.md) lengkap dengan link sumber Internet Archive."
+      }
+    ]
+  },
+  "en": {
+    "title": "About Nakamoto & Public Domain Guide",
+    "subtitle": "How Nakamoto serves open-archive editions directly in your browser without accounts, keeping personal data local.",
+    "publicDomainHeading": "What is a public domain book?",
+    "publicDomainBody": "Public domain works are books whose copyright term has expired or whose rights have been dedicated openly, making them free to read, quote, and share. Nakamoto only opens editions marked as open public access on Open Library and verified free of borrow restrictions on Internet Archive.",
+    "sourcesHeading": "Open archive sources",
+    "sourcesBody": "Bibliographic metadata, cover images, and author profiles come from Open Library, while EPUB text files, PDFs, and high-resolution page scans are streamed directly from Internet Archive.",
+    "privacyHeading": "Local-first storage with no server",
+    "privacyBody": "Nakamoto runs as a static client-side web application with no backend database or user accounts. Your shelves, reading positions, highlights, notes, and typography preferences stay 100% local inside your browser’s IndexedDB and are never sent to a Nakamoto server. Public catalog pages may display third-party ads (Google AdSense) to support domain and maintenance costs, while the Reader remains 100% ad-free.",
+    "faqHeading": "Frequently Asked Questions",
+    "faqs": [
+      {
+        "question": "Are all books on Nakamoto free and legal to read?",
+        "answer": "Yes. Both the curated catalog and live search restrict queries to ebook_access:public on Open Library and verify against Internet Archive metadata that items are neither access-restricted-item nor is_dark."
+      },
+      {
+        "question": "Why do some searched books show a restricted notice instead of Start Reading?",
+        "answer": "When Internet Archive marks an edition as borrow-only (inlibrary or access-restricted-item), Nakamoto blocks playback cleanly and provides direct links to the official Open Library and Internet Archive pages."
+      },
+      {
+        "question": "What is the difference between Text Mode (EPUB) and Scan Mode (IIIF)?",
+        "answer": "Text Mode renders reflowable EPUB files with customizable font families, sizes, line heights, column widths, and passage highlights. Scan Mode displays original digitized book pages via the IIIF Image API with zoom and Light, Sepia, or Dark filters."
+      },
+      {
+        "question": "What happens if a book has no EPUB file or fails to load?",
+        "answer": "The reader automatically falls back to IIIF Scan Mode with a quiet notice so you never hit a blank screen."
+      },
+      {
+        "question": "Where are my reading shelf and notes stored?",
+        "answer": "All shelf items, exact reading progress, highlights, and notes are stored locally in your browser’s IndexedDB. Switching between Indonesian and English preserves all of your local data."
+      },
+      {
+        "question": "How do I move my shelf and notes to another device?",
+        "answer": "Open My Shelf and select Export Backup to download a JSON archive. On another device, choose Restore Backup with either Merge or Replace mode."
+      },
+      {
+        "question": "Can I export my highlights and notes for research?",
+        "answer": "Yes. You can export notes for a single book inside the Reader Notes drawer or export all notes across books from My Shelf as a structured Markdown (.md) file with Internet Archive source links."
+      }
+    ]
+  }
+}

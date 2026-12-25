@@ -1,0 +1,233 @@
+[
+  {
+    "ocaid": "bwb_KS-179-237",
+    "collection_ids": [
+      "sastra-fiksi"
+    ],
+    "subjects": [
+      "Fiction",
+      "Classic Literature"
+    ]
+  },
+  {
+    "ocaid": "frankensteinormo00shel_8",
+    "collection_ids": [
+      "sastra-fiksi"
+    ],
+    "subjects": [
+      "Fiction",
+      "Gothic",
+      "Science Fiction"
+    ],
+    "description_i18n": {
+      "id": "Ditulis Mary Shelley saat berusia dua puluh tahun, novel epistolari gotik ini mengisahkan Victor Frankenstein, seorang ilmuwan muda ambisius yang berhasil menghidupkan makhluk buatan dari potongan materi mati, lalu melarikan diri karena ngeri oleh ciptaannya sendiri. Penolakan masyarakat terhadap sang makhluk perlahan berubah menjadi tragedi balas dendam yang menghancurkan penciptanya.",
+      "en": "Written by Mary Shelley at age twenty, this foundational Gothic novel follows Victor Frankenstein, an ambitious natural philosopher who animates a sentient creature from assembled dead matter—only to recoil in horror from what he has made. Shunned by human society, the eloquent creature turns from yearning for companionship to calculated vengeance."
+    },
+    "editorial_note": {
+      "id": "Jauh melampaui citra monster film populer, teks asli Frankenstein adalah drama filsafat tentang kesepian, tanggung jawab ilmu pengetahuan, dan hak atas empati. Struktur bingkai cerita berlapis (dari catatan penjelajah Kutub Utara Robert Walton hingga kesaksian sang makhluk sendiri) membuat pembaca terus menimbang siapa sebenarnya pihak yang lebih manusiawi.",
+      "en": "Far richer than later film adaptations suggest, Shelley’s original prose is a philosophical tragedy about isolation, scientific hubris, and moral responsibility. Its nested frame narrative—moving from Arctic explorer Robert Walton to Victor and finally to the creature’s own eloquent defense—invites readers to question where true monstrosity resides."
+    }
+  },
+  {
+    "ocaid": "janeeyre0000bron_s6p5",
+    "collection_ids": [
+      "sastra-fiksi"
+    ],
+    "subjects": [
+      "Fiction",
+      "Classic Literature"
+    ]
+  },
+  {
+    "ocaid": "dracula00stok_8",
+    "collection_ids": [
+      "sastra-fiksi"
+    ],
+    "subjects": [
+      "Fiction",
+      "Gothic",
+      "Horror"
+    ],
+    "description_i18n": {
+      "id": "Novel horor epistolari klasik karya Bram Stoker yang disusun melalui kumpulan catatan harian Jonathan Harker, surat pribadi Mina Murray, log kapal berhantu, dan kliping berita. Dari kastel terpencil di Transylvania hingga jalanan berkabut London, sekelompok sahabat bersatu menghadapi ancaman kuno Count Dracula yang berupaya menancapkan pengaruh di jantung dunia modern.",
+      "en": "Bram Stoker’s landmark 1897 Gothic horror novel unfolds entirely through diary entries, personal letters, telegrams, ship logs, and newspaper clippings. Beginning with solicitor Jonathan Harker’s ominous stay at a remote Transylvanian castle, the narrative shifts to Victorian England as Van Helsing and his companions race to confront Count Dracula."
+    },
+    "editorial_note": {
+      "id": "Pesona Dracula terletak pada teknik penceritaannya yang serba dokumenter: alih-alih narator mahatahu, Stoker memakai potongan arsip pribadi yang membuat teror terasa seperti laporan investigasi nyata. Ke kontras antara takhayul kuno Carpathia dengan teknologi era Victoria seperti mesin tik, fonograf, dan transfusi darah memberi warna unik pada setiap bab.",
+      "en": "Dracula owes much of its lasting grip to its mosaic epistolary form: by assembling diaries, telegrams, and phonograph transcripts instead of relying on an omniscient narrator, Stoker makes ancient terror feel like an urgent modern investigation."
+    }
+  },
+  {
+    "ocaid": "alicesadventures0000unse_v7d2",
+    "collection_ids": [
+      "sastra-fiksi",
+      "anak-dongeng"
+    ],
+    "subjects": [
+      "Fiction",
+      "Fantasy",
+      "Fairy Tales"
+    ]
+  },
+  {
+    "ocaid": "marcusaureliusan00marcrich",
+    "collection_ids": [
+      "filsafat",
+      "biografi"
+    ],
+    "subjects": [
+      "Philosophy",
+      "Stoicism"
+    ],
+    "description_i18n": {
+      "id": "Kumpulan dua belas buku catatan pribadi Kaisar Romawi Marcus Aurelius yang ditulis di tenda-tenda kampanye militer sepanjang perbatasan Kekaisaran. Awalnya tidak pernah dimaksudkan untuk diterbitkan, Meditations berisi pengingat harian filosofi Stoa mengenai pengendalian emosi, keadilan, kefanaan hidup, dan ketenangan menghadapi situasi di luar kendali manusia.",
+      "en": "Written privately during military campaigns along the Roman frontier and never intended for publication, Meditations gathers twelve books of personal philosophical reminders by Emperor Marcus Aurelius. Grounded in Stoic ethics, these entries address self-restraint, civic duty, mortality, and maintaining inner steadiness amid turbulence."
+    },
+    "editorial_note": {
+      "id": "Karena tersusun dari ratusan entri pendek yang berdiri sendiri, Meditations tidak menuntut pembacaan berurutan dari sampul ke sampul dalam sekali duduk. Anda bisa membuka halaman mana saja untuk membaca dua atau tiga refleksi singkat selama lima menit, lalu menandai kutipan favoritnya sebagai pengingat pribadi di Rak Nakamoto.",
+      "en": "Because Meditations consists of self-contained reflections rather than a single linear treatise, it requires no marathon session. Reading just two or three short entries in the morning offers immediate Stoic clarity, and Nakamoto’s highlight tool makes it easy to collect favorite passages."
+    }
+  },
+  {
+    "ocaid": "republicofplat00plat",
+    "collection_ids": [
+      "filsafat",
+      "ilmu-sosial"
+    ],
+    "subjects": [
+      "Philosophy",
+      "Political Science"
+    ],
+    "description_i18n": {
+      "id": "Dialog filsafat paling berpengaruh karya Plato yang menghadirkan Sokrates dalam perdebatan mendalam mengenai makna keadilan, struktur negara ideal, pendidikan warga, seni, serta alegori gua yang terkenal. Ditulis sekitar 375 SM, karya ini menjadi fondasi bagi filsafat politik, epistemologi, dan tradisi pemikiran Barat selama lebih dari dua milenium.",
+      "en": "Plato’s most influential Socratic dialogue investigates a foundational question: what is justice, both within an ideal city-state and within the human soul? Written around 375 BCE, it weaves together civic design, moral psychology, the theory of Forms, and the enduring Allegory of the Cave."
+    },
+    "editorial_note": {
+      "id": "Meskipun dikenal sebagai teks induk filsafat politik, The Republic jauh lebih hidup dibaca sebagai drama percakapan daripada buku teori kaku. Sokrates terus menguji keyakinan para lawan bicaranya lewat analogi konkret—dari perumpamaan pelaut kapal hingga gua bayang-bayang—yang menjaga argumen abstrak tetap membumi.",
+      "en": "Rather than reading like dry abstract theory, The Republic unfolds as a spirited dramatic conversation. Socrates tests every interlocutor through vivid analogies—from navigators aboard a ship to prisoners inside a shadowed cave—keeping complex philosophical questions concrete and engaging."
+    }
+  },
+  {
+    "ocaid": "originofspeciesb00darw_0",
+    "collection_ids": [
+      "sains-alam"
+    ],
+    "subjects": [
+      "Natural History",
+      "Biology",
+      "Evolution"
+    ],
+    "description_i18n": {
+      "id": "Karya ilmiah monumental Charles Darwin terbitan 1859 yang memperkenalkan teori evolusi melalui mekanisme seleksi alam. Berbekal puluhan tahun catatan pengamatan biologis, fosil, domestikasi hewan, dan pelayaran HMS Beagle, Darwin memaparkan argumen terstruktur tentang bagaimana keragaman spesies bercabang dari nenek moyang bersama.",
+      "en": "Published in 1859, Charles Darwin’s landmark treatise presents the theory of evolution by natural selection. Drawing on decades of field notes, breeding observations, geological strata, and findings from the HMS Beagle voyage, Darwin builds a systematic argument for descent with modification across living organisms."
+    },
+    "editorial_note": {
+      "id": "Yang kerap mengejutkan pembaca baru adalah betapa jernih dan komunikatif gaya penulisan Darwin: ia sengaja menyusun On the Origin of Species bukan dengan jargon rumit, melainkan untuk pembaca berpendidikan umum. Bab pembuka tentang variasi merpati hias dan bab penutup terkenal mengenai \"tebing yang rimbun\" masih terasa hangat hingga hari ini.",
+      "en": "First-time readers are often struck by how lucid and conversational Darwin’s prose remains: he addressed the book to general educated readers rather than narrow specialists, opening with everyday domestic pigeons before building toward his famous closing meditation on an \"entangled bank.\""
+    }
+  },
+  {
+    "ocaid": "artofwaroldestmi00suntuoft",
+    "collection_ids": [
+      "filsafat",
+      "sejarah"
+    ],
+    "subjects": [
+      "Philosophy",
+      "Strategy",
+      "Ancient History"
+    ],
+    "description_i18n": {
+      "id": "Risalah strategi Tiongkok Kuno yang dikaitkan dengan jenderal dan pemikir militer Sun Tzu. Dalam tiga belas bab singkat yang padat, teks ini mengulas seni perencanaan, pengenalan medan dan karakter diri sendiri, penghematan sumber daya, serta prinsip bahwa kemenangan tertinggi adalah menaklukkan situasi tanpa pertumpahan darah sia-sia.",
+      "en": "Attributed to ancient Chinese general and strategist Sun Tzu, The Art of War distills statecraft, tactical foresight, terrain analysis, and psychological restraint into thirteen concise chapters. Its core maxim—that supreme excellence consists in breaking resistance without unnecessary conflict—resonates far beyond military history."
+    },
+    "editorial_note": {
+      "id": "Edisi terjemahan klasik Lionel Giles di Internet Archive ini menyertakan catatan kaki konteks historis yang sangat membantu memahami idiom Tiongkok Kuno. Karena seluruh naskahnya sangat ringkas, buku ini ideal dibaca tuntas dalam satu atau dua malam menggunakan Mode Teks.",
+      "en": "Lionel Giles’s classic public-domain edition pairs concise translated aphorisms with helpful historical annotations. Its brevity makes it easy to read cover to cover in one or two evenings in Reflowable Text Mode."
+    }
+  },
+  {
+    "ocaid": "adventureofsherl0000unse",
+    "collection_ids": [
+      "sastra-fiksi"
+    ],
+    "subjects": [
+      "Mystery",
+      "Detective Stories"
+    ]
+  },
+  {
+    "ocaid": "treasureisland0000unse_k0j8",
+    "collection_ids": [
+      "sastra-fiksi",
+      "anak-dongeng"
+    ],
+    "subjects": [
+      "Adventure",
+      "Fiction",
+      "Juvenile Fiction"
+    ]
+  },
+  {
+    "ocaid": "bwb_W9-CNP-717",
+    "collection_ids": [
+      "sastra-fiksi",
+      "perjalanan"
+    ],
+    "subjects": [
+      "Adventure",
+      "Classic Literature"
+    ]
+  },
+  {
+    "ocaid": "lodysse02hom",
+    "collection_ids": [
+      "sastra-fiksi",
+      "perjalanan"
+    ],
+    "subjects": [
+      "Epic Poetry",
+      "Classical Literature",
+      "Mythology"
+    ]
+  },
+  {
+    "ocaid": "timemachineinven00welluoft",
+    "collection_ids": [
+      "sastra-fiksi"
+    ],
+    "subjects": [
+      "Science Fiction",
+      "Time Travel"
+    ],
+    "description_i18n": {
+      "id": "Novela perintis fiksi ilmiah karya H. G. Wells tentang seorang ilmuwan Victoria yang merakit mesin waktu dan melesat ke tahun 802.701 Masehi. Di masa depan yang tampak damai itu, ia menemukan umat manusia terbelah menjadi dua spesies kontras—Eloi yang rapuh di permukaan dan Morlock yang hidup di bawah tanah—sebuah cermin tajam atas ketimpangan kelas industri.",
+      "en": "H. G. Wells’s pioneering 1895 science-fiction novella follows a Victorian inventor who builds a machine capable of traversing the fourth dimension and travels forward to the year AD 802,701. Beneath an apparently idyllic garden world, he uncovers humanity split into the fragile surface-dwelling Eloi and the subterranean Morlocks—a stark allegory of industrial class division."
+    },
+    "editorial_note": {
+      "id": "Meski kerap dikenang sebagai kisah petualangan mesin waktu pertama dalam sastra modern, kekuatan utama The Time Machine justru terletak pada ekonominya yang padat: hanya sekitar 230 halaman, Wells berhasil memadukan ketegangan spekulatif dengan kritik sosial era Victoria dan visi gelap masa depan evolusi. Sangat cocok bagi pembaca yang ingin memulai sastra klasik berbahasa Inggris dalam akhir pekan yang ringkas.",
+      "en": "Remembered for coining the modern time-machine trope, Wells’s novella endures because of its crisp narrative economy. Across roughly 230 pages, it fuses Victorian scientific curiosity with a sharp social critique and a haunting vision of evolutionary decline, making it one of the most accessible weekend reads in public domain literature."
+    }
+  },
+  {
+    "ocaid": "laguerredesmonde00well",
+    "collection_ids": [
+      "sastra-fiksi"
+    ],
+    "subjects": [
+      "Science Fiction",
+      "Classic Literature"
+    ]
+  },
+  {
+    "ocaid": "cihm_77498",
+    "collection_ids": [
+      "sastra-fiksi",
+      "perjalanan"
+    ],
+    "subjects": [
+      "Science Fiction",
+      "Voyages and Travels"
+    ]
+  }
+]
