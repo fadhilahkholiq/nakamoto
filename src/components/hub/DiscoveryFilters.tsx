@@ -102,47 +102,49 @@ export function DiscoveryFilters({
             </div>
           )}
 
-          <div className="flex shrink-0 flex-wrap items-center gap-2">
-            <SelectMenu
-              ariaLabel={t.home.filterDurationLabel}
-              value={selectedDuration}
-              onChange={onSelectDuration}
-              variant="pill"
-              align="right-md"
-              highlightActive={selectedDuration !== 'all'}
-              options={durationOptions.map((option) => ({
-                value: option.value,
-                label: option.label,
-                triggerLabel:
-                  option.value === 'all'
-                    ? `${t.home.filterDurationLabel}: ${option.label}`
-                    : option.label,
-              }))}
-            />
+          <div className="grid w-full shrink-0 grid-cols-2 gap-2 sm:flex sm:w-auto sm:flex-wrap sm:items-center">
+            <div className="min-w-0 sm:w-auto">
+              <SelectMenu
+                ariaLabel={t.home.filterDurationLabel}
+                value={selectedDuration}
+                onChange={onSelectDuration}
+                variant="pill"
+                align="right-md"
+                fullWidth
+                highlightActive={selectedDuration !== 'all'}
+                options={durationOptions.map((option) => ({
+                  value: option.value,
+                  label: option.label,
+                  triggerLabel:
+                    option.value === 'all' ? t.home.filterDurationLabel : option.label,
+                }))}
+              />
+            </div>
 
-            <SelectMenu
-              ariaLabel={t.home.filterEraLabel}
-              value={selectedEra}
-              onChange={onSelectEra}
-              variant="pill"
-              align="right-md"
-              highlightActive={selectedEra !== 'all'}
-              options={eraOptions.map((option) => ({
-                value: option.value,
-                label: option.label,
-                triggerLabel:
-                  option.value === 'all'
-                    ? `${t.home.filterEraLabel}: ${option.label}`
-                    : option.label,
-              }))}
-            />
+            <div className="min-w-0 sm:w-auto">
+              <SelectMenu
+                ariaLabel={t.home.filterEraLabel}
+                value={selectedEra}
+                onChange={onSelectEra}
+                variant="pill"
+                align="right-md"
+                fullWidth
+                highlightActive={selectedEra !== 'all'}
+                options={eraOptions.map((option) => ({
+                  value: option.value,
+                  label: option.label,
+                  triggerLabel:
+                    option.value === 'all' ? t.home.filterEraLabel : option.label,
+                }))}
+              />
+            </div>
 
             {hasActiveFilter && (
               <button
                 type="button"
                 onClick={onReset}
                 aria-label={t.home.resetFilters}
-                className="inline-flex h-11 items-center gap-1.5 rounded-full bg-surface-card px-3.5 text-button-sm text-ink transition-colors hover:bg-secondary-bg md:h-9"
+                className="col-span-2 inline-flex h-10 items-center justify-center gap-1.5 rounded-full bg-surface-card px-3.5 text-button-sm text-ink transition-colors hover:bg-secondary-bg sm:col-span-1 sm:h-9"
               >
                 <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>{t.home.resetFilters}</span>

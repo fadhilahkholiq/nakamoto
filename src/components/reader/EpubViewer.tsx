@@ -149,6 +149,7 @@ export function EpubViewer({
   initialCfiRef.current = initialCfi;
   const settingsRef = useRef<ReaderSettings>(settings);
   settingsRef.current = settings;
+  const appliedThemeKeyRef = useRef<string | null>(null);
   const prevMaxWidthRef = useRef<ReaderSettings['maxWidth']>(settings.maxWidth);
 
   const callbacksRef = useRef({
@@ -312,6 +313,7 @@ export function EpubViewer({
         renditionRef.current = rendition;
 
         applyRenditionTheme(rendition, settingsRef.current);
+        appliedThemeKeyRef.current = JSON.stringify(settingsRef.current);
 
         rendition.on('relocated', (location: Location) => {
           if (!mounted) {
@@ -365,8 +367,9 @@ export function EpubViewer({
             return;
           }
           setPendingSelection(null);
-          const viewWidth = contents.window.innerWidth || container.clientWidth || 1;
-          const relX = event.clientX / viewWidth;
+          const viewWidth = container.clientWidth || contents.window.innerWidth || 1;
+          const localX = ((event.clientX % viewWidth) + viewWidth) % viewWidth;
+          const relX = localX / viewWidth;
           if (relX < 0.22) {
             void rendition.prev();
           } else if (relX > 0.78) {
@@ -494,20 +497,77 @@ export function EpubViewer({
     if (!rendition || !isReady) {
       return;
     }
-    applyRenditionTheme(rendition, settings);
+    const nextKey = JSON.stringify(settings);
+    if (appliedThemeKeyRef.current === nextKey) {
+      return;
+    }
+    appliedThemeKeyRef.current = nextKey;
+    try {
+      applyRenditionTheme(rendition, settings);
+    } catch {
+      // Ignore theme application errors if a view is currently tearing down.
+    }
 
     if (prevMaxWidthRef.current !== settings.maxWidth) {
       prevMaxWidthRef.current = settings.maxWidth;
       if (container) {
         window.requestAnimationFrame(() => {
           const rect = container.getBoundingClientRect();
-          if (rect.width > 0 && rect.height > 0 && renditionRef.current) {
-            renditionRef.current.resize(rect.width, rect.height);
+          const current = renditionRef.current;
+          if (rect.width > 0 && rect.height > 0 && current) {
+            try {
+              current.resize(rect.width, rect.height);
+            } catch {
+              // Ignore resize errors while view manager is unmounted.
+            }
           }
         });
       }
     }
   }, [settings, isReady]);
+
+  // Reflow EPUB pages smoothly when container dimensions change (e.g. orientation/resize).
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container || !isReady || typeof ResizeObserver === 'undefined') {
+      return;
+    }
+
+    let resizeTimer: number | null = null;
+    const observer = new ResizeObserver((entries) => {
+      const entry = entries[0];
+      if (!entry) {
+        return;
+      }
+      const { width, height } = entry.contentRect;
+      if (width <= 0 || height <= 0) {
+        return;
+      }
+      if (resizeTimer !== null) {
+        window.clearTimeout(resizeTimer);
+      }
+      resizeTimer = window.setTimeout(() => {
+        const current = renditionRef.current as
+          | (Rendition & { manager?: unknown })
+          | null;
+        if (current && current.manager) {
+          try {
+            current.resize(width, height);
+          } catch {
+            // Ignore resize errors during teardown or view transitions.
+          }
+        }
+      }, 120);
+    });
+
+    observer.observe(container);
+    return () => {
+      observer.disconnect();
+      if (resizeTimer !== null) {
+        window.clearTimeout(resizeTimer);
+      }
+    };
+  }, [isReady]);
 
   // Sync highlights when annotations or paper theme change.
   useEffect(() => {

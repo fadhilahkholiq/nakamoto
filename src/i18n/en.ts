@@ -25,7 +25,7 @@ export const en: TranslationDictionary = {
     attributionMiddle: ' and ',
     internetArchive: 'Internet Archive',
     attributionSuffix: '.',
-    privacyNote: 'Your shelf, page progress, and notes stay 100% local in this browser without an account; public catalog pages may show ads.',
+    copyrightPrefix: 'Copyright',
     aboutLink: 'About & Public Domain FAQ',
     categoriesLink: 'Category Directory',
     privacyLink: 'Privacy Policy',

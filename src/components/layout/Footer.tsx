@@ -1,4 +1,4 @@
-import { ArrowUpRight, ShieldCheck } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from '../../i18n/useTranslation';
 import { BrandMark } from '../common/BrandMark';
@@ -19,6 +19,7 @@ function GithubIcon() {
 
 export function Footer() {
   const { t, localizePath } = useTranslation();
+  const currentYear = new Date().getFullYear();
 
   return (
     <footer className="border-t border-hairline-soft bg-surface-soft px-4 py-10 text-body-sm text-mute md:px-6 md:py-12">
@@ -149,26 +150,10 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Colophon privacy & brand bar */}
-        <div className="flex flex-col justify-between gap-3 rounded-lg border border-hairline-soft bg-canvas px-4 py-3 sm:flex-row sm:items-center">
-          <div className="flex items-center gap-2.5">
-            <span
-              aria-hidden="true"
-              className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-success-pale text-success-deep"
-            >
-              <ShieldCheck className="h-4 w-4" />
-            </span>
-            <p className="text-caption-md text-body">
-              {t.footer.privacyNote}
-            </p>
-          </div>
-
-          <Link
-            to={localizePath('/')}
-            className="inline-flex min-h-[36px] shrink-0 items-center self-start rounded-full bg-surface-card px-3.5 font-mono text-caption-md font-medium text-ink transition-colors hover:bg-secondary-bg hover:text-primary sm:self-auto"
-          >
-            nakamoto.eu.org
-          </Link>
+        <div className="border-t border-hairline-soft pt-6">
+          <p className="text-caption-md text-mute">
+            {t.footer.copyrightPrefix} &copy; {currentYear} {t.brand.name}
+          </p>
         </div>
       </div>
     </footer>

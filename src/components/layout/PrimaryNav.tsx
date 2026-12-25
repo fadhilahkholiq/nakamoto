@@ -56,15 +56,15 @@ export function PrimaryNav({ searchQuery = '', onSearchChange }: PrimaryNavProps
 
   return (
     <header className="sticky top-0 z-30 border-b border-hairline-soft bg-canvas">
-      <div className="mx-auto flex h-16 max-w-hub items-center justify-between gap-2.5 px-3 sm:px-5 lg:px-6 md:gap-4">
+      <div className="mx-auto flex h-14 max-w-hub items-center justify-between gap-1.5 px-3 sm:h-16 sm:gap-2.5 sm:px-5 lg:px-6 md:gap-4">
         <div className="flex shrink-0 items-center gap-1 md:gap-2 lg:hidden">
           <Link
             to={localizePath('/')}
-            className="flex min-h-[44px] shrink-0 items-center gap-2 rounded-full pr-2 text-heading-md font-bold tracking-tight text-ink transition-colors duration-150 hover:text-primary"
+            className="flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-full pr-0.5 text-heading-md font-bold tracking-tight text-ink transition-colors duration-150 hover:text-primary sm:min-h-[44px] sm:gap-2 sm:pr-2"
           >
             <BrandMark className="h-7 w-7" />
             {/* Optical wordmark centering (~0.04em balances cap S and lowercase x-height in Newsreader). */}
-            <span className="translate-y-[0.04em] font-serif text-[21px] leading-none">{t.brand.name}</span>
+            <span className="translate-y-[0.04em] font-serif text-[19px] leading-none sm:text-[21px]">{t.brand.name}</span>
           </Link>
 
           <nav aria-label={t.nav.home} className="hidden items-center gap-1 md:flex lg:hidden">
@@ -115,12 +115,12 @@ export function PrimaryNav({ searchQuery = '', onSearchChange }: PrimaryNavProps
           </label>
         </form>
 
-        <div className="flex shrink-0 items-center gap-1.5 md:gap-2">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-1.5 md:gap-2">
           <Link
             to={localizePath('/categories')}
             aria-label={t.nav.categories}
             aria-current={isCategoriesActive ? 'page' : undefined}
-            className={`inline-flex h-11 w-11 items-center justify-center rounded-full transition-colors duration-150 md:hidden ${
+            className={`inline-flex h-10 w-10 items-center justify-center rounded-full transition-colors duration-150 md:hidden ${
               isCategoriesActive
                 ? 'bg-ink text-on-dark'
                 : 'text-ink-soft hover:bg-surface-card hover:text-ink'
@@ -159,7 +159,7 @@ export function PrimaryNav({ searchQuery = '', onSearchChange }: PrimaryNavProps
             to={localizePath('/library')}
             aria-current={baseRoute === '/library' ? 'page' : undefined}
             aria-label={`${t.nav.library} (${shelfCount} ${t.nav.shelfCountLabel})`}
-            className={`inline-flex h-11 items-center gap-2 rounded-full px-3.5 text-button-md transition-colors duration-150 md:h-10 ${
+            className={`inline-flex h-10 items-center gap-1.5 rounded-full px-2.5 text-button-md transition-colors duration-150 sm:gap-2 sm:px-3.5 md:h-10 ${
               baseRoute === '/library'
                 ? 'bg-ink text-on-dark'
                 : 'bg-surface-card text-ink hover:bg-hairline-soft'
@@ -180,8 +180,8 @@ export function PrimaryNav({ searchQuery = '', onSearchChange }: PrimaryNavProps
         </div>
       </div>
 
-      <form onSubmit={handleSubmit} className="px-4 pb-3 pt-1 sm:hidden">
-        <label className="relative flex h-11 cursor-text items-center rounded-full bg-surface-card px-3.5 transition-colors duration-150 focus-within:bg-canvas focus-within:ring-2 focus-within:ring-focus-outer">
+      <form onSubmit={handleSubmit} className="px-3 pb-2.5 pt-0.5 sm:hidden">
+        <label className="relative flex h-10 cursor-text items-center rounded-full bg-surface-card px-3.5 transition-colors duration-150 focus-within:bg-canvas focus-within:ring-2 focus-within:ring-focus-outer">
           <Search className="h-4 w-4 shrink-0 text-mute" aria-hidden="true" />
           <input
             type="search"

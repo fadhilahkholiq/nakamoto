@@ -41,23 +41,23 @@ export function EditorialSpotlight({
   return (
     <section
       aria-labelledby="editorial-spotlight-heading"
-      className="mb-5 grid items-center gap-5 rounded-lg bg-surface-soft px-5 py-5 lg:grid-cols-[1.35fr_auto] lg:gap-8 lg:px-7 lg:py-5"
+      className="mb-4 grid items-center gap-4 rounded-lg bg-surface-soft px-4 py-4 sm:mb-5 sm:gap-5 sm:px-5 sm:py-5 lg:grid-cols-[1.35fr_auto] lg:gap-8 lg:px-7 lg:py-5"
     >
       {/* Left: Compact editorial headline + featured book quick actions */}
-      <div className="min-w-0 space-y-3">
-        <div className="space-y-1.5">
-          <h1 className="max-w-3xl text-heading-xl font-bold text-ink md:text-display-lg">
+      <div className="min-w-0 space-y-2.5 sm:space-y-3">
+        <div className="space-y-1 sm:space-y-1.5">
+          <h1 className="max-w-3xl text-[25px] font-bold leading-[1.18] tracking-[-0.02em] text-ink sm:text-heading-xl md:text-display-lg">
             {t.home.heroTitleLead}
             <span className="susunan-proof-mark">{t.home.heroTitleHighlight}</span>
             {t.home.heroTitleTail}
           </h1>
-          <p className="max-w-2xl text-body-sm text-body">{t.home.heroSubtitle}</p>
+          <p className="max-w-2xl text-body-sm leading-snug text-body sm:leading-normal">{t.home.heroSubtitle}</p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-0.5">
+        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-2 pt-0.5 sm:gap-x-4">
           <Link
             to={localizePath(`/read/${book.ocaid}`)}
-            className="inline-flex min-h-[44px] items-center rounded-full bg-primary px-5 text-button-sm text-on-primary transition-colors duration-150 hover:bg-primary-pressed md:min-h-[38px]"
+            className="inline-flex min-h-[40px] items-center rounded-full bg-primary px-4 text-button-sm text-on-primary transition-colors duration-150 hover:bg-primary-pressed sm:px-5 md:min-h-[38px]"
           >
             <span className="tabular-nums">
               {progressPercentage && progressPercentage > 0
@@ -69,16 +69,16 @@ export function EditorialSpotlight({
           <Link
             id="editorial-spotlight-heading"
             to={localizePath(`/book/${book.ocaid}`)}
-            className="inline-flex min-h-[44px] items-center rounded-full bg-canvas px-4 text-button-sm text-ink ring-1 ring-hairline-soft transition-colors duration-150 hover:bg-secondary-bg md:min-h-[38px]"
+            className="inline-flex min-h-[40px] items-center rounded-full bg-canvas px-3.5 text-button-sm text-ink ring-1 ring-hairline-soft transition-colors duration-150 hover:bg-secondary-bg sm:px-4 md:min-h-[38px]"
           >
-            <span>
+            <span className="truncate">
               {t.home.featuredLabel}: <strong className="font-serif">{book.title}</strong>
             </span>
           </Link>
 
           <Link
             to={localizePath('/categories')}
-            className="inline-flex min-h-[44px] items-center gap-1 px-1 text-button-sm text-ink-soft transition-colors hover:text-primary md:min-h-[38px]"
+            className="inline-flex min-h-[38px] items-center gap-1 px-1 text-button-sm text-ink-soft transition-colors hover:text-primary"
           >
             <span>{t.categories.browseAllCta}</span>
             <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

@@ -150,8 +150,8 @@ export function LibraryPage() {
 
   return (
     <HubLayout>
-      <section className="space-y-8">
-        <div className="flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
+      <section className="space-y-5 sm:space-y-7">
+        <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end lg:gap-5">
           <div>
             <h1 className="text-heading-xl font-bold text-ink">{t.library.title}</h1>
             <p className="mt-1.5 max-w-2xl text-body-sm text-mute">{t.library.subtitle}</p>
@@ -323,35 +323,48 @@ export function LibraryPage() {
               return (
                 <article
                   key={book.ocaid}
-                  className="flex gap-4 rounded-lg border border-hairline-soft bg-surface-soft p-4"
+                  className="flex flex-col justify-between gap-3 rounded-lg border border-hairline-soft bg-surface-soft p-3.5 sm:p-4"
                 >
-                  <Link
-                    to={localizePath(`/book/${book.ocaid}`)}
-                    className="block h-36 w-24 shrink-0 overflow-hidden rounded-sm border border-hairline-soft bg-surface-card"
-                  >
-                    <BookCover
-                      ocaid={book.ocaid}
-                      title={book.title}
-                      authors={book.authors}
-                      coverId={book.coverId}
-                      size="M"
-                      compact
-                    />
-                  </Link>
+                  <div className="flex gap-3.5 sm:gap-4">
+                    <Link
+                      to={localizePath(`/book/${book.ocaid}`)}
+                      className="block aspect-[2/3] w-20 shrink-0 overflow-hidden rounded-sm border border-hairline-soft bg-surface-card sm:w-24"
+                    >
+                      <BookCover
+                        ocaid={book.ocaid}
+                        title={book.title}
+                        authors={book.authors}
+                        coverId={book.coverId}
+                        size="M"
+                        compact
+                      />
+                    </Link>
 
-                  <div className="flex min-w-0 flex-1 flex-col justify-between gap-3">
-                    <div>
-                      <Link
-                        to={localizePath(`/book/${book.ocaid}`)}
-                        className="line-clamp-2 font-serif text-heading-md font-semibold text-ink hover:text-primary"
-                      >
-                        {book.title}
-                      </Link>
-                      <p className="mt-0.5 line-clamp-1 text-caption-md text-mute">
-                        {book.authors.length > 0
-                          ? book.authors.join(', ')
-                          : t.book.unknownAuthor}
-                      </p>
+                    <div className="flex min-w-0 flex-1 flex-col justify-center">
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="min-w-0 flex-1">
+                          <Link
+                            to={localizePath(`/book/${book.ocaid}`)}
+                            className="line-clamp-2 font-serif text-heading-md font-semibold text-ink hover:text-primary"
+                          >
+                            {book.title}
+                          </Link>
+                          <p className="mt-0.5 line-clamp-1 text-caption-md text-mute">
+                            {book.authors.length > 0
+                              ? book.authors.join(', ')
+                              : t.book.unknownAuthor}
+                          </p>
+                        </div>
+
+                        <button
+                          type="button"
+                          onClick={() => void removeShelfBook(book.ocaid)}
+                          aria-label={`${t.library.removeBook}: ${book.title}`}
+                          className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-error transition-colors duration-150 hover:bg-error/10"
+                        >
+                          <Trash2 className="h-4 w-4" aria-hidden="true" />
+                        </button>
+                      </div>
 
                       {pct > 0 && (
                         <div className="mt-2.5 space-y-1">
@@ -370,45 +383,36 @@ export function LibraryPage() {
                         </div>
                       )}
                     </div>
+                  </div>
 
-                    <div className="flex flex-wrap items-center gap-2">
-                      <Link
-                        to={localizePath(`/read/${book.ocaid}`)}
-                        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-md bg-primary px-3.5 text-button-sm text-on-primary transition-colors hover:bg-primary-pressed md:h-9 md:min-h-0"
-                      >
-                        <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-                        <span>
-                          {pct > 0 ? t.library.continueButton : t.library.readButton}
-                        </span>
-                      </Link>
+                  <div className="flex items-center gap-2 border-t border-hairline-soft pt-3">
+                    <Link
+                      to={localizePath(`/read/${book.ocaid}`)}
+                      className="inline-flex min-h-[40px] items-center gap-1.5 rounded-md bg-primary px-3 text-button-sm text-on-primary transition-colors hover:bg-primary-pressed sm:px-3.5 md:h-9 md:min-h-0"
+                    >
+                      <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>
+                        {pct > 0 ? t.library.continueButton : t.library.readButton}
+                      </span>
+                    </Link>
 
-                      <SelectMenu
-                        ariaLabel={t.book.changeShelfStatus}
-                        value={book.status}
-                        onChange={(nextStatus) =>
-                          void updateShelfStatus(book.ocaid, nextStatus)
-                        }
-                        variant="pill"
-                        options={statusOptions}
-                      />
+                    <SelectMenu
+                      ariaLabel={t.book.changeShelfStatus}
+                      value={book.status}
+                      onChange={(nextStatus) =>
+                        void updateShelfStatus(book.ocaid, nextStatus)
+                      }
+                      variant="pill"
+                      options={statusOptions}
+                    />
 
-                      <Link
-                        to={localizePath(`/book/${book.ocaid}`)}
-                        aria-label={t.library.openDetail}
-                        className="flex h-11 w-11 items-center justify-center rounded-md border border-border-control bg-canvas text-mute transition-colors duration-150 hover:text-ink md:h-9 md:w-9"
-                      >
-                        <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                      </Link>
-
-                      <button
-                        type="button"
-                        onClick={() => void removeShelfBook(book.ocaid)}
-                        aria-label={`${t.library.removeBook}: ${book.title}`}
-                        className="ml-auto flex h-11 w-11 items-center justify-center rounded-md text-error transition-colors duration-150 hover:bg-error/10 md:h-9 md:w-9"
-                      >
-                        <Trash2 className="h-4 w-4" aria-hidden="true" />
-                      </button>
-                    </div>
+                    <Link
+                      to={localizePath(`/book/${book.ocaid}`)}
+                      aria-label={t.library.openDetail}
+                      className="ml-auto flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-border-control bg-canvas text-mute transition-colors duration-150 hover:text-ink md:h-9 md:w-9"
+                    >
+                      <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                    </Link>
                   </div>
                 </article>
               );

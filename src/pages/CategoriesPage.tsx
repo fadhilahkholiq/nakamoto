@@ -145,14 +145,14 @@ export function CategoriesPage() {
             return (
               <article
                 key={category.id}
-                className="group flex flex-col justify-between gap-4 rounded-md border border-hairline-soft bg-canvas p-4 transition-shadow duration-200 hover:border-hairline hover:shadow-[var(--shadow-pin-hover)]"
+                className="group flex min-w-0 flex-col justify-between gap-3 rounded-md border border-hairline-soft bg-canvas p-3.5 transition-shadow duration-200 hover:border-hairline hover:shadow-[var(--shadow-pin-hover)] sm:gap-4 sm:p-4"
               >
-                <div className="space-y-4">
+                <div className="min-w-0 space-y-3 sm:space-y-4">
                   {/* Pinterest-style 3-slot Board Collage */}
                   <Link
                     to={localizePath(`/collection/${category.id}`)}
                     aria-label={category.title[locale]}
-                    className="grid h-44 grid-cols-[1.45fr_1fr] gap-1 overflow-hidden rounded-sm bg-canvas ring-1 ring-black/[0.06]"
+                    className="grid h-32 grid-cols-[1.45fr_1fr] gap-1 overflow-hidden rounded-sm bg-canvas ring-1 ring-black/[0.06] sm:h-40 md:h-44"
                   >
                     <div className="min-h-0 h-full w-full overflow-hidden bg-surface-card">
                       {leadBook ? (
@@ -236,12 +236,12 @@ export function CategoriesPage() {
                     </p>
                   </div>
 
-                  <div className="flex flex-wrap gap-1.5 pt-0.5">
+                  <div className="no-scrollbar flex flex-nowrap gap-1.5 overflow-x-auto pt-0.5 sm:flex-wrap">
                     {category.subtopics.map((sub) => (
                       <Link
                         key={sub.slug}
                         to={localizePath(`/subject/${sub.slug}`)}
-                        className="inline-flex min-h-[44px] items-center rounded-full bg-surface-card px-3 text-caption-md font-medium text-ink transition-colors hover:bg-secondary-bg md:min-h-[30px]"
+                        className="inline-flex min-h-[36px] shrink-0 items-center rounded-full bg-surface-card px-3 text-caption-md font-medium text-ink transition-colors hover:bg-secondary-bg md:min-h-[30px]"
                       >
                         {sub.label[locale]}
                       </Link>
@@ -251,7 +251,7 @@ export function CategoriesPage() {
 
                 <Link
                   to={localizePath(`/collection/${category.id}`)}
-                  className="inline-flex min-h-[44px] items-center gap-1.5 text-button-sm text-ink-soft transition-colors hover:text-primary md:min-h-[32px]"
+                  className="inline-flex min-h-[38px] items-center gap-1.5 text-button-sm text-ink-soft transition-colors hover:text-primary md:min-h-[32px]"
                 >
                   <span>{t.categories.openCollection}</span>
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

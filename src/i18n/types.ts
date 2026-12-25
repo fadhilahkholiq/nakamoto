@@ -22,7 +22,7 @@ export interface TranslationDictionary {
     attributionMiddle: string;
     internetArchive: string;
     attributionSuffix: string;
-    privacyNote: string;
+    copyrightPrefix: string;
     aboutLink: string;
     categoriesLink: string;
     privacyLink: string;

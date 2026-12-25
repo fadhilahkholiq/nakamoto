@@ -477,32 +477,32 @@ export function ReaderShell({ ocaid }: ReaderShellProps) {
 
       {/* Auto-hiding Top HUD */}
       <header
-        className={`fixed inset-x-0 top-0 z-30 flex h-14 items-center justify-between gap-3 border-b border-[var(--reader-border)] bg-[var(--reader-surface)]/95 px-3 backdrop-blur-sm transition-[transform,opacity] duration-200 ease-out md:px-5 ${
+        className={`fixed inset-x-0 top-0 z-30 flex h-14 items-center justify-between gap-2 border-b border-[var(--reader-border)] bg-[var(--reader-surface)]/95 px-2.5 backdrop-blur-sm transition-[transform,opacity] duration-200 ease-out sm:gap-3 sm:px-3 md:px-5 ${
           hudVisible
             ? 'translate-y-0 opacity-100'
             : 'pointer-events-none -translate-y-full opacity-0'
         }`}
       >
-        <div className="flex min-w-0 items-center gap-2.5">
+        <div className="flex min-w-0 flex-1 items-center gap-2 sm:gap-2.5">
           <Link
             to={localizePath(`/book/${ocaid}`)}
             aria-label={t.reader.backToBook}
-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[var(--reader-border-ui)] text-[var(--reader-ink)] transition-opacity duration-150 hover:opacity-75 md:h-10 md:w-10"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[var(--reader-border-ui)] text-[var(--reader-ink)] transition-opacity duration-150 hover:opacity-75 sm:h-10 sm:w-10"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           </Link>
-          <span className="truncate text-body-sm-strong text-[var(--reader-ink)]">
+          <span className="truncate text-caption-md font-semibold text-[var(--reader-ink)] sm:text-body-sm-strong">
             {bookTitle}
           </span>
         </div>
 
-        <div className="flex shrink-0 items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-2">
           {canUseEpub && canUseScan && (
-            <div className="inline-flex h-10 items-center rounded-full border border-[var(--reader-border-ui)] p-0.5 md:h-9">
+            <div className="inline-flex h-9 items-center rounded-full border border-[var(--reader-border-ui)] p-0.5">
               <button
                 type="button"
                 onClick={() => setActiveMode('epub')}
-                className={`h-8 rounded-full px-3 text-button-sm transition-colors duration-150 md:h-7 ${
+                className={`h-7 rounded-full px-2 text-caption-md font-semibold transition-colors duration-150 sm:px-3 sm:text-button-sm ${
                   activeMode === 'epub'
                     ? 'bg-[var(--reader-ink)] text-[var(--reader-bg)]'
                     : 'text-[var(--reader-mute)] hover:text-[var(--reader-ink)]'
@@ -513,7 +513,7 @@ export function ReaderShell({ ocaid }: ReaderShellProps) {
               <button
                 type="button"
                 onClick={() => setActiveMode('iiif')}
-                className={`h-8 rounded-full px-3 text-button-sm transition-colors duration-150 md:h-7 ${
+                className={`h-7 rounded-full px-2 text-caption-md font-semibold transition-colors duration-150 sm:px-3 sm:text-button-sm ${
                   activeMode === 'iiif'
                     ? 'bg-[var(--reader-ink)] text-[var(--reader-bg)]'
                     : 'text-[var(--reader-mute)] hover:text-[var(--reader-ink)]'
@@ -528,7 +528,7 @@ export function ReaderShell({ ocaid }: ReaderShellProps) {
             type="button"
             onClick={() => setActiveDrawer('toc')}
             aria-label={t.reader.toc}
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--reader-border-ui)] text-[var(--reader-ink)] transition-opacity duration-150 hover:opacity-75 md:h-10 md:w-10"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--reader-border-ui)] text-[var(--reader-ink)] transition-opacity duration-150 hover:opacity-75 sm:h-10 sm:w-10"
           >
             <List className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -537,7 +537,7 @@ export function ReaderShell({ ocaid }: ReaderShellProps) {
             type="button"
             onClick={() => setActiveDrawer('notes')}
             aria-label={t.reader.notes}
-            className="relative flex h-11 w-11 items-center justify-center rounded-full border border-[var(--reader-border-ui)] text-[var(--reader-ink)] transition-opacity duration-150 hover:opacity-75 md:h-10 md:w-10"
+            className="relative flex h-9 w-9 items-center justify-center rounded-full border border-[var(--reader-border-ui)] text-[var(--reader-ink)] transition-opacity duration-150 hover:opacity-75 sm:h-10 sm:w-10"
           >
             <MessageSquareText className="h-4 w-4" aria-hidden="true" />
             {annotations.length > 0 && (
@@ -551,7 +551,7 @@ export function ReaderShell({ ocaid }: ReaderShellProps) {
             type="button"
             onClick={() => setActiveDrawer('settings')}
             aria-label={t.reader.settings}
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--reader-border-ui)] text-[var(--reader-ink)] transition-opacity duration-150 hover:opacity-75 md:h-10 md:w-10"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--reader-border-ui)] text-[var(--reader-ink)] transition-opacity duration-150 hover:opacity-75 sm:h-10 sm:w-10"
           >
             <SlidersHorizontal className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -640,11 +640,11 @@ export function ReaderShell({ ocaid }: ReaderShellProps) {
               : 'pointer-events-none translate-y-full opacity-0'
           }`}
         >
-          <span className="tabular-nums shrink-0 font-mono text-caption-md text-[var(--reader-mute)]">
-            {activeMode === 'iiif' && totalScanPages > 0
-              ? `${t.reader.pageLabel} ${currentScanPage} ${t.reader.ofLabel} ${totalScanPages}`
-              : `${Math.round(displayPercentage)}%`}
-          </span>
+          {activeMode === 'iiif' && totalScanPages > 0 && (
+            <span className="tabular-nums shrink-0 font-mono text-caption-md text-[var(--reader-mute)]">
+              {t.reader.pageLabel} {currentScanPage} {t.reader.ofLabel} {totalScanPages}
+            </span>
+          )}
 
           {activeMode === 'iiif' && totalScanPages > 1 ? (
             <input

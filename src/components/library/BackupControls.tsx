@@ -102,45 +102,45 @@ export function BackupControls({
 
   return (
     <div className="space-y-3">
-      <div className="flex flex-wrap gap-2.5">
+      <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-2.5">
         <button
           type="button"
           onClick={() => void handleExportBackup()}
           disabled={isBusy}
-          className="inline-flex min-h-[44px] items-center gap-2 rounded-md bg-secondary-bg px-4 text-button-md text-on-secondary transition-colors hover:bg-secondary-pressed disabled:opacity-60 md:h-10 md:min-h-0"
+          className="inline-flex min-h-[40px] items-center justify-center gap-2 rounded-md bg-secondary-bg px-3 text-button-sm text-on-secondary transition-colors hover:bg-secondary-pressed disabled:opacity-60 sm:min-h-[44px] sm:justify-start sm:px-4 sm:text-button-md md:h-10 md:min-h-0"
         >
-          <Download className="h-4 w-4" aria-hidden="true" />
-          <span>{t.library.exportBackup}</span>
+          <Download className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <span className="truncate">{t.library.exportBackup}</span>
         </button>
 
         <button
           type="button"
           onClick={() => fileInputRef.current?.click()}
           disabled={isBusy}
-          className="inline-flex min-h-[44px] items-center gap-2 rounded-md bg-secondary-bg px-4 text-button-md text-on-secondary transition-colors hover:bg-secondary-pressed disabled:opacity-60 md:h-10 md:min-h-0"
+          className="inline-flex min-h-[40px] items-center justify-center gap-2 rounded-md bg-secondary-bg px-3 text-button-sm text-on-secondary transition-colors hover:bg-secondary-pressed disabled:opacity-60 sm:min-h-[44px] sm:justify-start sm:px-4 sm:text-button-md md:h-10 md:min-h-0"
         >
-          <Upload className="h-4 w-4" aria-hidden="true" />
-          <span>{t.library.importBackup}</span>
+          <Upload className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <span className="truncate">{t.library.importBackup}</span>
         </button>
 
         <button
           type="button"
           onClick={onOpenNotesModal}
           disabled={!hasAnnotations}
-          className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-border-control bg-canvas px-4 text-button-md text-ink transition-colors duration-150 hover:bg-surface-card disabled:cursor-not-allowed disabled:opacity-50 md:h-10 md:min-h-0"
+          className="inline-flex min-h-[40px] items-center justify-center gap-2 rounded-md border border-border-control bg-canvas px-3 text-button-sm text-ink transition-colors duration-150 hover:bg-surface-card disabled:cursor-not-allowed disabled:opacity-50 sm:min-h-[44px] sm:justify-start sm:px-4 sm:text-button-md md:h-10 md:min-h-0"
         >
-          <FileText className="h-4 w-4" aria-hidden="true" />
-          <span>{t.library.exportNotes}</span>
+          <FileText className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <span className="truncate">{t.library.exportNotes}</span>
         </button>
 
         <button
           type="button"
           onClick={onOpenShareModal}
           disabled={!hasShelfBooks}
-          className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-border-control bg-canvas px-4 text-button-md text-ink transition-colors duration-150 hover:bg-surface-card disabled:cursor-not-allowed disabled:opacity-50 md:h-10 md:min-h-0"
+          className="inline-flex min-h-[40px] items-center justify-center gap-2 rounded-md border border-border-control bg-canvas px-3 text-button-sm text-ink transition-colors duration-150 hover:bg-surface-card disabled:cursor-not-allowed disabled:opacity-50 sm:min-h-[44px] sm:justify-start sm:px-4 sm:text-button-md md:h-10 md:min-h-0"
         >
-          <Share2 className="h-4 w-4" aria-hidden="true" />
-          <span>{t.library.shareShelfButton}</span>
+          <Share2 className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <span className="truncate">{t.library.shareShelfButton}</span>
         </button>
 
         <input

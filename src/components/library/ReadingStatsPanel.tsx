@@ -115,44 +115,46 @@ export function ReadingStatsPanel({
   return (
     <section
       aria-label={t.library.title}
-      className="space-y-5 rounded-lg border border-hairline-soft bg-surface-soft p-5 md:p-6"
+      className="space-y-4 rounded-lg border border-hairline-soft bg-surface-soft p-4 sm:space-y-5 sm:p-5 md:p-6"
     >
-      <div className="grid grid-cols-3 gap-3 sm:gap-4">
-        <div className="rounded-md border border-hairline-soft bg-canvas p-3.5 sm:p-4">
-          <p className="tabular-nums font-serif text-heading-xl font-semibold text-ink">
+      <div className="grid grid-cols-3 gap-2.5 sm:gap-4">
+        <div className="rounded-md border border-hairline-soft bg-canvas p-3 sm:p-4">
+          <p className="tabular-nums font-serif text-heading-lg font-semibold text-ink sm:text-heading-xl">
             {stats.finished}
           </p>
-          <p className="mt-1 text-caption-md text-mute sm:text-body-sm">
+          <p className="mt-0.5 text-caption-md text-mute sm:mt-1 sm:text-body-sm">
             {t.library.statsFinished}
           </p>
         </div>
 
-        <div className="rounded-md border border-hairline-soft bg-canvas p-3.5 sm:p-4">
-          <p className="tabular-nums font-serif text-heading-xl font-semibold text-ink">
+        <div className="rounded-md border border-hairline-soft bg-canvas p-3 sm:p-4">
+          <p className="tabular-nums font-serif text-heading-lg font-semibold text-ink sm:text-heading-xl">
             {stats.reading}
           </p>
-          <p className="mt-1 text-caption-md text-mute sm:text-body-sm">
+          <p className="mt-0.5 text-caption-md text-mute sm:mt-1 sm:text-body-sm">
             {t.library.statsReading}
           </p>
         </div>
 
-        <div className="rounded-md border border-hairline-soft bg-canvas p-3.5 sm:p-4">
-          <p className="tabular-nums font-serif text-heading-xl font-semibold text-ink">
+        <div className="rounded-md border border-hairline-soft bg-canvas p-3 sm:p-4">
+          <p className="tabular-nums font-serif text-heading-lg font-semibold text-ink sm:text-heading-xl">
             {stats.notesCount}
           </p>
-          <p className="mt-1 text-caption-md text-mute sm:text-body-sm">
+          <p className="mt-0.5 text-caption-md text-mute sm:mt-1 sm:text-body-sm">
             {t.library.statsNotes}
           </p>
         </div>
       </div>
 
       {(stats.topTopics.length > 0 || stats.topEras.length > 0) ? (
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-body-sm-strong text-ink">{t.library.statsTopTopics}:</span>
+        <div className="no-scrollbar flex flex-nowrap items-center gap-1.5 overflow-x-auto sm:flex-wrap sm:gap-2">
+          <span className="shrink-0 text-caption-md font-semibold text-ink sm:text-body-sm-strong">
+            {t.library.statsTopTopics}:
+          </span>
           {stats.topEras.map(([era, count]) => (
             <span
               key={era}
-              className="tabular-nums inline-flex items-center gap-1.5 rounded-full bg-surface-card px-3 py-1 text-caption-md font-medium text-ink"
+              className="tabular-nums inline-flex shrink-0 items-center gap-1.5 rounded-full bg-surface-card px-2.5 py-1 text-caption-md font-medium text-ink sm:px-3"
             >
               <span>{formatEraLabel(era)}</span>
               <span className="text-mute">({count})</span>
@@ -161,7 +163,7 @@ export function ReadingStatsPanel({
           {stats.topTopics.map(([topic, count]) => (
             <span
               key={topic}
-              className="tabular-nums inline-flex items-center gap-1.5 rounded-full bg-canvas px-3 py-1 text-caption-md font-medium text-body"
+              className="tabular-nums inline-flex shrink-0 items-center gap-1.5 rounded-full bg-canvas px-2.5 py-1 text-caption-md font-medium text-body sm:px-3"
             >
               <span>{topic}</span>
               <span className="text-mute">({count})</span>

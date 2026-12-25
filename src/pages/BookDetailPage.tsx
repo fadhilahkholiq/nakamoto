@@ -401,9 +401,9 @@ export function BookDetailPage() {
           ]}
         />
 
-        <article className="grid gap-6 rounded-lg bg-surface-soft p-5 md:grid-cols-[240px_1fr] md:p-6 lg:grid-cols-[260px_1fr] lg:gap-8">
+        <article className="grid gap-4 rounded-lg bg-surface-soft p-4 sm:gap-6 sm:p-5 md:grid-cols-[240px_1fr] md:p-6 lg:grid-cols-[260px_1fr] lg:gap-8">
           <div className="mx-auto w-full max-w-[240px] space-y-3 md:max-w-none">
-            <div className="mx-auto aspect-[2/3] w-44 overflow-hidden rounded-md border border-hairline-soft bg-surface-card shadow-sm md:w-full">
+            <div className="mx-auto aspect-[2/3] w-36 overflow-hidden rounded-md border border-hairline-soft bg-surface-card shadow-sm sm:w-44 md:w-full">
               <BookCover
                 ocaid={ocaid}
                 title={title}
@@ -414,7 +414,9 @@ export function BookDetailPage() {
             </div>
 
             {!isRestricted && (
-              <PeekInsideStrip ocaid={ocaid} hasIiif={hasIiif} bookTitle={title} />
+              <div className="hidden md:block">
+                <PeekInsideStrip ocaid={ocaid} hasIiif={hasIiif} bookTitle={title} />
+              </div>
             )}
           </div>
 
@@ -522,7 +524,7 @@ export function BookDetailPage() {
                       onFocus={() => {
                         void import('./ReaderPage');
                       }}
-                      className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-primary px-5 text-button-md text-on-primary transition-colors duration-150 hover:bg-primary-pressed md:h-10 md:min-h-0"
+                      className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-primary px-5 text-button-md text-on-primary transition-colors duration-150 hover:bg-primary-pressed sm:w-auto md:h-10 md:min-h-0"
                     >
                       <BookOpen className="h-4 w-4" aria-hidden="true" />
                       <span className="tabular-nums">
@@ -598,6 +600,10 @@ export function BookDetailPage() {
                     </button>
                   </div>
                 )}
+
+                <div className="pt-1 md:hidden">
+                  <PeekInsideStrip ocaid={ocaid} hasIiif={hasIiif} bookTitle={title} />
+                </div>
               </div>
             )}
 

@@ -20,7 +20,11 @@ export function ShelfTabs({ activeTab, onChange, counts }: ShelfTabsProps) {
   ];
 
   return (
-    <div className="flex flex-wrap gap-2" role="tablist" aria-label={t.library.title}>
+    <div
+      className="no-scrollbar -mx-3 flex flex-nowrap gap-2 overflow-x-auto px-3 sm:mx-0 sm:flex-wrap sm:px-0"
+      role="tablist"
+      aria-label={t.library.title}
+    >
       {tabs.map((tab) => {
         const isActive = activeTab === tab.key;
         return (
@@ -30,7 +34,7 @@ export function ShelfTabs({ activeTab, onChange, counts }: ShelfTabsProps) {
             role="tab"
             aria-selected={isActive}
             onClick={() => onChange(tab.key)}
-            className={`inline-flex min-h-[44px] items-center gap-2 rounded-full px-4 py-2 text-button-md transition-colors md:min-h-[40px] ${
+            className={`inline-flex min-h-[40px] shrink-0 items-center gap-2 rounded-full px-3.5 py-1.5 text-button-sm transition-colors sm:px-4 sm:py-2 sm:text-button-md md:min-h-[40px] ${
               isActive
                 ? 'bg-ink text-on-dark'
                 : 'bg-surface-card text-ink hover:bg-secondary-bg'

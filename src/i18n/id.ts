@@ -25,7 +25,7 @@ export const id: TranslationDictionary = {
     attributionMiddle: ' dan ',
     internetArchive: 'Internet Archive',
     attributionSuffix: '.',
-    privacyNote: 'Rak, progres halaman, dan catatan tersimpan 100% lokal di browser tanpa login; halaman katalog publik dapat menayangkan iklan.',
+    copyrightPrefix: 'Hak Cipta',
     aboutLink: 'Tentang & FAQ Domain Publik',
     categoriesLink: 'Direktori Kategori',
     privacyLink: 'Kebijakan Privasi',
