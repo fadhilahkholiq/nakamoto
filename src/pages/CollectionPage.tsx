@@ -1,4 +1,4 @@
-import { Compass, Loader2, RotateCcw } from 'lucide-react';
+import { Loader2, RotateCcw } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { AdSlot } from '../components/common/AdSlot';
@@ -8,6 +8,7 @@ import {
   buildBreadcrumbListJsonLd,
 } from '../components/common/Breadcrumbs';
 import { SelectMenu } from '../components/common/SelectMenu';
+import { CollectionSkeleton } from '../components/common/Skeleton';
 import { BookCard } from '../components/hub/BookCard';
 import type { DurationFilter, EraFilter } from '../components/hub/DiscoveryFilters';
 import { HubLayout } from '../components/layout/HubLayout';
@@ -17,7 +18,10 @@ import { getSiteUrl, usePageMeta } from '../hooks/usePageMeta';
 import { useSavedOcaids } from '../hooks/useSavedOcaids';
 import { useSubjectBrowse } from '../hooks/useSubjectBrowse';
 import { useTranslation } from '../i18n/useTranslation';
-import { loadCuratedCatalog } from '../services/catalogService';
+import {
+  getCachedCuratedCatalog,
+  loadCuratedCatalog,
+} from '../services/catalogService';
 import {
   getArchiveThumbnailUrl,
   getOpenLibraryCoverUrl,
@@ -38,8 +42,10 @@ export function CollectionPage() {
   const { id = '' } = useParams<{ id: string }>();
   const { locale, t, localizePath } = useTranslation();
 
-  const [catalog, setCatalog] = useState<CuratedCatalog | null>(null);
-  const [loaded, setLoaded] = useState(false);
+  const [catalog, setCatalog] = useState<CuratedCatalog | null>(() =>
+    getCachedCuratedCatalog(),
+  );
+  const [loaded, setLoaded] = useState(() => getCachedCuratedCatalog() !== null);
   const [progressMap, setProgressMap] = useState<Record<string, number>>({});
   const [selectedDuration, setSelectedDuration] = useState<DurationFilter>('all');
   const [selectedEra, setSelectedEra] = useState<EraFilter>('all');
@@ -52,7 +58,9 @@ export function CollectionPage() {
 
   useEffect(() => {
     const controller = new AbortController();
-    setLoaded(false);
+    if (!getCachedCuratedCatalog()) {
+      setLoaded(false);
+    }
     loadCuratedCatalog(controller.signal)
       .then((data) => {
         setCatalog(data);
@@ -257,38 +265,31 @@ export function CollectionPage() {
 
   return (
     <HubLayout>
-      <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-        <Breadcrumbs
-          items={[
-            { label: t.nav.home, to: localizePath('/') },
-            { label: t.nav.categories, to: localizePath('/categories') },
-            ...(collection ? [{ label: collection.title[locale] }] : []),
-          ]}
-        />
-        <BackLink to={localizePath('/categories')} label={t.subject.allCategoriesLink} />
-      </div>
-
       {!loaded || !collection ? (
-        <div className="space-y-8">
-          <div className="h-32 rounded-md bg-surface-soft" />
-          <div className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 lg:gap-x-5">
-            {Array.from({ length: 5 }).map((_, index) => (
-              <div key={index} className="aspect-[2/3] rounded-md bg-surface-card" />
-            ))}
-          </div>
-        </div>
+        <CollectionSkeleton />
       ) : (
         <div className="space-y-10">
-          <header className="space-y-4 border-b border-hairline-soft pb-7">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs
+              items={[
+                { label: t.nav.home, to: localizePath('/') },
+                { label: t.nav.categories, to: localizePath('/categories') },
+                { label: collection.title[locale] },
+              ]}
+            />
+            <BackLink to={localizePath('/categories')} label={t.subject.allCategoriesLink} />
+          </div>
+          <header className="space-y-3 border-b border-hairline-soft pb-5">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <h1 className="font-serif text-display-lg-mobile font-bold text-ink md:text-display-lg">
                 {collection.title[locale]}
               </h1>
               <span className="tabular-nums text-body-sm text-mute">
-                {filteredBooks.length} {t.home.booksCount}
+                {filteredBooks.length + (liveBrowse.hasStarted ? liveBrowse.entries.length : 0)}{' '}
+                {t.home.booksCount}
               </span>
             </div>
-            <p className="max-w-4xl text-body-md leading-relaxed text-body">
+            <p className="max-w-2xl text-body-md leading-relaxed text-body">
               {collection.editorial_intro?.[locale] ?? collection.description[locale]}
             </p>
 
@@ -365,7 +366,8 @@ export function CollectionPage() {
               </div>
             )}
 
-            {filteredBooks.length === 0 ? (
+            {filteredBooks.length === 0 &&
+            (!liveBrowse.hasStarted || (!liveBrowse.isLoading && liveBrowse.entries.length === 0)) ? (
               <div className="rounded-md bg-surface-soft p-8 text-center text-body-sm text-mute">
                 {t.home.emptyFilteredCatalog}
               </div>
@@ -397,126 +399,80 @@ export function CollectionPage() {
                     }
                   />
                 ))}
+
+                {liveBrowse.hasStarted &&
+                  liveBrowse.entries.map(({ ocaid, result }) => (
+                    <BookCard
+                      key={ocaid}
+                      ocaid={ocaid}
+                      title={result.title}
+                      authors={result.author_name ?? []}
+                      coverId={result.cover_i ?? null}
+                      formatLabel={t.common.publicBadge}
+                      progressPercentage={progressMap[ocaid]}
+                      isSaved={savedOcaids.has(ocaid)}
+                      onToggleSave={() =>
+                        void toggleSaveBook({
+                          ocaid,
+                          workKey: result.key,
+                          title: result.title,
+                          authors: result.author_name ?? [],
+                          coverId: result.cover_i ?? null,
+                          firstPublishYear: result.first_publish_year ?? null,
+                        })
+                      }
+                    />
+                  ))}
+
+                {liveBrowse.isLoading &&
+                  Array.from({ length: 7 }).map((_, index) => (
+                    <div key={`skeleton-${index}`} className="animate-pulse space-y-2.5 motion-reduce:animate-none">
+                      <div className="aspect-[2/3] rounded-md bg-surface-card" />
+                      <div className="h-4 w-3/4 rounded-sm bg-surface-card" />
+                      <div className="h-3 w-1/2 rounded-sm bg-surface-soft" />
+                    </div>
+                  ))}
               </div>
             )}
-          </section>
 
-          {/* Bottom On-Demand Live Open Library Browsing */}
-          <section
-            aria-labelledby="collection-live-heading"
-            className="space-y-6 border-t border-hairline-soft pt-8"
-          >
-            <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
-              <div className="max-w-2xl space-y-1">
-                <h2
-                  id="collection-live-heading"
-                  className="text-heading-lg font-semibold text-ink"
-                >
-                  {t.collection.liveSectionTitle}
-                </h2>
-                <p className="text-body-sm text-mute">{t.collection.liveSectionSubtitle}</p>
-              </div>
-
-              {!liveBrowse.hasStarted && (
+            {liveBrowse.error ? (
+              <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                <p className="text-body-sm text-error">{t.collection.liveError}</p>
                 <button
                   type="button"
-                  onClick={liveBrowse.startExplore}
-                  className="inline-flex min-h-[44px] shrink-0 items-center gap-2 self-start rounded-full bg-ink px-5 text-button-md text-on-dark transition-colors hover:bg-charcoal"
+                  onClick={liveBrowse.retry}
+                  className="inline-flex min-h-[44px] items-center rounded-full bg-secondary-bg px-4 text-button-sm text-on-secondary hover:bg-secondary-pressed"
                 >
-                  <Compass className="h-4 w-4" aria-hidden="true" />
-                  <span>{t.collection.exploreLiveButton}</span>
+                  {t.common.retry}
                 </button>
-              )}
-            </div>
-
-            {liveBrowse.hasStarted && (
-              <div className="space-y-6">
-                {liveBrowse.isLoading ? (
-                  <div className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7 lg:gap-x-5">
-                    {Array.from({ length: 7 }).map((_, index) => (
-                      <div key={index} className="space-y-2.5">
-                        <div className="aspect-[2/3] rounded-md bg-surface-card" />
-                        <div className="h-4 w-3/4 rounded-sm bg-surface-card" />
-                        <div className="h-3 w-1/2 rounded-sm bg-surface-soft" />
-                      </div>
-                    ))}
-                  </div>
-                ) : liveBrowse.error && liveBrowse.entries.length === 0 ? (
-                  <div className="rounded-md border border-hairline bg-canvas p-6 text-center">
-                    <p className="text-body-sm text-error">{t.collection.liveError}</p>
-                    <button
-                      type="button"
-                      onClick={liveBrowse.retry}
-                      className="mt-4 inline-flex min-h-[44px] items-center rounded-full bg-secondary-bg px-4 text-button-md text-on-secondary hover:bg-secondary-pressed"
-                    >
-                      {t.common.retry}
-                    </button>
-                  </div>
-                ) : liveBrowse.entries.length === 0 ? (
-                  <p className="rounded-md bg-surface-soft p-6 text-center text-body-sm text-mute">
-                    {t.collection.liveEmpty}
-                  </p>
-                ) : (
-                  <>
-                    <div className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7 lg:gap-x-5">
-                      {liveBrowse.entries.map(({ ocaid, result }) => (
-                        <BookCard
-                          key={ocaid}
-                          ocaid={ocaid}
-                          title={result.title}
-                          authors={result.author_name ?? []}
-                          coverId={result.cover_i ?? null}
-                          formatLabel={t.common.publicBadge}
-                          progressPercentage={progressMap[ocaid]}
-                          isSaved={savedOcaids.has(ocaid)}
-                          onToggleSave={() =>
-                            void toggleSaveBook({
-                              ocaid,
-                              workKey: result.key,
-                              title: result.title,
-                              authors: result.author_name ?? [],
-                              coverId: result.cover_i ?? null,
-                              firstPublishYear: result.first_publish_year ?? null,
-                            })
-                          }
-                        />
-                      ))}
-                    </div>
-
-                    {liveBrowse.error && (
-                      <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-                        <p className="text-body-sm text-error">{t.collection.liveError}</p>
-                        <button
-                          type="button"
-                          onClick={liveBrowse.retry}
-                          className="inline-flex min-h-[44px] items-center rounded-full bg-secondary-bg px-4 text-button-sm text-on-secondary hover:bg-secondary-pressed"
-                        >
-                          {t.common.retry}
-                        </button>
-                      </div>
-                    )}
-
-                    {liveBrowse.hasMore && !liveBrowse.error && (
-                      <div className="flex justify-center pt-2">
-                        <button
-                          type="button"
-                          disabled={liveBrowse.isLoadingMore}
-                          onClick={liveBrowse.loadMore}
-                          className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-hairline bg-canvas px-6 text-button-md text-ink transition-colors hover:border-border-control hover:bg-surface-card disabled:opacity-60"
-                        >
-                          {liveBrowse.isLoadingMore && (
-                            <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
-                          )}
-                          <span>
-                            {liveBrowse.isLoadingMore
-                              ? t.collection.loadingMore
-                              : t.collection.loadMoreButton}
-                          </span>
-                        </button>
-                      </div>
-                    )}
-                  </>
-                )}
+              </div>
+            ) : liveBrowse.hasStarted &&
+              !liveBrowse.isLoading &&
+              liveBrowse.entries.length === 0 ? (
+              <p className="pt-2 text-center text-body-sm text-mute">
+                {t.collection.liveEmpty}
+              </p>
+            ) : (!liveBrowse.hasStarted || liveBrowse.hasMore) && (
+              <div className="flex justify-center pt-2">
+                <button
+                  type="button"
+                  disabled={liveBrowse.isLoading || liveBrowse.isLoadingMore}
+                  onClick={
+                    liveBrowse.hasStarted
+                      ? liveBrowse.loadMore
+                      : liveBrowse.startExplore
+                  }
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-hairline bg-canvas px-6 text-button-md text-ink transition-colors hover:border-border-control hover:bg-surface-card disabled:opacity-60"
+                >
+                  {(liveBrowse.isLoading || liveBrowse.isLoadingMore) && (
+                    <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+                  )}
+                  <span>
+                    {liveBrowse.isLoading || liveBrowse.isLoadingMore
+                      ? t.collection.loadingMore
+                      : t.collection.loadMoreButton}
+                  </span>
+                </button>
               </div>
             )}
           </section>

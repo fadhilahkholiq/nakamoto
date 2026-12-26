@@ -43,8 +43,8 @@ COLLECTIONS: list[dict[str, Any]] = [
             "en": "Classic novels, short stories, poetry, drama, and public domain speculative fiction.",
         },
         "editorial_intro": {
-            "id": "Himpunan novel, kumpulan cerita, dan karya imajinatif dari abad ke-18 hingga awal abad ke-20 yang terus menjadi tolok ukur sastra dunia. Setiap edisi terverifikasi terbuka untuk dibaca langsung di browser.",
-            "en": "Novels, short fiction, and imaginative classics from the 18th to early 20th century that remain cornerstones of world literature. Every edition is verified open-access for browser reading.",
+            "id": "Novel, puisi, drama, dan kisah klasik dari abad ke-18 hingga awal abad ke-20 dalam edisi asli domain publik.",
+            "en": "Classic novels, poetry, drama, and speculative fiction from the 18th to early 20th century in unaltered public domain editions.",
         },
         "openlibrary_query": "classic literature",
         "subtopics": [
@@ -64,8 +64,8 @@ COLLECTIONS: list[dict[str, Any]] = [
             "en": "Ancient civilizations, modern chronicles, and Asian and Indonesian historical records.",
         },
         "editorial_intro": {
-            "id": "Karya historiografi dunia, kronik kerajaan, serta catatan peristiwa masa lalu yang merangkai pemahaman kita tentang perubahan masyarakat lintas zaman.",
-            "en": "Foundational historical chronicles, ancient surveys, and regional histories documenting how civilizations evolved across centuries.",
+            "id": "Kronik peradaban kuno, catatan saksi mata ekspedisi, dan karya historiografi klasik lintas zaman.",
+            "en": "Ancient chronicles, eyewitness expedition accounts, and foundational histories from across eras and regions.",
         },
         "openlibrary_query": "world history",
         "subtopics": [
@@ -84,8 +84,8 @@ COLLECTIONS: list[dict[str, Any]] = [
             "en": "Classical dialogues, ethics, logic, political philosophy, and Stoic notebooks.",
         },
         "editorial_intro": {
-            "id": "Dari dialog Yunani Kuno hingga refleksi Stoa Romawi dan risalah etika pencerahan. Bacaan reflektif yang dirancang untuk dinikmati perlahan satu bab setiap waktu.",
-            "en": "From Athenian dialogues to Roman Stoicism and Enlightenment treatises on ethics and civic life, suited to unhurried reading.",
+            "id": "Dialog Yunani Kuno, catatan Stoa Romawi, etika, logika, dan pemikiran politik klasik.",
+            "en": "Classical dialogues, Roman Stoic notebooks, ethics, logic, and foundational political philosophy.",
         },
         "openlibrary_query": "philosophy",
         "subtopics": [
@@ -104,8 +104,8 @@ COLLECTIONS: list[dict[str, Any]] = [
             "en": "Biographies, autobiographies, collected letters, and personal diaries of historical figures.",
         },
         "editorial_intro": {
-            "id": "Kesaksian langsung berupa memoar, surat pribadi, dan catatan harian yang memperlihatkan pergulatan pikiran serta keseharian para pemikir dan penjelajah masa lampau.",
-            "en": "Firsthand accounts, letters, and personal journals revealing the daily thoughts and turning points of historical figures.",
+            "id": "Autobiografi, catatan harian, kesaksian sejarah, dan surat pribadi tokoh lintas zaman.",
+            "en": "Autobiographies, diaries, historical testimonies, and collected letters of notable figures.",
         },
         "openlibrary_query": "biography",
         "subtopics": [
@@ -123,8 +123,8 @@ COLLECTIONS: list[dict[str, Any]] = [
             "en": "Natural history, classical physics, astronomy, evolutionary biology, and mathematics.",
         },
         "editorial_intro": {
-            "id": "Risalah dan observasi lapangan yang mengubah cara manusia membaca alam semesta, dari asal-usul spesies hingga hukum gerak dan pengamatan bintang.",
-            "en": "Landmark treatises and field observations that transformed how humanity understands life, matter, and the cosmos.",
+            "id": "Karya monumental sejarah alam, biologi evolusioner, fisika klasik, astronomi, dan observasi lapangan.",
+            "en": "Landmark works in natural history, evolutionary biology, classical physics, astronomy, and field observation.",
         },
         "openlibrary_query": "natural history",
         "subtopics": [
@@ -143,8 +143,8 @@ COLLECTIONS: list[dict[str, Any]] = [
             "en": "Fine arts history, architectural theory, music, design principles, and early photography.",
         },
         "editorial_intro": {
-            "id": "Buku bergambar dan risalah estetika klasik tentang proporsi bangunan, sejarah seni lukis, partitur musik, serta teknik cetak dan fotografi awal.",
-            "en": "Illustrated editions and classical aesthetics on architectural proportion, painting history, music, and early craft.",
+            "id": "Risalah estetika, teori arsitektur klasik, sejarah seni rupa, musik, serta buku bergambar cetakan awal.",
+            "en": "Classical treatises on aesthetics, architecture, fine arts history, music, and early illustrated printings.",
         },
         "openlibrary_query": "art",
         "subtopics": [
@@ -163,8 +163,8 @@ COLLECTIONS: list[dict[str, Any]] = [
             "en": "Classical economics, sociology, anthropology, political science, and jurisprudence.",
         },
         "editorial_intro": {
-            "id": "Karya rujukan awal yang membahas struktur masyarakat, ekonomi politik, tradisi budaya, dan gagasan keadilan serta hukum publik.",
-            "en": "Foundational texts examining economic exchange, social organization, cultural anthropology, and constitutional law.",
+            "id": "Teks klasik tentang ekonomi politik, struktur masyarakat, antropologi budaya, dan tata hukum.",
+            "en": "Foundational texts on political economy, social structure, cultural anthropology, and jurisprudence.",
         },
         "openlibrary_query": "political science",
         "subtopics": [
@@ -183,8 +183,8 @@ COLLECTIONS: list[dict[str, Any]] = [
             "en": "Classic children’s fiction, fairy tales, folklore collections, and world mythology.",
         },
         "editorial_intro": {
-            "id": "Kisah fantasi, dongeng lintas budaya, dan mitologi klasik yang kerap hadir disertai ilustrasi cukil kayu asli dari edisi cetakan abad ke-19.",
-            "en": "Imaginative children’s classics, fairy tales, and myths, many accompanied by the original illustrations of their first printings.",
+            "id": "Kisah klasik anak, dongeng lintas budaya, fabel, dan mitologi dunia dengan banyak ilustrasi asli.",
+            "en": "Timeless children’s fiction, fairy tales, fables, and world mythology—many preserving original illustrations.",
         },
         "openlibrary_query": "fairy tales",
         "subtopics": [
@@ -202,8 +202,8 @@ COLLECTIONS: list[dict[str, Any]] = [
             "en": "Ocean voyages, overland expeditions, historical geography, and travel narratives.",
         },
         "editorial_intro": {
-            "id": "Narasi penjelajahan laut dan ekspedisi lintas benua yang merekam bentang alam, pelabuhan, serta pertemuan antarbudaya di era pelayaran layar hingga uap.",
-            "en": "Narratives of sea voyages and overland expeditions recording landscapes, ports, and cross-cultural encounters.",
+            "id": "Catatan pelayaran samudra, ekspedisi darat, peta lama, dan narasi penjelajahan klasik.",
+            "en": "Sea voyages, overland expeditions, historical geography, and classic travel narratives.",
         },
         "openlibrary_query": "voyages and travels",
         "subtopics": [
@@ -221,8 +221,8 @@ COLLECTIONS: list[dict[str, Any]] = [
             "en": "World religions, historical sacred texts, theology, and comparative religion.",
         },
         "editorial_intro": {
-            "id": "Naskah kajian keagamaan, sejarah tradisi rohani dunia, serta studi perbandingan agama dari koleksi perpustakaan publik terbuka.",
-            "en": "Historical studies of world spiritual traditions, theological essays, and comparative religion in open library archives.",
+            "id": "Kajian sejarah tradisi rohani dunia, teks keagamaan bersejarah, teologi, dan studi perbandingan agama.",
+            "en": "Historical studies of world faith traditions, sacred texts, theology, and comparative religion.",
         },
         "openlibrary_query": "religion",
         "subtopics": [

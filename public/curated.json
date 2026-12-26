@@ -18,8 +18,8 @@
         "en": "Classic novels, short stories, poetry, drama, and public domain speculative fiction."
       },
       "editorial_intro": {
-        "id": "Koleksi Sastra dan Fiksi menghimpun karya imajinatif terpenting dari abad ke-18 hingga awal abad ke-20 yang kini berada di domain publik. Mulai dari novel realisme sosial Jane Austen dan Charlotte Brontë, fiksi gotik Mary Shelley dan Bram Stoker, kisah deduksi Arthur Conan Doyle, hingga fiksi spekulatif awal H. G. Wells. Membaca edisi domain publik memungkinkan Anda menelusuri bahasa asli pengarang secara utuh, lengkap dengan ejaan dan struktur bab orisinal sebagaimana pertama kali dicetak. Untuk pembaca yang baru memulai, novel pendek berdurasi ringkas seperti The Time Machine atau kisah pendek Sherlock Holmes dapat diselesaikan dalam beberapa sesi malam. Sementara itu, karya berdurasi panjang seperti Moby-Dick, Jane Eyre, dan The Odyssey sangat cocok dinikmati perlahan satu atau dua bab setiap hari dengan memanfaatkan fitur pembatas halaman lokal dan sorotan catatan tepi langsung di browser Nakamoto.",
-        "en": "The Literature and Fiction collection brings together foundational works of imaginative writing from the eighteenth through the early twentieth century now freely available in the public domain. Inside this shelf you will find Regency social comedy by Jane Austen, Victorian moral drama by Charlotte Brontë, foundational Gothic and speculative fiction by Mary Shelley, Bram Stoker, and H. G. Wells, as well as the detective stories of Arthur Conan Doyle. Reading open editions lets you engage with the author’s unaltered prose, chapter cadence, and period diction rather than heavily abridged summaries. If you prefer a brisk starting point, short novellas and episodic stories can be finished across two or three quiet evenings, while sprawling epics like Moby-Dick and The Odyssey reward unhurried daily reading with local progress sync and personal marginalia stored privately in your browser."
+        "id": "Novel, puisi, drama, dan kisah klasik dari abad ke-18 hingga awal abad ke-20 dalam edisi asli domain publik.",
+        "en": "Classic novels, poetry, drama, and speculative fiction from the 18th to early 20th century in unaltered public domain editions."
       },
       "openlibrary_query": "classic literature",
       "subtopics": [
@@ -84,8 +84,8 @@
         "en": "Ancient civilizations, modern chronicles, and Asian and Indonesian historical records."
       },
       "editorial_intro": {
-        "id": "Rak Sejarah di Nakamoto menyajikan kronik peradaban kuno, catatan saksi mata ekspedisi, serta karya historiografi klasik yang tetap relevan sebagai sumber primer penelitian maupun bacaan umum. Dari catatan kampanye militer Xenophon dalam Anabasis, kisah peradaban awal Yunani karya Herodotus, hingga studi mendalam mengenai Mesir Kuno, Babilonia, dan Kemaharajaan Romawi oleh Edward Gibbon. Setiap buku dalam koleksi ini membuka jendela langsung menuju cara sejarawan masa lampau merekam peristiwa politik, pergantian kekuasaan, dan kehidupan masyarakat di zamannya. Pembaca disarankan memadukan filter era terbit serta estimasi durasi baca agar mudah menemukan bacaan pengantar sebelum melangkah ke jilid sejarah multivolume. Semua edisi telah diverifikasi berstatus akses terbuka di Internet Archive sehingga Anda dapat membaca teks reflowable maupun memeriksa pindaian cetakan aslinya tanpa memerlukan akun pinjaman.",
-        "en": "Our History shelf gathers ancient chronicles, classical historiography, and regional historical records that continue to serve as vital primary-source reading. Spanning Herodotus and Xenophon’s firsthand narrative of the Anabasis to surveys of ancient Egypt, Mesopotamia, and Edward Gibbon’s sweeping portrait of the Roman Empire, these volumes reveal how past observers understood political upheaval, empire, and civic life. Comparing historical writing across eras helps highlight how methods of evidence and storytelling evolved from classical antiquity to the nineteenth century. You can use the reading-length and publication-era filters below to pick a concise narrative before tackling multi-volume histories. Every title listed here is verified openly accessible in Internet Archive’s public collections, enabling both clean reflowable EPUB reading and side-by-side inspection of the original historical page scans without borrowing queues."
+        "id": "Kronik peradaban kuno, catatan saksi mata ekspedisi, dan karya historiografi klasik lintas zaman.",
+        "en": "Ancient chronicles, eyewitness expedition accounts, and foundational histories from across eras and regions."
       },
       "openlibrary_query": "world history",
       "subtopics": [
@@ -142,8 +142,8 @@
         "en": "Classical dialogues, ethics, logic, political philosophy, and Stoic notebooks."
       },
       "editorial_intro": {
-        "id": "Koleksi Filsafat dan Pemikiran memuat teks-teks landasan tentang etika, kebijaksanaan praktis, logika, tata negara, dan refleksi batin lintas peradaban. Di dalamnya terhimpun dialog klasik Plato dalam The Republic, risalah strategi dan pengendalian diri karya Sun Tzu, catatan harian pribadi Kaisar Marcus Aurelius dalam Meditations, hingga pemikiran politik Machiavelli serta tradisi Stoa. Berbeda dari buku teks modern yang penuh ringkasan sekunder, membaca langsung teks utama filsafat melatih ketelitian menimbang argumen dan dialog dari sumbernya. Buku berbentuk aforisme atau bab pendek seperti Meditations dan The Art of War sangat ideal dibaca perlahan beberapa paragraf setiap pagi untuk bahan renungan. Sedangkan dialog panjang seperti karya Plato lebih nikmat ditelusuri menggunakan fitur bookmark dan catatan sorotan warna di Mode Teks Nakamoto agar benang merah argumennya mudah ditinjau kembali.",
-        "en": "The Philosophy collection curates enduring primary texts on ethics, practical wisdom, logic, political order, and disciplined self-examination across cultures. Readers can move directly from Plato’s Athenian dialogues in The Republic and Sun Tzu’s concise maxims on foresight to Marcus Aurelius’s private Stoic notebooks, Machiavelli’s statecraft, and nineteenth-century studies of classical ethical schools. Engaging with original philosophical prose rather than secondhand textbooks sharpens how you follow an argument, question assumptions, and trace ideas across centuries. Aphoristic and chapter-brief works like Meditations or The Art of War lend themselves naturally to a slow morning routine of a few paragraphs at a time, whereas sustained dialogues reward careful pacing with Nakamoto’s inline highlights, personal margin notes, and instant Markdown export."
+        "id": "Dialog Yunani Kuno, catatan Stoa Romawi, etika, logika, dan pemikiran politik klasik.",
+        "en": "Classical dialogues, Roman Stoic notebooks, ethics, logic, and foundational political philosophy."
       },
       "openlibrary_query": "philosophy",
       "subtopics": [
@@ -200,8 +200,8 @@
         "en": "Biographies, autobiographies, collected letters, and personal diaries of historical figures."
       },
       "editorial_intro": {
-        "id": "Kategori Biografi dan Memoar menyatukan catatan harian, autobiografi klasik, kesaksian sejarah, serta karya reflektif yang memperlihatkan sisi paling manusiawi dari tokoh lintas zaman. Mulai dari pengakuan spiritual dan pergulatan intelektual Agustinus dalam Confessions, catatan pribadi Kaisar Romawi Marcus Aurelius, kesaksian kelam perbudakan oleh Solomon Northup dalam Twelve Years a Slave, hingga catatan harian Anne Frank. Melalui tulisan orang pertama, pembaca tidak hanya melihat garis besar peristiwa besar dunia, tetapi juga merasakan kegelisahan harian, keteguhan prinsip, serta detail kehidupan sosial yang kerap luput dari buku sejarah umum. Gunakan filter durasi baca untuk memisahkan memoar ringkas sekali duduk dari biografi panjang beratus halaman. Seluruh edisi dapat disimpan ke rak pribadi secara lokal di browser sehingga kutipan-kutipan berharga dapat langsung diubah menjadi kartu kutipan atau diekspor sebagai catatan Markdown.",
-        "en": "Biography and Memoir brings together autobiographical confessions, historical testimonies, personal journals, and intimate portraits spanning antiquity to the modern era. Highlights include Augustine’s inward-looking Confessions, Marcus Aurelius’s self-addressed reflections, Solomon Northup’s indispensable firsthand account Twelve Years a Slave, and Anne Frank’s enduring diary. First-person historical writing offers something conventional chronicles rarely capture: the texture of everyday resilience, moral doubt, and private turning points told in the writer’s own cadence. Whether you are researching primary biographical sources or seeking reflective human stories, our length and era filters make it straightforward to choose a brief memoir or an extended life narrative, with full support for offline-resilient browser progress tracking and one-click citation generation."
+        "id": "Autobiografi, catatan harian, kesaksian sejarah, dan surat pribadi tokoh lintas zaman.",
+        "en": "Autobiographies, diaries, historical testimonies, and collected letters of notable figures."
       },
       "openlibrary_query": "biography",
       "subtopics": [
@@ -250,8 +250,8 @@
         "en": "Natural history, classical physics, astronomy, evolutionary biology, and mathematics."
       },
       "editorial_intro": {
-        "id": "Rak Sains dan Alam menghimpun karya monumental sejarah alam, biologi evolusioner, filsafat alam, hingga observasi lapangan yang membentuk cara pandang sains modern. Dari risalah filosofis alam semesta Lucretius dalam De rerum natura, ensiklopedia alam kuno karya Plinius dalam Naturalis historia, hingga karya penentu zaman Charles Darwin dalam On the Origin of Species dan refleksi ekologi Henry David Thoreau dalam Walden. Membaca buku sains klasik memperlihatkan bagaimana para perintis ilmiah menyusun bukti pengamatan dengan bahasa naratif yang jernih dan masih dapat diikuti pembaca umum. Banyak edisi ilmiah lama di Internet Archive juga memuat ilustrasi cukil kayu atau tabel pindaian asli yang paling tepat dinikmati melalui Mode Pindaian IIIF beresolusi tinggi sambil menyimpan catatan studi langsung di browser.",
-        "en": "Science and Nature collects landmark treatises in natural history, evolutionary biology, classical physics, and field observation that reshaped humanity’s understanding of the physical world. Explore works stretching from Lucretius’s poetic De rerum natura and Pliny the Elder’s Naturalis historia to Charles Darwin’s transformative On the Origin of Species and Henry David Thoreau’s contemplative natural observations in Walden. Reading foundational scientific texts firsthand reveals how early researchers reasoned from patient observation and built clear, persuasive arguments accessible beyond specialist audiences. Because many archival scientific volumes feature original diagrams and plates, Nakamoto automatically pairs clean EPUB reading with high-resolution IIIF scan inspection."
+        "id": "Karya monumental sejarah alam, biologi evolusioner, fisika klasik, astronomi, dan observasi lapangan.",
+        "en": "Landmark works in natural history, evolutionary biology, classical physics, astronomy, and field observation."
       },
       "openlibrary_query": "natural history",
       "subtopics": [
@@ -308,8 +308,8 @@
         "en": "Fine arts history, architectural theory, music, design principles, and early photography."
       },
       "editorial_intro": {
-        "id": "Koleksi Seni dan Arsitektur merangkum risalah estetika, teori bangunan klasik, mitologi visual, dan sejarah kesenian yang terus menjadi rujukan para perancang dan penikmat seni. Salah satu pilar utama koleksi ini adalah The Seven Lamps of Architecture karya John Ruskin yang membahas nilai kejujuran material, memori kolektif, dan proporsi dalam arsitektur Gotik, berdampingan dengan karya klasik kesusastraan visual serta kajian estetika abad ke-19. Pada kategori ini, Mode Pindaian IIIF di Nakamoto memegang peranan penting karena banyak buku seni klasik memuat halaman gambar, ilustrasi arsitektural, dan tipografi cetakan tua yang layak dilihat sesuai wujud aslinya. Pembaca dapat memperbesar detail halaman pindaian secara bertahap dan beralih antara tema terang, sepia, atau gelap sesuai kenyamanan mata.",
-        "en": "Arts and Architecture preserves foundational writings on aesthetics, classical building principles, visual storytelling, and nineteenth-century art criticism. Anchored by works such as John Ruskin’s influential The Seven Lamps of Architecture—an exploration of craftsmanship, architectural memory, and Gothic proportion—alongside classical verse and design studies, this shelf connects architectural ideas with cultural history. Visual and illustrated editions particularly benefit from Nakamoto’s Dual-Mode Reader: switch effortlessly into high-resolution IIIF Scan Mode with zoom controls and light, sepia, or dark paper filters to inspect period typography, plates, and line engravings."
+        "id": "Risalah estetika, teori arsitektur klasik, sejarah seni rupa, musik, serta buku bergambar cetakan awal.",
+        "en": "Classical treatises on aesthetics, architecture, fine arts history, music, and early illustrated printings."
       },
       "openlibrary_query": "art",
       "subtopics": [
@@ -366,8 +366,8 @@
         "en": "Classical economics, sociology, anthropology, political science, and jurisprudence."
       },
       "editorial_intro": {
-        "id": "Kategori Ilmu Sosial dan Hukum menampung karya-karya awal tentang ekonomi politik, tata kemasyarakatan, kritik sosial, dan fondasi pemikiran hukum yang memengaruhi perdebatan publik modern. Di rak ini pembaca dapat menelusuri teks-teks klasik mengenai distribusi nilai dan pemikiran ekonomi, analisis hubungan negara dan masyarakat seperti The Republic karya Plato, hingga potret kritis tatanan sosial dalam sastra klasik. Mengakses langsung edisi domain publik membantu mahasiswa, peneliti, maupun pembaca independen memeriksa kutipan otoritatif tanpa bergantung pada saduran ringkas. Gunakan kotak sitasi siap salin berformat APA 7, MLA 9, Chicago, dan BibTeX di setiap halaman detail buku untuk mempermudah penulisan karya ilmiah atau esai.",
-        "en": "Social Sciences and Law gathers seminal writings on political economy, civic institutions, social critique, and jurisprudence that continue to inform modern debate. Readers can examine foundational arguments on governance from Plato’s Republic alongside nineteenth-century economic essays, legal history, and literary critiques of social hierarchy. Consulting verified public editions directly ensures accurate quotation and bibliographic citation rather than relying on fragmented excerpts. Each book detail page provides one-click APA, MLA, Chicago, and BibTeX citations alongside full publication metadata."
+        "id": "Teks klasik tentang ekonomi politik, struktur masyarakat, antropologi budaya, dan tata hukum.",
+        "en": "Foundational texts on political economy, social structure, cultural anthropology, and jurisprudence."
       },
       "openlibrary_query": "political science",
       "subtopics": [
@@ -424,8 +424,8 @@
         "en": "Classic children’s fiction, fairy tales, folklore collections, and world mythology."
       },
       "editorial_intro": {
-        "id": "Rak Anak dan Dongeng menghimpun kisah klasik masa kecil, cerita rakyat, fabel, dan mitologi lintas budaya yang dicintai pembaca segala usia. Koleksi ini mencakup Alice’s Adventures in Wonderland karya Lewis Carroll, petualangan laut Treasure Island oleh Robert Louis Stevenson, negeri Oz karya L. Frank Baum, hingga kisah perjalanan fantastis Gulliver’s Travels karya Jonathan Swift. Banyak buku anak klasik abad ke-19 memiliki ilustrasi asli yang menawan di pindaian edisi pertamanya, menjadikan Mode Pindaian IIIF sangat ideal untuk melihat gambar penuh warna atau sketsa tinta asli. Pembaca dapat menandai bacaan sebagai Ingin Dibaca untuk dibacakan bersama keluarga atau dinikmati kembali sebagai kajian sastra.",
-        "en": "Children and Folklore brings together timeless fairy tales, classic adventure stories, fables, and world mythology cherished by readers of every generation. Highlights include Lewis Carroll’s Alice’s Adventures in Wonderland, Robert Louis Stevenson’s Treasure Island, L. Frank Baum’s The Wonderful Wizard of Oz, and Jonathan Swift’s Gulliver’s Travels. Many nineteenth-century children’s editions feature celebrated original illustrations preserved in Internet Archive’s page scans, making IIIF Scan Mode especially rewarding to browse alongside clean EPUB text."
+        "id": "Kisah klasik anak, dongeng lintas budaya, fabel, dan mitologi dunia dengan banyak ilustrasi asli.",
+        "en": "Timeless children’s fiction, fairy tales, fables, and world mythology—many preserving original illustrations."
       },
       "openlibrary_query": "fairy tales",
       "subtopics": [
@@ -474,8 +474,8 @@
         "en": "Ocean voyages, overland expeditions, historical geography, and travel narratives."
       },
       "editorial_intro": {
-        "id": "Koleksi Perjalanan dan Geografi merekam semangat ekspedisi maritim, catatan pelayaran antarbenua, geografi bersejarah, hingga fiksi penjelajahan laut klasik. Dari catatan perjalanan terkenal Marco Polo ke Asia Timur, pengembaraan epik Homer dalam The Odyssey, petualangan kapal selam Kapten Nemo karya Jules Verne dalam Twenty Thousand Leagues Under the Seas, hingga ekspedisi penuh ketegangan Joseph Conrad dalam Heart of Darkness dan Moby-Dick oleh Herman Melville. Membaca narasi perjalanan domain publik memberi gambaran hidup mengenai peta dunia lama, rute dagang samudra, serta cara manusia berhadapan dengan wilayah asing sebelum era penerbangan modern.",
-        "en": "Travel and Geography documents sea expeditions, historical travelogues, early cartographic imagination, and classic maritime fiction. Journey from Marco Polo’s thirteenth-century accounts of Asia and Homer’s The Odyssey to Jules Verne’s Twenty Thousand Leagues Under the Seas, Herman Melville’s Moby-Dick, and Joseph Conrad’s Heart of Darkness. These works vividly preserve how navigators, explorers, and novelists imagined distant coastlines, ocean routes, and cultural encounters before modern aviation."
+        "id": "Catatan pelayaran samudra, ekspedisi darat, peta lama, dan narasi penjelajahan klasik.",
+        "en": "Sea voyages, overland expeditions, historical geography, and classic travel narratives."
       },
       "openlibrary_query": "voyages and travels",
       "subtopics": [
@@ -524,8 +524,8 @@
         "en": "World religions, historical sacred texts, theology, and comparative religion."
       },
       "editorial_intro": {
-        "id": "Rak Agama dan Spiritualitas menyediakan teks rujukan sejarah tradisi rohani dunia, kajian perbandingan agama, teologi klasik, serta tulisan kontemplatif lintas budaya. Di antaranya terdapat Siddhartha karya Hermann Hesse, refleksi batin As a Man Thinketh oleh James Allen, kajian agama Semitik klasik karya W. Robertson Smith, hingga studi sejarah tradisi kepercayaan Mesir Kuno karya E. A. Wallis Budge. Seluruh edisi pada koleksi ini berstatus akses publik terbuka sehingga dapat dipelajari secara tenang, diberi catatan pinggir secara lokal di browser, dan dikutip secara akademis melalui panel sitasi terstruktur.",
-        "en": "Religion and Spirituality offers historical studies of world faith traditions, comparative religion, theological essays, and contemplative literature in the public domain. Readers can explore works ranging from Hermann Hesse’s Siddhartha and James Allen’s contemplative As a Man Thinketh to foundational comparative scholarship by W. Robertson Smith and E. A. Wallis Budge. Every volume is openly verified for distraction-free reading with local annotation and academic citation support."
+        "id": "Kajian sejarah tradisi rohani dunia, teks keagamaan bersejarah, teologi, dan studi perbandingan agama.",
+        "en": "Historical studies of world faith traditions, sacred texts, theology, and comparative religion."
       },
       "openlibrary_query": "religion",
       "subtopics": [

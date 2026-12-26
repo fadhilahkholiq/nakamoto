@@ -2,6 +2,7 @@ import { Loader2 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/common/BackLink';
+import { BookGridSkeleton } from '../components/common/Skeleton';
 import { BookCard } from '../components/hub/BookCard';
 import { HubLayout } from '../components/layout/HubLayout';
 import { resolveSubjectQueryAndLabel } from '../constants/taxonomy';
@@ -11,6 +12,7 @@ import { useSavedOcaids } from '../hooks/useSavedOcaids';
 import { useSubjectBrowse } from '../hooks/useSubjectBrowse';
 import { useTranslation } from '../i18n/useTranslation';
 import {
+  getCachedCuratedCatalog,
   loadCuratedCatalog,
   matchCuratedBooksBySubject,
 } from '../services/catalogService';
@@ -32,7 +34,10 @@ export function SubjectPage() {
     indexable: false,
   });
 
-  const [curatedMatches, setCuratedMatches] = useState<CuratedBook[]>([]);
+  const [curatedMatches, setCuratedMatches] = useState<CuratedBook[]>(() => {
+    const cached = getCachedCuratedCatalog();
+    return cached ? matchCuratedBooksBySubject(cached.books, resolved.query) : [];
+  });
   const [progressMap, setProgressMap] = useState<Record<string, number>>({});
   const { savedOcaids, toggleSaveBook } = useSavedOcaids();
 
@@ -150,15 +155,7 @@ export function SubjectPage() {
           </h2>
 
           {liveBrowse.isLoading ? (
-            <div className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7 lg:gap-x-5">
-              {Array.from({ length: 14 }).map((_, index) => (
-                <div key={index} className="space-y-2.5">
-                  <div className="aspect-[2/3] rounded-md bg-surface-card" />
-                  <div className="h-4 w-3/4 rounded-sm bg-surface-card" />
-                  <div className="h-3 w-1/2 rounded-sm bg-surface-soft" />
-                </div>
-              ))}
-            </div>
+            <BookGridSkeleton count={14} />
           ) : liveBrowse.error && liveBrowse.entries.length === 0 ? (
             <div className="rounded-md bg-surface-soft p-8 text-center">
               <p className="text-body-sm text-error">{t.subject.liveError}</p>

@@ -7,6 +7,7 @@ import {
   Breadcrumbs,
   buildBreadcrumbListJsonLd,
 } from '../components/common/Breadcrumbs';
+import { ReadingPathSkeleton } from '../components/common/Skeleton';
 import { BookCover } from '../components/hub/BookCover';
 import { HubLayout } from '../components/layout/HubLayout';
 import {
@@ -16,7 +17,12 @@ import {
 } from '../db/shelfRepo';
 import { getSiteUrl, usePageMeta } from '../hooks/usePageMeta';
 import { useTranslation } from '../i18n/useTranslation';
-import { loadCuratedCatalog, loadReadingPaths } from '../services/catalogService';
+import {
+  getCachedCuratedCatalog,
+  getCachedReadingPaths,
+  loadCuratedCatalog,
+  loadReadingPaths,
+} from '../services/catalogService';
 import {
   getArchiveThumbnailUrl,
   getOpenLibraryCoverUrl,
@@ -28,15 +34,23 @@ export function ReadingPathPage() {
   const { slug = '' } = useParams<{ slug: string }>();
   const { locale, t, localizePath } = useTranslation();
 
-  const [allPaths, setAllPaths] = useState<ReadingPath[]>([]);
-  const [books, setBooks] = useState<CuratedBook[]>([]);
-  const [loaded, setLoaded] = useState(false);
+  const [allPaths, setAllPaths] = useState<ReadingPath[]>(
+    () => getCachedReadingPaths()?.paths ?? [],
+  );
+  const [books, setBooks] = useState<CuratedBook[]>(
+    () => getCachedCuratedCatalog()?.books ?? [],
+  );
+  const [loaded, setLoaded] = useState(
+    () => getCachedReadingPaths() !== null && getCachedCuratedCatalog() !== null,
+  );
   const [shelfBooks, setShelfBooks] = useState<ShelfBook[]>([]);
   const [progressList, setProgressList] = useState<ReadingProgress[]>([]);
 
   useEffect(() => {
     const controller = new AbortController();
-    setLoaded(false);
+    if (!(getCachedReadingPaths() !== null && getCachedCuratedCatalog() !== null)) {
+      setLoaded(false);
+    }
     Promise.all([loadReadingPaths(controller.signal), loadCuratedCatalog(controller.signal)])
       .then(([pathsData, catalogData]) => {
         setAllPaths(pathsData.paths);
@@ -207,11 +221,7 @@ export function ReadingPathPage() {
     <HubLayout>
       <div className="mx-auto max-w-5xl">
       {!loaded || !currentPath ? (
-        <div className="space-y-6">
-          <div className="h-40 rounded-lg bg-surface-soft" />
-          <div className="h-44 rounded-lg bg-surface-soft" />
-          <div className="h-44 rounded-lg bg-surface-soft" />
-        </div>
+        <ReadingPathSkeleton />
       ) : (
         <div className="space-y-8">
           <Breadcrumbs

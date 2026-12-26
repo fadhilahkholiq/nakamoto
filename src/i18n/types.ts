@@ -53,6 +53,8 @@ export interface TranslationDictionary {
     curatedShelves: string;
     allCollections: string;
     collectionFilterLabel: string;
+    scrollCollectionsLeft: string;
+    scrollCollectionsRight: string;
     viewCollectionPage: string;
     filterDurationLabel: string;
     durationAll: string;
@@ -295,9 +297,6 @@ export interface TranslationDictionary {
   collection: {
     otherCollections: string;
     subtopicsHeading: string;
-    liveSectionTitle: string;
-    liveSectionSubtitle: string;
-    exploreLiveButton: string;
     loadMoreButton: string;
     loadingMore: string;
     liveEmpty: string;

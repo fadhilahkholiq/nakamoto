@@ -361,11 +361,11 @@ function buildHomeRootHtml(locale, catalog, paths) {
   const categoriesPath = isEn ? '/en/categories' : '/categories';
   const categoriesLabel = isEn ? 'Category Directory' : 'Direktori Kategori';
   const heading = isEn
-    ? 'Read classic works in calm inside your browser.'
-    : 'Ruang baca karya klasik yang tenang di browser.';
+    ? 'Read classic books free, right in your browser.'
+    : 'Baca buku klasik gratis, langsung melalui browser.';
   const intro = isEn
-    ? 'Public domain editions from Open Library and Internet Archive, saved directly in your browser without an account.'
-    : 'Edisi domain publik dari Open Library dan Internet Archive, tersimpan langsung di browser Anda tanpa login.';
+    ? 'Public domain editions from Open Library & Internet Archive, saved directly in your browser without an account.'
+    : 'Koleksi domain publik dari Open Library & Internet Archive, tersimpan langsung di browser tanpa login.';
   const collectionsHeading = isEn ? 'Browse Categories' : 'Telusuri Kategori';
   const shelfHeading = isEn ? 'Featured Curated Books' : 'Buku Kurasi Pilihan';
   const pathsHeading = isEn ? 'Reading Paths' : 'Jalur Bacaan';
@@ -1226,7 +1226,7 @@ function main() {
 
   const idHomeTitle = 'Nakamoto — Baca Buku Domain Publik Gratis Tanpa Login';
   const idHomeDesc =
-    'Ruang baca tenang untuk karya domain publik dari Open Library dan Internet Archive, tersimpan lokal di browser Anda.';
+    'Baca buku domain publik dari Open Library dan Internet Archive secara gratis di browser, tersimpan lokal tanpa login.';
   const enHomeTitle = 'Nakamoto — Read Free Public Domain Books Without Login';
   const enHomeDesc =
     'A quiet browser library for public domain editions from Open Library and Internet Archive, saved locally.';

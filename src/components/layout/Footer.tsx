@@ -1,4 +1,13 @@
-import { ArrowUpRight } from 'lucide-react';
+import {
+  ArrowUpRight,
+  BookMarked,
+  Compass,
+  Home,
+  Info,
+  Mail,
+  Scale,
+  ShieldCheck,
+} from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from '../../i18n/useTranslation';
 import { BrandMark } from '../common/BrandMark';
@@ -20,6 +29,16 @@ function GithubIcon() {
 export function Footer() {
   const { t, localizePath } = useTranslation();
   const currentYear = new Date().getFullYear();
+
+  const exploreLinks = [
+    { to: '/', label: t.nav.home, Icon: Home },
+    { to: '/categories', label: t.footer.categoriesLink, Icon: Compass },
+    { to: '/library', label: t.nav.library, Icon: BookMarked },
+    { to: '/about', label: t.footer.aboutLink, Icon: Info },
+    { to: '/privacy', label: t.footer.privacyLink, Icon: ShieldCheck },
+    { to: '/disclaimer', label: t.footer.disclaimerLink, Icon: Scale },
+    { to: '/contact', label: t.footer.contactLink, Icon: Mail },
+  ];
 
   return (
     <footer className="border-t border-hairline-soft bg-surface-soft px-4 py-10 text-body-sm text-mute md:px-6 md:py-12">
@@ -65,48 +84,19 @@ export function Footer() {
           <div className="space-y-2.5">
             <h2 className="text-body-sm-strong text-ink">{t.footer.exploreHeading}</h2>
             <nav aria-label={t.footer.exploreHeading} className="flex flex-col items-start gap-0.5">
-              <Link
-                to={localizePath('/')}
-                className="inline-flex min-h-[44px] items-center text-body-sm text-ink-soft transition-colors hover:text-primary md:min-h-[32px]"
-              >
-                {t.nav.home}
-              </Link>
-              <Link
-                to={localizePath('/categories')}
-                className="inline-flex min-h-[44px] items-center text-body-sm text-ink-soft transition-colors hover:text-primary md:min-h-[32px]"
-              >
-                {t.footer.categoriesLink}
-              </Link>
-              <Link
-                to={localizePath('/library')}
-                className="inline-flex min-h-[44px] items-center text-body-sm text-ink-soft transition-colors hover:text-primary md:min-h-[32px]"
-              >
-                {t.nav.library}
-              </Link>
-              <Link
-                to={localizePath('/about')}
-                className="inline-flex min-h-[44px] items-center text-body-sm text-ink-soft transition-colors hover:text-primary md:min-h-[32px]"
-              >
-                {t.footer.aboutLink}
-              </Link>
-              <Link
-                to={localizePath('/privacy')}
-                className="inline-flex min-h-[44px] items-center text-body-sm text-ink-soft transition-colors hover:text-primary md:min-h-[32px]"
-              >
-                {t.footer.privacyLink}
-              </Link>
-              <Link
-                to={localizePath('/disclaimer')}
-                className="inline-flex min-h-[44px] items-center text-body-sm text-ink-soft transition-colors hover:text-primary md:min-h-[32px]"
-              >
-                {t.footer.disclaimerLink}
-              </Link>
-              <Link
-                to={localizePath('/contact')}
-                className="inline-flex min-h-[44px] items-center text-body-sm text-ink-soft transition-colors hover:text-primary md:min-h-[32px]"
-              >
-                {t.footer.contactLink}
-              </Link>
+              {exploreLinks.map(({ to, label, Icon }) => (
+                <Link
+                  key={to}
+                  to={localizePath(to)}
+                  className="group inline-flex min-h-[44px] items-center gap-2.5 text-body-sm text-ink-soft transition-colors hover:text-primary md:min-h-[32px]"
+                >
+                  <Icon
+                    className="h-4 w-4 shrink-0 text-mute transition-colors group-hover:text-primary"
+                    aria-hidden="true"
+                  />
+                  <span>{label}</span>
+                </Link>
+              ))}
             </nav>
           </div>
 
@@ -154,6 +144,7 @@ export function Footer() {
           <p className="text-caption-md text-mute">
             {t.footer.copyrightPrefix} &copy; {currentYear} {t.brand.name}
           </p>
+          <p className="mt-0.5 text-caption-md text-mute">All Rights Reserved</p>
         </div>
       </div>
     </footer>

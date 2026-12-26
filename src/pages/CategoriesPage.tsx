@@ -5,25 +5,35 @@ import {
   Breadcrumbs,
   buildBreadcrumbListJsonLd,
 } from '../components/common/Breadcrumbs';
+import { CategoriesSkeleton } from '../components/common/Skeleton';
 import { BookCover } from '../components/hub/BookCover';
 import { HubLayout } from '../components/layout/HubLayout';
 import { TAXONOMY_CATEGORIES } from '../constants/taxonomy';
 import { getSiteUrl, usePageMeta } from '../hooks/usePageMeta';
 import { useTranslation } from '../i18n/useTranslation';
-import { loadCuratedCatalog } from '../services/catalogService';
+import {
+  getCachedCuratedCatalog,
+  loadCuratedCatalog,
+} from '../services/catalogService';
 import { getOpenLibraryCoverUrl } from '../services/openLibraryApi';
 import type { CuratedBook, CuratedCatalog, CuratedCollection } from '../types/book';
 
 export function CategoriesPage() {
   const { locale, t, localizePath } = useTranslation();
-  const [catalog, setCatalog] = useState<CuratedCatalog | null>(null);
+  const [catalog, setCatalog] = useState<CuratedCatalog | null>(() =>
+    getCachedCuratedCatalog(),
+  );
+  const [loaded, setLoaded] = useState(() => getCachedCuratedCatalog() !== null);
 
   useEffect(() => {
     const controller = new AbortController();
     loadCuratedCatalog(controller.signal)
-      .then((data) => setCatalog(data))
+      .then((data) => {
+        setCatalog(data);
+        setLoaded(true);
+      })
       .catch(() => {
-        // Fallback to static TAXONOMY_CATEGORIES below; zero external calls on mount.
+        setLoaded(true);
       });
     return () => controller.abort();
   }, []);
@@ -108,7 +118,10 @@ export function CategoriesPage() {
 
   return (
     <HubLayout>
-      <div className="space-y-8">
+      {!loaded ? (
+        <CategoriesSkeleton />
+      ) : (
+        <div className="space-y-8">
         <div className="space-y-4 border-b border-hairline-soft pb-7">
           <Breadcrumbs
             items={[
@@ -260,7 +273,8 @@ export function CategoriesPage() {
             );
           })}
         </section>
-      </div>
+        </div>
+      )}
     </HubLayout>
   );
 }

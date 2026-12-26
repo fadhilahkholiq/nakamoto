@@ -15,6 +15,14 @@ let inFlightCatalogPromise: Promise<CuratedCatalog> | null = null;
 let cachedPaths: ReadingPathsCatalog | null = null;
 let inFlightPathsPromise: Promise<ReadingPathsCatalog> | null = null;
 
+export function getCachedCuratedCatalog(): CuratedCatalog | null {
+  return cachedCatalog;
+}
+
+export function getCachedReadingPaths(): ReadingPathsCatalog | null {
+  return cachedPaths;
+}
+
 /**
  * Loads `/curated.json` once and memoizes it in memory.
  * Guarantees zero external API requests on homepage mount.

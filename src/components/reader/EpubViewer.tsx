@@ -1,8 +1,9 @@
 import ePub, { type Book, type Contents, type NavItem, type Rendition } from 'epubjs';
 import type { Location } from 'epubjs/types/rendition';
 import JSZip from 'jszip';
-import { ChevronLeft, ChevronRight, Loader2 } from 'lucide-react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { ReaderCanvasSkeleton } from '../common/Skeleton';
 import { useTranslation } from '../../i18n/useTranslation';
 import {
   fetchEpubBufferWithCache,
@@ -422,6 +423,12 @@ export function EpubViewer({
         if (!mounted) {
           return;
         }
+        if (!container.querySelector('iframe') && !controller.signal.aborted) {
+          await displayWithGuard();
+          if (!mounted) {
+            return;
+          }
+        }
 
         setIsReady(true);
         setDownloadHint(null);
@@ -648,12 +655,10 @@ export function EpubViewer({
   return (
     <div className="relative flex h-full w-full items-center justify-center px-2 py-6 md:px-10 md:py-10">
       {!isReady && (
-        <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 bg-[var(--reader-bg)] text-[var(--reader-mute)]">
-          <Loader2 className="h-6 w-6 animate-spin" aria-hidden="true" />
-          <p className="text-body-sm">
-            {t.reader.loadingEpub}
-            {downloadHint ? <span className="tabular-nums ml-1.5 font-mono text-caption-md">{downloadHint}</span> : null}
-          </p>
+        <div className="absolute inset-0 z-10 bg-[var(--reader-bg)]">
+          <ReaderCanvasSkeleton
+            message={`${t.reader.loadingEpub}${downloadHint ? ` ${downloadHint}` : ''}`}
+          />
         </div>
       )}
 

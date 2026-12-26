@@ -4,12 +4,12 @@ import {
   BookOpen,
   ExternalLink,
   List,
-  Loader2,
   MessageSquareText,
   SlidersHorizontal,
 } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { ReaderCanvasSkeleton } from '../common/Skeleton';
 import {
   addAnnotation,
   deleteAnnotation,
@@ -590,10 +590,7 @@ export function ReaderShell({ ocaid }: ReaderShellProps) {
             </div>
           </div>
         ) : activeMode === null ? (
-          <div className="flex h-full w-full flex-col items-center justify-center gap-3 text-[var(--reader-mute)]">
-            <Loader2 className="h-6 w-6 animate-spin" aria-hidden="true" />
-            <p className="text-body-sm">{t.reader.loadingBook}</p>
-          </div>
+          <ReaderCanvasSkeleton message={t.reader.loadingBook} />
         ) : activeMode === 'epub' && epubFile ? (
           <EpubViewer
             ocaid={ocaid}

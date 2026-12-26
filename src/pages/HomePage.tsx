@@ -2,6 +2,7 @@ import { RotateCw } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { AdSlot } from '../components/common/AdSlot';
+import { BookGridSkeleton, SpotlightSkeleton } from '../components/common/Skeleton';
 import { BookCard } from '../components/hub/BookCard';
 import { ContinueReading } from '../components/hub/ContinueReading';
 import { CuratedShelf } from '../components/hub/CuratedShelf';
@@ -14,7 +15,12 @@ import { getSiteUrl, usePageMeta } from '../hooks/usePageMeta';
 import { useSavedOcaids } from '../hooks/useSavedOcaids';
 import { useSearch } from '../hooks/useSearch';
 import { useTranslation } from '../i18n/useTranslation';
-import { loadCuratedCatalog, loadReadingPaths } from '../services/catalogService';
+import {
+  getCachedCuratedCatalog,
+  getCachedReadingPaths,
+  loadCuratedCatalog,
+  loadReadingPaths,
+} from '../services/catalogService';
 import type { CuratedCatalog, ReadingPath } from '../types/book';
 
 interface HomeLocationState {
@@ -49,8 +55,12 @@ export function HomePage() {
   });
 
   const [searchQuery, setSearchQuery] = useState<string>(initialQuery);
-  const [catalog, setCatalog] = useState<CuratedCatalog | null>(null);
-  const [readingPaths, setReadingPaths] = useState<ReadingPath[]>([]);
+  const [catalog, setCatalog] = useState<CuratedCatalog | null>(() =>
+    getCachedCuratedCatalog(),
+  );
+  const [readingPaths, setReadingPaths] = useState<ReadingPath[]>(
+    () => getCachedReadingPaths()?.paths ?? [],
+  );
   const [catalogError, setCatalogError] = useState(false);
   const [progressMap, setProgressMap] = useState<Record<string, number>>({});
 
@@ -156,9 +166,7 @@ export function HomePage() {
           progressPercentage={progressMap[spotlightBook.ocaid]}
         />
       ) : (
-        !catalogError && (
-          <div className="mb-10 h-64 rounded-lg bg-surface-soft" aria-hidden="true" />
-        )
+        !catalogError && <SpotlightSkeleton />
       )}
 
       {isSearchActive ? (
@@ -188,17 +196,7 @@ export function HomePage() {
             </div>
           </div>
 
-          {isSearching && (
-            <div className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7 lg:gap-x-5">
-              {Array.from({ length: 14 }).map((_, index) => (
-                <div key={index} className="space-y-2.5">
-                  <div className="aspect-[2/3] rounded-md bg-surface-card" />
-                  <div className="h-4 w-4/5 rounded bg-surface-card" />
-                  <div className="h-3 w-3/5 rounded bg-surface-card" />
-                </div>
-              ))}
-            </div>
-          )}
+          {isSearching && <BookGridSkeleton count={14} />}
 
           {!isSearching && searchError && (
             <div className="flex flex-col items-start justify-between gap-4 rounded-md bg-surface-soft p-6 sm:flex-row sm:items-center">
@@ -276,17 +274,7 @@ export function HomePage() {
             </div>
           )}
 
-          {!catalogError && !catalog && (
-            <div className="grid grid-cols-2 gap-x-4 gap-y-7 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 2xl:grid-cols-7 lg:gap-x-5">
-              {Array.from({ length: 14 }).map((_, index) => (
-                <div key={index} className="space-y-2.5">
-                  <div className="aspect-[2/3] rounded-md bg-surface-card" />
-                  <div className="h-4 w-4/5 rounded bg-surface-card" />
-                  <div className="h-3 w-3/5 rounded bg-surface-card" />
-                </div>
-              ))}
-            </div>
-          )}
+          {!catalogError && !catalog && <BookGridSkeleton count={14} />}
 
           {!catalogError && catalog && (
             <>

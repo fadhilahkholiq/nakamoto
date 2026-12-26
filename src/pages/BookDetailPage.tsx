@@ -16,6 +16,7 @@ import {
   Breadcrumbs,
   buildBreadcrumbListJsonLd,
 } from '../components/common/Breadcrumbs';
+import { BookDetailSkeleton } from '../components/common/Skeleton';
 import { AuthorCard } from '../components/detail/AuthorCard';
 import { CitationBox } from '../components/detail/CitationBox';
 import { PeekInsideStrip } from '../components/detail/PeekInsideStrip';
@@ -35,6 +36,8 @@ import { useVerifiedBook } from '../hooks/useVerifiedBook';
 import { useTranslation } from '../i18n/useTranslation';
 import {
   findCuratedBook,
+  getCachedCuratedCatalog,
+  getCachedReadingPaths,
   getCollectionById,
   getReadingPathsForBook,
 } from '../services/catalogService';
@@ -54,18 +57,58 @@ export function BookDetailPage() {
   const { ocaid = '' } = useParams<{ ocaid: string }>();
   const { locale, t, localizePath } = useTranslation();
 
-  const [curatedBook, setCuratedBook] = useState<CuratedBook | null>(null);
-  const [primaryCollection, setPrimaryCollection] = useState<CuratedCollection | null>(null);
-  const [containingPaths, setContainingPaths] = useState<ReadingPath[]>([]);
+  const initialCatalog = getCachedCuratedCatalog();
+  const initialCurated =
+    initialCatalog?.books.find((book) => book.ocaid === ocaid) ?? null;
+  const initialCollection =
+    initialCurated?.collection_ids?.[0]
+      ? initialCatalog?.collections.find(
+          (col) => col.id === initialCurated.collection_ids[0],
+        ) ?? null
+      : null;
+  const initialPaths =
+    getCachedReadingPaths()?.paths.filter((p) =>
+      p.steps.some((step) => step.ocaid === ocaid),
+    ) ?? [];
+
+  const [curatedBook, setCuratedBook] = useState<CuratedBook | null>(initialCurated);
+  const [curatedChecked, setCuratedChecked] = useState<boolean>(
+    () => initialCatalog !== null,
+  );
+  const [primaryCollection, setPrimaryCollection] = useState<CuratedCollection | null>(
+    initialCollection,
+  );
+  const [containingPaths, setContainingPaths] = useState<ReadingPath[]>(initialPaths);
   const [shelfBook, setShelfBook] = useState<ShelfBook | null>(null);
   const [progress, setProgress] = useState<ReadingProgress | null>(null);
   const [isSavingShelf, setIsSavingShelf] = useState(false);
 
   useEffect(() => {
     const controller = new AbortController();
+    const cachedCat = getCachedCuratedCatalog();
+    const cachedBook = cachedCat?.books.find((book) => book.ocaid === ocaid) ?? null;
+    setCuratedBook(cachedBook);
+    setCuratedChecked(cachedCat !== null);
+    setPrimaryCollection(
+      cachedBook?.collection_ids?.[0]
+        ? cachedCat?.collections.find(
+            (col) => col.id === cachedBook.collection_ids[0],
+          ) ?? null
+        : null,
+    );
+    setContainingPaths(
+      getCachedReadingPaths()?.paths.filter((p) =>
+        p.steps.some((step) => step.ocaid === ocaid),
+      ) ?? [],
+    );
+
     findCuratedBook(ocaid, controller.signal)
       .then((found) => {
+        if (controller.signal.aborted) {
+          return;
+        }
         setCuratedBook(found);
+        setCuratedChecked(true);
         const primaryColId = found?.collection_ids?.[0];
         if (primaryColId) {
           void getCollectionById(primaryColId, controller.signal)
@@ -84,8 +127,11 @@ export function BookDetailPage() {
         }
       })
       .catch(() => {
-        setCuratedBook(null);
-        setPrimaryCollection(null);
+        if (!controller.signal.aborted) {
+          setCuratedBook(null);
+          setCuratedChecked(true);
+          setPrimaryCollection(null);
+        }
       });
 
     getReadingPathsForBook(ocaid, controller.signal)
@@ -104,6 +150,8 @@ export function BookDetailPage() {
   }, [ocaid]);
 
   useEffect(() => {
+    setShelfBook(null);
+    setProgress(null);
     if (!ocaid) {
       return;
     }
@@ -382,9 +430,15 @@ export function BookDetailPage() {
     };
   }, [curatedBook, ocaid, subjects, languages]);
 
+  const showInitialSkeleton =
+    !curatedChecked || (!curatedBook && !verified && !shelfBook && isLoading);
+
   return (
     <HubLayout>
-      <div className="mx-auto max-w-[1320px] space-y-5">
+      {showInitialSkeleton ? (
+        <BookDetailSkeleton />
+      ) : (
+        <div className="mx-auto max-w-[1320px] space-y-5">
         <Breadcrumbs
           items={[
             { label: t.nav.home, to: localizePath('/') },
@@ -566,38 +620,42 @@ export function BookDetailPage() {
                 </div>
 
                 {shelfBook && (
-                  <div className="flex flex-wrap items-center gap-1.5 rounded-md border border-hairline-soft bg-canvas px-3 py-2">
-                    <span className="mr-1 text-caption-md font-medium text-mute">
-                      {t.book.changeShelfStatus}:
-                    </span>
-                    {statusOptions.map((option) => {
-                      const isActive = shelfBook.status === option.value;
-                      return (
-                        <button
-                          key={option.value}
-                          type="button"
-                          onClick={() => void handleChangeStatus(option.value)}
-                          disabled={isSavingShelf}
-                          className={`min-h-[36px] rounded-full px-3 py-1 text-button-sm transition-colors md:min-h-[30px] ${
-                            isActive
-                              ? 'bg-ink text-on-dark'
-                              : 'bg-surface-card text-ink hover:bg-secondary-bg'
-                          }`}
-                        >
-                          {option.label}
-                        </button>
-                      );
-                    })}
-                    <button
-                      type="button"
-                      onClick={() => void handleRemoveFromShelf()}
-                      disabled={isSavingShelf}
-                      aria-label={t.book.removeFromShelf}
-                      className="ml-auto inline-flex min-h-[36px] items-center gap-1.5 rounded-full px-3 py-1 text-button-sm text-error transition-colors hover:bg-error/10 md:min-h-[30px]"
-                    >
-                      <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>{t.book.removeFromShelf}</span>
-                    </button>
+                  <div className="space-y-2.5 rounded-md border border-hairline-soft bg-canvas p-3">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-caption-md font-medium text-mute">
+                        {t.book.changeShelfStatus}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => void handleRemoveFromShelf()}
+                        disabled={isSavingShelf}
+                        aria-label={t.book.removeFromShelf}
+                        className="inline-flex min-h-[36px] shrink-0 items-center gap-1 rounded-full px-2.5 text-caption-md font-medium text-error transition-colors hover:bg-error/10 md:min-h-[28px]"
+                      >
+                        <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>{t.book.removeFromShelf}</span>
+                      </button>
+                    </div>
+                    <div className="grid grid-cols-3 gap-1.5 sm:flex sm:flex-wrap sm:items-center">
+                      {statusOptions.map((option) => {
+                        const isActive = shelfBook.status === option.value;
+                        return (
+                          <button
+                            key={option.value}
+                            type="button"
+                            onClick={() => void handleChangeStatus(option.value)}
+                            disabled={isSavingShelf}
+                            className={`inline-flex min-h-[40px] items-center justify-center rounded-full px-2 py-1 text-center text-[12px] font-medium leading-tight transition-colors sm:min-h-[32px] sm:px-3.5 sm:text-button-sm ${
+                              isActive
+                                ? 'bg-ink text-on-dark'
+                                : 'bg-surface-card text-ink hover:bg-secondary-bg'
+                            }`}
+                          >
+                            {option.label}
+                          </button>
+                        );
+                      })}
+                    </div>
                   </div>
                 )}
 
@@ -799,7 +857,8 @@ export function BookDetailPage() {
         </div>
 
         {relatedSourceBook && <RelatedBooks book={relatedSourceBook} />}
-      </div>
+        </div>
+      )}
     </HubLayout>
   );
 }

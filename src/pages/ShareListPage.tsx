@@ -1,6 +1,7 @@
 import { AlertTriangle, BookmarkPlus, Check, Loader2 } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { ShareListSkeleton } from '../components/common/Skeleton';
 import { BookCard } from '../components/hub/BookCard';
 import { HubLayout } from '../components/layout/HubLayout';
 import { DEFAULT_CACHE_TTL_MS, getCached, setCached } from '../db/cacheRepo';
@@ -62,6 +63,7 @@ export function ShareListPage() {
   });
 
   const [entries, setEntries] = useState<ResolvedListEntry[]>([]);
+  const [initialResolved, setInitialResolved] = useState(false);
   const [isResolvingExtra, setIsResolvingExtra] = useState(false);
   const [progressMap, setProgressMap] = useState<Map<string, ReadingProgress>>(new Map());
   const [existingShelfOcaids, setExistingShelfOcaids] = useState<Set<string>>(new Set());
@@ -89,12 +91,14 @@ export function ShareListPage() {
   useEffect(() => {
     if (!decoded) {
       setEntries([]);
+      setInitialResolved(true);
       setIsResolvingExtra(false);
       return;
     }
 
     const controller = new AbortController();
     let active = true;
+    setInitialResolved(false);
     setSaveFeedback(null);
 
     const resolveList = async () => {
@@ -176,6 +180,7 @@ export function ShareListPage() {
       }
 
       setEntries(initialEntries);
+      setInitialResolved(true);
 
       if (missingOcaids.length === 0) {
         setIsResolvingExtra(false);
@@ -315,7 +320,10 @@ export function ShareListPage() {
 
   return (
     <HubLayout>
-      <section className="space-y-8">
+      {!initialResolved ? (
+        <ShareListSkeleton />
+      ) : (
+        <section className="space-y-8">
         <div className="space-y-4 border-b border-hairline-soft pb-6">
           <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
             <div className="max-w-2xl space-y-2">
@@ -419,7 +427,8 @@ export function ShareListPage() {
             );
           })}
         </div>
-      </section>
+        </section>
+      )}
     </HubLayout>
   );
 }

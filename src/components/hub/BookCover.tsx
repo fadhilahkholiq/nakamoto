@@ -175,15 +175,24 @@ export function BookCover({
 
   return (
     <div ref={wrapperRef} className="relative h-full w-full overflow-hidden">
-      <div className="absolute inset-0">
-        <TypographicCover
-          ocaid={ocaid}
-          title={title}
-          authors={authors}
-          compact={compact}
-          mini={mini}
+      {src !== null && !imageReady && (
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 animate-pulse bg-surface-card motion-reduce:animate-none"
         />
-      </div>
+      )}
+
+      {stage === 'typographic' && (
+        <div className="absolute inset-0">
+          <TypographicCover
+            ocaid={ocaid}
+            title={title}
+            authors={authors}
+            compact={compact}
+            mini={mini}
+          />
+        </div>
+      )}
 
       {src && slotGranted && (
         <img

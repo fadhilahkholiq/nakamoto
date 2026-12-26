@@ -3,6 +3,7 @@ import { BookMarked, BookOpen, ExternalLink, Highlighter, Quote, Trash2 } from '
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SelectMenu } from '../components/common/SelectMenu';
+import { LibrarySkeleton } from '../components/common/Skeleton';
 import { BookCover } from '../components/hub/BookCover';
 import { HubLayout } from '../components/layout/HubLayout';
 import { BackupControls } from '../components/library/BackupControls';
@@ -20,7 +21,10 @@ import {
 } from '../db/shelfRepo';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { useTranslation } from '../i18n/useTranslation';
-import { loadCuratedCatalog } from '../services/catalogService';
+import {
+  getCachedCuratedCatalog,
+  loadCuratedCatalog,
+} from '../services/catalogService';
 import type { CuratedBook } from '../types/book';
 import type {
   Annotation,
@@ -57,7 +61,12 @@ export function LibraryPage() {
   const [shelfBooks, setShelfBooks] = useState<ShelfBook[]>([]);
   const [progressList, setProgressList] = useState<ReadingProgress[]>([]);
   const [annotations, setAnnotations] = useState<Annotation[]>([]);
-  const [curatedBooks, setCuratedBooks] = useState<CuratedBook[]>([]);
+  const [shelfLoaded, setShelfLoaded] = useState(false);
+  const [progressLoaded, setProgressLoaded] = useState(false);
+  const [annotationsLoaded, setAnnotationsLoaded] = useState(false);
+  const [curatedBooks, setCuratedBooks] = useState<CuratedBook[]>(
+    () => getCachedCuratedCatalog()?.books ?? [],
+  );
   const [notesBookFilter, setNotesBookFilter] = useState<string>('all');
   const [notesModalOpen, setNotesModalOpen] = useState(false);
   const [shareModalOpen, setShareModalOpen] = useState(false);
@@ -65,13 +74,25 @@ export function LibraryPage() {
 
   useEffect(() => {
     const subShelf = liveQuery(() => getAllShelfBooks()).subscribe({
-      next: (books) => setShelfBooks(books),
+      next: (books) => {
+        setShelfBooks(books);
+        setShelfLoaded(true);
+      },
+      error: () => setShelfLoaded(true),
     });
     const subProgress = liveQuery(() => getAllProgress()).subscribe({
-      next: (items) => setProgressList(items),
+      next: (items) => {
+        setProgressList(items);
+        setProgressLoaded(true);
+      },
+      error: () => setProgressLoaded(true),
     });
     const subAnnotations = liveQuery(() => getAllAnnotations()).subscribe({
-      next: (items) => setAnnotations(items),
+      next: (items) => {
+        setAnnotations(items);
+        setAnnotationsLoaded(true);
+      },
+      error: () => setAnnotationsLoaded(true),
     });
 
     return () => {
@@ -148,9 +169,15 @@ export function LibraryPage() {
     { value: 'finished', label: t.book.statusFinished },
   ];
 
+  const dbLoaded = shelfLoaded && progressLoaded && annotationsLoaded;
+
   return (
     <HubLayout>
-      <section className="space-y-5 sm:space-y-7">
+      {!dbLoaded ? (
+        <LibrarySkeleton />
+      ) : (
+        <>
+          <section className="space-y-5 sm:space-y-7">
         <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end lg:gap-5">
           <div>
             <h1 className="text-heading-xl font-bold text-ink">{t.library.title}</h1>
@@ -439,6 +466,8 @@ export function LibraryPage() {
         seed={quoteCardSeed}
         onClose={() => setQuoteCardSeed(null)}
       />
+        </>
+      )}
     </HubLayout>
   );
 }

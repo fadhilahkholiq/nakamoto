@@ -1,4 +1,3 @@
-import { Loader2 } from 'lucide-react';
 import { lazy, Suspense, useEffect, useLayoutEffect } from 'react';
 import {
   BrowserRouter,
@@ -7,6 +6,7 @@ import {
   useLocation,
   useNavigationType,
 } from 'react-router-dom';
+import { ReaderCanvasSkeleton } from './components/common/Skeleton';
 import { getLocaleFromPathname } from './i18n/locale';
 import { AboutPage } from './pages/AboutPage';
 import { BookDetailPage } from './pages/BookDetailPage';
@@ -45,8 +45,8 @@ function LocaleAttributeSync() {
 
 function ReaderLoadingFallback() {
   return (
-    <div className="flex h-dvh w-screen items-center justify-center bg-canvas text-mute">
-      <Loader2 className="h-6 w-6 animate-spin" aria-hidden="true" />
+    <div className="h-dvh w-screen bg-canvas">
+      <ReaderCanvasSkeleton />
     </div>
   );
 }

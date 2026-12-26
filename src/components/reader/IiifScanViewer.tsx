@@ -1,5 +1,6 @@
-import { ChevronLeft, ChevronRight, Loader2, ZoomIn, ZoomOut } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ZoomIn, ZoomOut } from 'lucide-react';
 import { type MouseEvent, type TouchEvent, useEffect, useRef, useState } from 'react';
+import { ReaderCanvasSkeleton } from '../common/Skeleton';
 import { useTranslation } from '../../i18n/useTranslation';
 import { type IiifPage, parseIiifManifest } from '../../services/iiifParser';
 import type { ReaderSettings } from '../../types/storage';
@@ -193,12 +194,7 @@ export function IiifScanViewer({
   };
 
   if (isLoading) {
-    return (
-      <div className="flex h-full w-full flex-col items-center justify-center gap-3 text-[var(--reader-mute)]">
-        <Loader2 className="h-6 w-6 animate-spin" aria-hidden="true" />
-        <p className="text-body-sm">{t.reader.loadingScans}</p>
-      </div>
-    );
+    return <ReaderCanvasSkeleton message={t.reader.loadingScans} />;
   }
 
   const primaryPage = pages[currentIndex];

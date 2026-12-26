@@ -76,19 +76,18 @@ export function AdSlot({
   return (
     <aside
       aria-label={t.footer.adSlotLabel}
-      className={`overflow-hidden rounded-lg bg-surface-card px-4 py-3 ${
+      className={`flex flex-col items-center justify-center overflow-hidden rounded-lg bg-surface-card px-4 py-3 ${
         isHorizontal ? 'min-h-[124px]' : 'min-h-[284px]'
       } ${className}`}
     >
-      <p className="mb-2 text-center text-[11px] font-medium text-mute">
+      <p className="flex items-center justify-center text-center text-[11px] font-medium leading-none text-mute">
         {t.footer.adSlotLabel}
       </p>
-      <div className={isHorizontal ? 'min-h-[90px] w-full' : 'min-h-[250px] w-full'}>
+      <div className="w-full">
         <ins
           className="adsbygoogle block w-full"
           style={{
             display: 'block',
-            minHeight: isHorizontal ? '90px' : '250px',
           }}
           data-ad-client={clientId}
           data-ad-slot={slotId}
