@@ -399,7 +399,7 @@ export function ShareListPage() {
                   <a
                     href={getArchiveDetailsUrl(book.ocaid)}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer nofollow"
                     className="mt-4 inline-flex min-h-[44px] items-center text-caption-md font-semibold text-primary hover:underline"
                   >
                     {t.book.openOnArchive}

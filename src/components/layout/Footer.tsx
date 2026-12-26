@@ -62,7 +62,7 @@ export function Footer() {
               <a
                 href="https://openlibrary.org"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener noreferrer nofollow"
                 className="font-medium text-ink-soft underline decoration-hairline underline-offset-4 transition-colors hover:text-primary"
               >
                 {t.footer.openLibrary}
@@ -71,7 +71,7 @@ export function Footer() {
               <a
                 href="https://archive.org"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener noreferrer nofollow"
                 className="font-medium text-ink-soft underline decoration-hairline underline-offset-4 transition-colors hover:text-primary"
               >
                 {t.footer.internetArchive}
@@ -120,7 +120,7 @@ export function Footer() {
                 <a
                   href="https://openlibrary.org"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   className="inline-flex min-h-[44px] items-center gap-1 text-caption-md font-medium text-ink-soft transition-colors hover:text-primary md:min-h-[30px]"
                 >
                   <span>{t.footer.openLibrary}</span>
@@ -129,7 +129,7 @@ export function Footer() {
                 <a
                   href="https://archive.org"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   className="inline-flex min-h-[44px] items-center gap-1 text-caption-md font-medium text-ink-soft transition-colors hover:text-primary md:min-h-[30px]"
                 >
                   <span>{t.footer.internetArchive}</span>

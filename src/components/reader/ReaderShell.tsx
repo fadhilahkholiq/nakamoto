@@ -580,7 +580,7 @@ export function ReaderShell({ ocaid }: ReaderShellProps) {
                 <a
                   href={getArchiveDetailsUrl(ocaid)}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   className="inline-flex h-10 items-center gap-2 rounded-md bg-[var(--reader-ink)] px-4 text-button-md text-[var(--reader-bg)] transition-opacity hover:opacity-85"
                 >
                   <span>{t.reader.openOnArchive}</span>

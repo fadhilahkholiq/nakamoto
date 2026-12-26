@@ -84,7 +84,7 @@ export function AboutPage() {
               <a
                 href="https://openlibrary.org"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener noreferrer nofollow"
                 className="inline-flex items-center gap-1.5 text-ink underline decoration-border-control underline-offset-4 hover:text-primary"
               >
                 <span>Open Library</span>
@@ -93,7 +93,7 @@ export function AboutPage() {
               <a
                 href="https://archive.org"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener noreferrer nofollow"
                 className="inline-flex items-center gap-1.5 text-ink underline decoration-border-control underline-offset-4 hover:text-primary"
               >
                 <span>Internet Archive</span>

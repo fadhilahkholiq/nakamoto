@@ -693,9 +693,9 @@ function buildBookRootHtml(locale, book, catalog, readingPaths) {
               : ''
           }
           <p>
-            <a href="${escapeHtml(getArchiveUrl(book.ocaid))}" rel="noopener noreferrer">Internet Archive</a>
+            <a href="${escapeHtml(getArchiveUrl(book.ocaid))}" rel="noopener noreferrer nofollow">Internet Archive</a>
             |
-            <a href="${escapeHtml(getOpenLibraryUrl(book.work_key))}" rel="noopener noreferrer">Open Library</a>
+            <a href="${escapeHtml(getOpenLibraryUrl(book.work_key))}" rel="noopener noreferrer nofollow">Open Library</a>
           </p>
         </article>
       </main>`;

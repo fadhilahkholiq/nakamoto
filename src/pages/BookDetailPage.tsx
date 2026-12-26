@@ -548,7 +548,7 @@ export function BookDetailPage() {
                     <a
                       href={getOpenLibraryWorkUrl(curatedBook.work_key)}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="noopener noreferrer nofollow"
                       className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-secondary-bg px-4 text-button-sm text-on-secondary transition-colors hover:bg-secondary-pressed md:min-h-[38px]"
                     >
                       <span>{t.book.openOnOpenLibrary}</span>
@@ -558,7 +558,7 @@ export function BookDetailPage() {
                   <a
                     href={getArchiveDetailsUrl(ocaid)}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer nofollow"
                     className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-secondary-bg px-4 text-button-sm text-on-secondary transition-colors hover:bg-secondary-pressed md:min-h-[38px]"
                   >
                     <span>{t.book.openOnArchive}</span>
@@ -610,7 +610,7 @@ export function BookDetailPage() {
                     <a
                       href={getArchiveDownloadUrl(ocaid, pdfFile)}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="noopener noreferrer nofollow"
                       className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-border-control bg-canvas px-4 text-button-md text-ink transition-colors duration-150 hover:bg-surface-card md:h-10 md:min-h-0"
                     >
                       <Download className="h-4 w-4" aria-hidden="true" />
@@ -810,7 +810,7 @@ export function BookDetailPage() {
                   <a
                     href={getOpenLibraryWorkUrl(curatedBook.work_key)}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer nofollow"
                     className="inline-flex items-center gap-1 font-medium text-ink-soft underline decoration-hairline underline-offset-4 hover:text-primary"
                   >
                     <span>{t.book.openOnOpenLibrary}</span>
@@ -820,7 +820,7 @@ export function BookDetailPage() {
                 <a
                   href={getArchiveDetailsUrl(ocaid)}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   className="inline-flex items-center gap-1 font-medium text-ink-soft underline decoration-hairline underline-offset-4 hover:text-primary"
                 >
                   <span>{t.book.openOnArchive}</span>
