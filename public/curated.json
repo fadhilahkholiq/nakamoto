@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T14:59:26Z",
+  "generated_at": "2026-12-26T03:18:16Z",
   "version": 3,
   "spotlight_ocaids": [
-    "timemachineinven00welluoft",
-    "frankensteinormo00shel_8",
-    "marcusaureliusan00marcrich"
+    "artofwaroldestmi00suntuoft",
+    "holybiblesoarran01unse",
+    "newwizardofoz00baum"
   ],
   "collections": [
     {
@@ -565,12 +565,26 @@
     }
   ],
   "authors": {
+    "/authors/OL10030511A": {
+      "key": "/authors/OL10030511A",
+      "name": "Enrico Mazzanti",
+      "birth_date": null,
+      "death_date": null,
+      "bio": null
+    },
+    "/authors/OL108070A": {
+      "key": "/authors/OL108070A",
+      "name": "Adolf Hitler",
+      "birth_date": "20 April 1889",
+      "death_date": "30 April 1945",
+      "bio": "Adolf Hitler (German pronunciation: [ˈadɔlf ˈhɪtlɐ]) was an Austrian-born German politician and the leader of the National Socialist German Workers Party (German: Nationalsozialistische Deutsche Arbeiterpartei, abbreviated NSDAP), commonly known as the Nazi Party. He was Chancellor of Germany from 1933 to 1945 and, after 1934, also head of state as Führer und Reichskanzler, ruling the country as an absolute…"
+    },
     "/authors/OL113362A": {
       "key": "/authors/OL113362A",
       "name": "Charlotte Brontë",
       "birth_date": "21 April 1816",
       "death_date": "31 March 1855",
-      "bio": "Charlotte Brontë was an English novelist, the eldest of the three Brontë sisters whose novels are English literature standards. Under the pen name Currer Bell, she wrote Jane Eyre. Her sisters, Anne and Emily, first published their works as Acton and Ellis Bell."
+      "bio": "Charlotte Brontë was an English novelist, the eldest of the three Brontë sisters whose novels are English literature standards. Under the pen name Currer Bell, she wrote Jane Eyre. .org/wiki/Charlotte Brontë Her sisters, Anne and Emily, first published their works as Acton and Ellis Bell."
     },
     "/authors/OL113611A": {
       "key": "/authors/OL113611A",
@@ -579,26 +593,26 @@
       "death_date": "24 March 1905",
       "bio": "Jules Verne was a French author who helped pioneer the science-fiction genre. He is best known for his novels A Journey to the Centre of the Earth (1864), From the Earth to the Moon (1865), Twenty Thousand Leagues Under the Sea (1869–1870), Around the World in Eighty Days (1873) and The Mysterious Island (1875). Verne wrote about space, air, and underwater travel before navigable aircraft and practical submarines…"
     },
-    "/authors/OL113738A": {
-      "key": "/authors/OL113738A",
-      "name": "Gaston Maspero",
-      "birth_date": "23 June 1846",
-      "death_date": "30 June 1916",
-      "bio": "A French Egyptologist known for popularizing the term \"Sea Peoples\" in an 1881 paper ( )."
-    },
-    "/authors/OL113841A": {
-      "key": "/authors/OL113841A",
-      "name": "Wenley, Robert Mark",
-      "birth_date": "1861",
-      "death_date": "1929",
+    "/authors/OL116786A": {
+      "key": "/authors/OL116786A",
+      "name": "James Legge",
+      "birth_date": "1815",
+      "death_date": "1897",
       "bio": null
     },
-    "/authors/OL116405A": {
-      "key": "/authors/OL116405A",
-      "name": "E. A. Wallis Budge",
-      "birth_date": "1857",
-      "death_date": "1934",
-      "bio": "Sir Ernest Alfred Thompson Wallis Budge (born 1857; died 1934) was an English Egyptologist, Orientalist, and philologist who worked for the British Museum and published numerous works on the ancient Near East. VIAF Work IDs ------------- - ID 177948469: Amulets and superstitions - ID 186401975: Literature of the ancient Egyptians - ID 182313014: Rosetta stone in the British Museum - ID 180363052: Nile - ID…"
+    "/authors/OL118077A": {
+      "key": "/authors/OL118077A",
+      "name": "George Orwell",
+      "birth_date": "25 June 1903",
+      "death_date": "21 January 1950",
+      "bio": "George Orwell, originally born as Eric Arthur Blair, was an English novelist and journalist. His work is marked by keen intelligence and wit, a profound awareness of social injustice, an intense, revolutionary opposition to totalitarianism, a passion for clarity in language and a belief in democratic socialism. .org/wiki/George Orwell"
+    },
+    "/authors/OL12493148A": {
+      "key": "/authors/OL12493148A",
+      "name": "Allen Downey",
+      "birth_date": null,
+      "death_date": null,
+      "bio": null
     },
     "/authors/OL127057A": {
       "key": "/authors/OL127057A",
@@ -613,13 +627,6 @@
       "birth_date": "428/427 BC",
       "death_date": "348/347 BC",
       "bio": "Classical Greek philosopher"
-    },
-    "/authors/OL130168A": {
-      "key": "/authors/OL130168A",
-      "name": "Edward Gibbon",
-      "birth_date": "1737",
-      "death_date": "1794",
-      "bio": null
     },
     "/authors/OL13066A": {
       "key": "/authors/OL13066A",
@@ -642,12 +649,12 @@
       "death_date": "5 August 1895",
       "bio": "Friedrich Engels (German pronunciation: [ˈfʁiːdʁɪç ˈɛŋəls]; 28 November 1820 – 5 August 1895) was a German social scientist, author, political theorist, philosopher, and father of communist theory, alongside Karl Marx. Together they produced The Communist Manifesto in 1848. Engels also edited the second and third volumes of Das Kapital after Marx's death."
     },
-    "/authors/OL154978A": {
-      "key": "/authors/OL154978A",
-      "name": "Alfred Russel Wallace",
-      "birth_date": "8 January 1823",
-      "death_date": "7 November 1913",
-      "bio": "Alfred Russel Wallace was a British naturalist, explorer, geographer, anthropologist, and biologist. He is best known for independently conceiving the theory of evolution through natural selection; his paper on the subject was jointly published with some of Charles Darwin's writings in 1858. Wallace did extensive fieldwork, first in the Amazon River basin and then in the Malay Archipelago, where he identified the…"
+    "/authors/OL1542161A": {
+      "key": "/authors/OL1542161A",
+      "name": "John Perkins",
+      "birth_date": "28 January 1945",
+      "death_date": null,
+      "bio": "American author"
     },
     "/authors/OL161167A": {
       "key": "/authors/OL161167A",
@@ -656,12 +663,40 @@
       "death_date": "1930-07-07",
       "bio": "Sir Arthur Ignatius Conan Doyle KStJ, DL (22 May 1859 – 7 July 1930) was a Scottish writer and physician, most noted for creating the fictional detective Sherlock Holmes and writing stories about him which are generally considered milestones in the field of crime fiction. He is also known for writing the fictional adventures of a second character he invented, Professor Challenger, and for popularising the mystery…"
     },
+    "/authors/OL162098A": {
+      "key": "/authors/OL162098A",
+      "name": "Carlo Collodi",
+      "birth_date": "1826",
+      "death_date": "1890",
+      "bio": "Carlo Collodi was a pseudonym of Carlo Lorenzini"
+    },
     "/authors/OL164746A": {
       "key": "/authors/OL164746A",
       "name": "Titus Lucretius Carus",
       "birth_date": "99 BC",
       "death_date": "55 BC",
       "bio": null
+    },
+    "/authors/OL173442A": {
+      "key": "/authors/OL173442A",
+      "name": "Ibn Khaldūn",
+      "birth_date": "27 May 1332",
+      "death_date": "17 March 1406",
+      "bio": "Islamic philosopher, sociologist, historiographer and historian"
+    },
+    "/authors/OL180332A": {
+      "key": "/authors/OL180332A",
+      "name": "Kartini Raden Adjeng",
+      "birth_date": "1879",
+      "death_date": "1904",
+      "bio": null
+    },
+    "/authors/OL18293A": {
+      "key": "/authors/OL18293A",
+      "name": "老子",
+      "birth_date": "c. 604 BC",
+      "death_date": null,
+      "bio": "Laozi (Chinese: 老子; pinyin: Lǎozǐ; Wade–Giles: Laosi; also Lao Tse, Lao Tu, Lao-Tzu, Lao-Tsu, Laotze, Lao Zi, Laocius, and other variations) was a mystic philosopher of ancient China, and is a central figure in Taoism (also spelled \"Daoism\"). Laozi literally means \"old master\", and is generally considered honorific. Laozi is revered as a deity in most religious forms of Taoism. Taishang Laojun is title for Laozi in…"
     },
     "/authors/OL18319A": {
       "key": "/authors/OL18319A",
@@ -677,13 +712,6 @@
       "death_date": null,
       "bio": "Ο Όμηρος είναι ο δημιουργός των ποιητικών έργων της Ιλιάδας και της Οδύσσειας, από τα πρώτα κείμενα της Ιστορικής περιόδου της αρχαίας Ελλάδας, γνωστών ως «Ομηρικά Έπη». Η Ιλιάδα αποτελείται από 15.693 στίχους και αναφέρεται στις τελευταίες πενήντα μία, αποφασιστικής σημασίας ημέρες του πολέμου της Τροίας, ο οποίος συνολικά διήρκεσε, σύμφωνα με τον μύθο, 10 χρόνια. Η Οδύσσεια αποτελείται από 12.110 στίχους και…"
     },
-    "/authors/OL18770A": {
-      "key": "/authors/OL18770A",
-      "name": "Ovid",
-      "birth_date": "20 March 43 BCE",
-      "death_date": "17 or 18 CE)",
-      "bio": "Ovid, was a Roman poet who is best known as the author of the Heroides, Amores, and Ars Amatoria, three major collections of erotic poetry, the Metamorphoses a mythological hexameter poem, the Fasti, about the Roman calendar, and the Tristia and Epistulae ex Ponto, two collections of poems written in exile on the Black Sea. Ovid was also the author of several smaller pieces, the Remedia Amoris, the Medicamina…"
-    },
     "/authors/OL19441A": {
       "key": "/authors/OL19441A",
       "name": "Joseph Conrad",
@@ -698,12 +726,12 @@
       "death_date": "6 May 1862",
       "bio": "Henry David Thoreau (born David Henry Thoreau) was an American author, poet, naturalist, tax resister, development critic, surveyor, historian, philosopher, and leading transcendentalist. He is best known for his book Walden, a reflection upon simple living in natural surroundings, and his essay, Civil Disobedience, an argument for individual resistance to civil government in moral opposition to an unjust state.…"
     },
-    "/authors/OL20108A": {
-      "key": "/authors/OL20108A",
-      "name": "John Ruskin",
-      "birth_date": "8 February 1819",
-      "death_date": "20 January 1900",
-      "bio": "English writer and art critic"
+    "/authors/OL19725A": {
+      "key": "/authors/OL19725A",
+      "name": "Washington Irving",
+      "birth_date": "3 April 1783",
+      "death_date": "28 November 1859",
+      "bio": "American author, essayist, biographer and historian of the early 19th century. He was best known for his short stories \"The Legend of Sleepy Hollow\" and \"Rip Van Winkle\", both of which appear in his book \"The Sketch Book of Geoffrey Crayon, Gent\" ( )."
     },
     "/authors/OL20646A": {
       "key": "/authors/OL20646A",
@@ -712,19 +740,19 @@
       "death_date": "30 November 1900",
       "bio": "An Irish writer, poet, and prominent aesthete. Oscar Fingal O'Flahertie Wills Wilde was an Irish playwright, poet, and author of numerous short stories, and one novel. Known for his biting wit, and a plentitude of aphorisms, he became one of the most successful playwrights of the late Victorian era in London, and one of the greatest celebrities of his day. Several of his plays continue to be widely performed…"
     },
+    "/authors/OL20743A": {
+      "key": "/authors/OL20743A",
+      "name": "Percy Bysshe Shelley",
+      "birth_date": "4 August 1792",
+      "death_date": "8 July 1822",
+      "bio": "Percy Bysshe Shelley was one of the major English Romantic poets and is critically regarded among the finest lyric poets in the English language. He is most famous for such classic anthology verse works as Ozymandias, Ode to the West Wind, To a Skylark, and The Masque of Anarchy, which are among the most popular and critically acclaimed poems in the English language. His major works, however, are long visionary…"
+    },
     "/authors/OL21594A": {
       "key": "/authors/OL21594A",
       "name": "Jane Austen",
       "birth_date": "December 16, 1775",
       "death_date": "July 18, 1817",
       "bio": "Jane Austen was an English writer. Although Austen was widely read in her lifetime, she published her works anonymously. The most urgent preoccupations of her bright, young heroines are courtship and marriage. Austen herself never married. Her best-known books include Pride and Prejudice (1813) and Emma (1816). Virginia Woolf called Austen \"the most perfect artist among women."
-    },
-    "/authors/OL22060A": {
-      "key": "/authors/OL22060A",
-      "name": "Augustine of Hippo",
-      "birth_date": "13 November 354",
-      "death_date": "28 August 430",
-      "bio": "Augustine was born in Thagaste (present-day Souk Ahras, Algeria), a provincial Roman city in North Africa, the son of a Catholic mother and pagan father. He was raised a Catholic, and at age of 11, he went to school at Madaurus, about 19 miles south of Thagaste. There he learned both Latin literature and pagan beliefs and practices. He returned home in 369 and stayed for about two yeras, reading Cicero's dialogue…"
     },
     "/authors/OL22098A": {
       "key": "/authors/OL22098A",
@@ -747,13 +775,6 @@
       "death_date": "9 February 1881",
       "bio": "Russian novelist Fyodor Mikhailovitch Dostoyevsky was a journalist and short-story writer, whose psychological penetration into the human soul profoundly influenced the 20th century novel. Dostoevsky's novels have much autobiographical elements, but ultimately they deal with moral and philosophical questions. He presented interacting characters with contrasting views or ideas about freedom of choice, Socialism…"
     },
-    "/authors/OL2280043A": {
-      "key": "/authors/OL2280043A",
-      "name": "George S. Clason",
-      "birth_date": "1874-11-07",
-      "death_date": "1957-04-07",
-      "bio": null
-    },
     "/authors/OL23135A": {
       "key": "/authors/OL23135A",
       "name": "Niccolò Machiavelli",
@@ -768,6 +789,20 @@
       "death_date": "6 May 1919",
       "bio": "Lyman Frank Baum was a US author, poet, playwright, actor, and independent filmmaker best known today as the creator - along with illustrator WW Denslow - of one of the most popular books in US children's literature, The Wonderful Wizard of Oz. .org/wiki/L. Frank Baum"
     },
+    "/authors/OL236786A": {
+      "key": "/authors/OL236786A",
+      "name": "Andrew S. Tanenbaum",
+      "birth_date": "16 March 1944",
+      "death_date": null,
+      "bio": "Andrew Stuart \"Andy\" Tanenbaum (sometimes referred to by the handle ast) (born March 16, 1944) is an American computer scientist and professor emeritus of computer science at the Vrije Universiteit, Amsterdam in the Netherlands. He is best known as the author of MINIX, a free Unix-like operating system for teaching purposes, and for his computer science textbooks, regarded as standard texts in the field. He regards…"
+    },
+    "/authors/OL23761A": {
+      "key": "/authors/OL23761A",
+      "name": "Kenneth Grahame",
+      "birth_date": "1859",
+      "death_date": "1932",
+      "bio": null
+    },
     "/authors/OL24522A": {
       "key": "/authors/OL24522A",
       "name": "Jonathan Swift",
@@ -775,19 +810,19 @@
       "death_date": "19 October 1745",
       "bio": "Jonathan Swift was an Irish satirist, essayist, political pamphleteer (first for the Whigs, then for the Tories), poet and cleric who became Dean of St. Patrick's, Dublin. He is remembered for works such as Gulliver's Travels, A Modest Proposal, A Journal to Stella, Drapier's Letters, The Battle of the Books, An Argument Against Abolishing Christianity, and A Tale of a Tub. Source and more information: https://en.…"
     },
+    "/authors/OL24529A": {
+      "key": "/authors/OL24529A",
+      "name": "Emily Brontë",
+      "birth_date": "30 July 1818",
+      "death_date": "19 December 1848",
+      "bio": "Emily Jane Brontë was an English novelist and poet, now best remembered for her novel Wuthering Heights, a classic of English literature. Emily was the second eldest of the three surviving Brontë sisters, between Charlotte and Anne. She published under the androgynous pen name Ellis Bell. .org/wiki/Emily Bronte"
+    },
     "/authors/OL25342A": {
       "key": "/authors/OL25342A",
       "name": "Mary Shelley",
       "birth_date": "30 August 1797",
       "death_date": "1 February 1851",
       "bio": "Mary Wollstonecraft Shelley was a British novelist, short story writer, dramatist, essayist, biographer, and travel writer, best known for her Gothic novel Frankenstein: or, The Modern Prometheus (1818). She also edited and promoted the works of her husband, the Romantic poet and philosopher Percy Bysshe Shelley. Her father was the political philosopher William Godwin, and her mother was the philosopher and…"
-    },
-    "/authors/OL2539318A": {
-      "key": "/authors/OL2539318A",
-      "name": "R. M. Wenley",
-      "birth_date": "1861",
-      "death_date": "1929",
-      "bio": null
     },
     "/authors/OL25963A": {
       "key": "/authors/OL25963A",
@@ -803,19 +838,26 @@
       "death_date": "17 April 1790",
       "bio": "A noted polymath, Franklin was a leading author and printer, political theorist, politician, postmaster, scientist, inventor, satirist, civic activist, statesman, and diplomat."
     },
-    "/authors/OL2658408A": {
-      "key": "/authors/OL2658408A",
-      "name": "Gebrüder Grimm [Brothers Grimm]",
-      "birth_date": "1785",
-      "death_date": "1863",
-      "bio": "The Brothers Grimm (die Brüder Grimm or die Gebrüder Grimm), Jacob (1785–1863) and Wilhelm Grimm (1786–1859), were German academics, philologists, cultural researchers, lexicographers and authors who together specialized in collecting and publishing folklore during the 19th century. They were among the best-known storytellers of folk tales, and popularized stories such as \"Cinderella\" (\"Aschenputtel\"), \"The Frog…"
+    "/authors/OL26460A": {
+      "key": "/authors/OL26460A",
+      "name": "W. E. B. Du Bois",
+      "birth_date": "23 Feb 1868",
+      "death_date": "27 Aug 1963",
+      "bio": "William Edward Burghardt Du Bois (February 23, 1868 – August 27, 1963) was an American sociologist, socialist, historian, and Pan-Africanist civil rights activist."
     },
-    "/authors/OL2660366A": {
-      "key": "/authors/OL2660366A",
-      "name": "Wallace D. Wattles",
-      "birth_date": "1860",
-      "death_date": "1911",
-      "bio": "Wallace Delois Wattles was born in 1860 and died in 1911. He was an American author from Illinois, and became part of the \"New Thought\" movement -the base of all self-help writings-, which included extraordinary names like James Allen, Prentice Mullford, and his contemporaries Orison Swett Marden, William Walker Atkison, and the editor of his works and writer herself, Elizabeth Towne. His best best known work is a…"
+    "/authors/OL2660065A": {
+      "key": "/authors/OL2660065A",
+      "name": "Gioia Fiammenghi",
+      "birth_date": null,
+      "death_date": null,
+      "bio": null
+    },
+    "/authors/OL26680A": {
+      "key": "/authors/OL26680A",
+      "name": "Louisa May Alcott",
+      "birth_date": "29 November 1832",
+      "death_date": "6 March 1888",
+      "bio": "Louisa May Alcott was born in Germantown, Pennsylvania on November 29, 1832. She and her three sisters, Anna, Elizabeth, and May, were educated by their father, philosopher and teacher Bronson Alcott, and raised on the practical Christianity of their mother, Abigail May. Louisa spent her childhood in Boston and in Concord, Massachusetts, where her days were enlightened by visits to Ralph Waldo Emerson’s library…"
     },
     "/authors/OL26681A": {
       "key": "/authors/OL26681A",
@@ -824,26 +866,19 @@
       "death_date": "19 May 1864",
       "bio": "Nathaniel Hawthorne was an American novelist and short story writer. Nathaniel Hawthorne was a 19th century American novelist and short story writer. He is seen as a key figure in the development of American literature for his tales of the nation's colonial history. Shortly after graduating from Bowdoin College, Hathorne changed his name to Hawthorne. Hawthorne anonymously published his first work, a novel titled…"
     },
-    "/authors/OL2689875A": {
-      "key": "/authors/OL2689875A",
-      "name": "James George Frazer",
-      "birth_date": "1854",
-      "death_date": "1941",
-      "bio": null
-    },
-    "/authors/OL27349A": {
-      "key": "/authors/OL27349A",
-      "name": "F. Scott Fitzgerald",
-      "birth_date": "24 September 1896",
-      "death_date": "21 December 1940",
-      "bio": "Francis Scott Key Fitzgerald was an American author of novels and short stories, whose works are evocative of the Jazz Age, a term he coined himself. He is widely regarded as one of the twentieth century's greatest writers. Fitzgerald is considered a member of the \"Lost Generation\" of the Twenties. He finished four novels, This Side of Paradise , The Beautiful and Damned , Tender Is the Night and his most famous…"
+    "/authors/OL26997A": {
+      "key": "/authors/OL26997A",
+      "name": "J. M. Barrie",
+      "birth_date": "9 May 1860",
+      "death_date": "19 June 1937",
+      "bio": "Sir ; British writer, journalist, lyricist, playwright, rector ( 9 May 1860 - †19 June 1937)"
     },
     "/authors/OL29497A": {
       "key": "/authors/OL29497A",
       "name": "Herman Melville",
       "birth_date": "1 August 1819",
       "death_date": "28 September 1891",
-      "bio": "Herman Melville was an American novelist, short story writer, essayist and poet who is often classified as part of dark romanticism. He is best known for his novel Moby Dick and novella Billy Budd, the latter of which was published posthumously."
+      "bio": "Herman Melville was an American novelist, short story writer, essayist and poet who is often classified as part of dark romanticism. He is best known for his novel Moby Dick and novella Billy Budd, the latter of which was published posthumously. .org/wiki/Herman Melville"
     },
     "/authors/OL30553A": {
       "key": "/authors/OL30553A",
@@ -852,13 +887,6 @@
       "death_date": null,
       "bio": "孙武（前545年—前470年或前496年）妫姓，孙氏，名武，字长卿，春秋时期齐国人，陈胡公的直系后代，著名军事家、政治家，兵家代表人物。兵书《孙子兵法》的作者，后人尊称为孙子、兵圣、东方兵圣。"
     },
-    "/authors/OL3075134A": {
-      "key": "/authors/OL3075134A",
-      "name": "Patricia J. Crane",
-      "birth_date": null,
-      "death_date": null,
-      "bio": null
-    },
     "/authors/OL31727A": {
       "key": "/authors/OL31727A",
       "name": "Bram Stoker",
@@ -866,25 +894,11 @@
       "death_date": "1912",
       "bio": null
     },
-    "/authors/OL31827A": {
-      "key": "/authors/OL31827A",
-      "name": "James Joyce",
-      "birth_date": "2 February 1882",
-      "death_date": "13 January 1941",
-      "bio": "James Augustine Aloysius Joyce was an Irish novelist and poet. He contributed to the modernist avant-garde and is regarded as one of the most influential and important authors of the 20th century. Joyce is best known for Ulysses (1922), a landmark work in which the episodes of Homer's Odyssey are paralleled in an array of contrasting literary styles, perhaps most prominent among these the stream of consciousness…"
-    },
-    "/authors/OL3302842A": {
-      "key": "/authors/OL3302842A",
-      "name": "Ruth L Miller",
+    "/authors/OL3202983A": {
+      "key": "/authors/OL3202983A",
+      "name": "Jordi Fibla",
       "birth_date": null,
       "death_date": null,
-      "bio": null
-    },
-    "/authors/OL334409A": {
-      "key": "/authors/OL334409A",
-      "name": "W. Robertson Smith",
-      "birth_date": "1846",
-      "death_date": "1894",
       "bio": null
     },
     "/authors/OL35839A": {
@@ -894,12 +908,12 @@
       "death_date": "19 April 1882",
       "bio": null
     },
-    "/authors/OL39302A": {
-      "key": "/authors/OL39302A",
-      "name": "Adam Smith",
-      "birth_date": "16 Jun 1723",
-      "death_date": "17 Jul 1790",
-      "bio": "Adam Smith (16 June 1723 – 17 July 1790) was aScottish social philosopher and a pioneer of political economy. Smith is best known for two classic works, The Theory of Moral Sentiments (1759) and An Inquiry into the Nature and Causes of the Wealth of Nations (1776). The latter, usually abbreviated as The Wealth of Nations , is considered his magnum opus and the first modern work of economics. Source : Adam Smith on ."
+    "/authors/OL393705A": {
+      "key": "/authors/OL393705A",
+      "name": "Perkins, John",
+      "birth_date": "1945",
+      "death_date": null,
+      "bio": null
     },
     "/authors/OL39485A": {
       "key": "/authors/OL39485A",
@@ -907,13 +921,6 @@
       "birth_date": "1874",
       "death_date": "1942.",
       "bio": "Lucy Maud Montgomery CBE, (called \"Maud\" by family and friends) and publicly known as L.M. Montgomery was a Canadian author, best known for a series of novels beginning with Anne of Green Gables , published in 1908. Once published, Anne of Green Gables was an immediate success. The central character, Anne, an orphaned girl who was adopted by a a sister and brother duo of Marilla and Matthew, made Montgomery famous…"
-    },
-    "/authors/OL39732A": {
-      "key": "/authors/OL39732A",
-      "name": "Solomon Northup",
-      "birth_date": "1808",
-      "death_date": "1863",
-      "bio": "free-born African American kidnapped by slave-traders"
     },
     "/authors/OL42027A": {
       "key": "/authors/OL42027A",
@@ -943,12 +950,61 @@
       "death_date": "14 March 1883",
       "bio": "German philosopher, economist, sociologist, journalist and revolutionary socialist"
     },
-    "/authors/OL54128A": {
-      "key": "/authors/OL54128A",
-      "name": "Xenophon",
-      "birth_date": "c. 431 BC",
-      "death_date": "354 BC",
-      "bio": "Xenophon (Ancient Greek Ξενοφῶν, Xenophōn; Modern Greek Ξενοφών, Ksenofon; Ξενοφώντας, Ksenofontas; c. 431 – 354 BC), son of Gryllus, of the deme Erchia of Athens, also known as Xenophon of Athens, was a Greek historian, soldier, mercenary, and a contemporary and admirer of Socrates. He is known for his writings on the history of his own times, the 4th century BC, preserving the sayings of Socrates, and…"
+    "/authors/OL489211A": {
+      "key": "/authors/OL489211A",
+      "name": "Antonio Pigafetta",
+      "birth_date": "c. 1480",
+      "death_date": "c. 1531",
+      "bio": "Antonio Pigafetta (c. 1491 – c. 1531) was an Italian scholar and explorer from the Republic of Venice. He joined the expedition to the Spice Islands led by explorer Ferdinand Magellan under the flag of King Charles I of Spain and, after Magellan's death in the Philippines, the subsequent voyage around the world. During the expedition, he served as Magellan's assistant and kept an accurate journal which later…"
+    },
+    "/authors/OL51132A": {
+      "key": "/authors/OL51132A",
+      "name": "Multatuli",
+      "birth_date": "2 March 1820",
+      "death_date": "19 February 1887",
+      "bio": "Dutch author"
+    },
+    "/authors/OL5227685A": {
+      "key": "/authors/OL5227685A",
+      "name": "Yang Peng",
+      "birth_date": null,
+      "death_date": null,
+      "bio": null
+    },
+    "/authors/OL6014133A": {
+      "key": "/authors/OL6014133A",
+      "name": "Charles Copeland",
+      "birth_date": null,
+      "death_date": null,
+      "bio": null
+    },
+    "/authors/OL6078930A": {
+      "key": "/authors/OL6078930A",
+      "name": "John Perkins",
+      "birth_date": null,
+      "death_date": null,
+      "bio": null
+    },
+    "/authors/OL66452A": {
+      "key": "/authors/OL66452A",
+      "name": "Miguel de Cervantes Saavedra",
+      "birth_date": "29 Sep 1547",
+      "death_date": "23 Apr 1616",
+      "bio": "Miguel de Cervantes Saavedra was a Spanish novelist, poet, and playwright. His magnum opus, Don Quixote, often considered the first modern novel, is a classic of Western literature and is regularly regarded among the best novels ever written. His work is considered among the most important in all of literature. His influence on the Spanish language has been so great that Spanish is often called la lengua de…"
+    },
+    "/authors/OL6815485A": {
+      "key": "/authors/OL6815485A",
+      "name": "Allen B. Downey",
+      "birth_date": "11 May 1967",
+      "death_date": null,
+      "bio": "Allen Downey is a Professor of Computer Science at Olin College of Engineering. He has taught at Wellesley College, Colby College and U.C. Berkeley. He has a Ph.D. in Computer Science from U.C. Berkeley and Master's and Bachelor's degrees from MIT."
+    },
+    "/authors/OL70857A": {
+      "key": "/authors/OL70857A",
+      "name": "T. E. Lawrence",
+      "birth_date": "16 August 1888",
+      "death_date": "19 May 1935",
+      "bio": "Lieutenant Colonel Thomas Edward Lawrence, CB, DSO (16 August 1888 – 19 May 1935), known professionally as T. E. Lawrence, was a British Army officer renowned especially for his liaison role during the Arab Revolt against Ottoman Turkish rule of 1916–18. The extraordinary breadth and variety of his activities and associations, and his ability to describe them vividly in writing, earned him international fame as…"
     },
     "/authors/OL76437A": {
       "key": "/authors/OL76437A",
@@ -956,6 +1012,20 @@
       "birth_date": "2 July 1877",
       "death_date": "9 August 1962",
       "bio": "Hermann Karl Hesse -pseudonym: Emil Sinclair- ( 2. Juli 1877 in Calw; † 9. August 1962 in Montagnola, Schweiz), war ein deutsch-schweizerischer Schriftsteller, Dichter und Maler. Bekanntheit erlangte er mit Prosawerken wie Siddhartha, Demian, Der Steppenwolf sowie auch Narziß und Goldmund und mit seinen Gedichten (z. B. Stufen). 1946 wurde ihm der Nobelpreis für Literatur und 1954 der Orden Pour le Mérite für…"
+    },
+    "/authors/OL7863146A": {
+      "key": "/authors/OL7863146A",
+      "name": "Herbert Bos",
+      "birth_date": null,
+      "death_date": null,
+      "bio": null
+    },
+    "/authors/OL8013794A": {
+      "key": "/authors/OL8013794A",
+      "name": "عبد الرحمن ابن خلدون Abdel Rahman Ibn Khaldun",
+      "birth_date": null,
+      "death_date": null,
+      "bio": null
     },
     "/authors/OL904271A": {
       "key": "/authors/OL904271A",
@@ -969,6 +1039,13 @@
       "name": "Ἡρόδοτος",
       "birth_date": "484",
       "death_date": "ca 428 a.C.",
+      "bio": null
+    },
+    "/authors/OL919011A": {
+      "key": "/authors/OL919011A",
+      "name": "Perkins, John",
+      "birth_date": null,
+      "death_date": "1545",
       "bio": null
     },
     "/authors/OL9388A": {
@@ -987,6 +1064,64 @@
     }
   },
   "books": [
+    {
+      "ocaid": "artofwaroldestmi00suntuoft",
+      "work_key": "/works/OL244537W",
+      "author_keys": [
+        "/authors/OL30553A"
+      ],
+      "title": "The Art of War",
+      "authors": [
+        "孙武 (Sun Tzu)"
+      ],
+      "first_publish_year": 1900,
+      "era": "1900-1929",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 4849549,
+      "subjects": [
+        "Philosophy",
+        "Strategy",
+        "Ancient History"
+      ],
+      "subject_places": [
+        "China"
+      ],
+      "subject_times": [
+        "Obras anteriores a 1800",
+        "20th century",
+        "Early works to 1880",
+        "Ouvrages avant 1800",
+        "Ancient China"
+      ],
+      "collection_ids": [
+        "agama-spiritualitas",
+        "filsafat",
+        "ilmu-sosial",
+        "sastra-fiksi",
+        "sejarah",
+        "seni-arsitektur"
+      ],
+      "description": "The Art of War is an ancient Chinese military treatise dating from the Late Spring and Autumn Period. The work, which is attributed to the ancient Chinese military strategist Sun Tzu",
+      "first_sentence": "1. Sun Tzu said: The art of war is of vital importance to the State.",
+      "page_count": 268,
+      "reading_minutes": 482,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "artofwaroldestmi00suntuoft.epub",
+        "pdf_file": "artofwaroldestmi00suntuoft.pdf",
+        "has_iiif": true
+      },
+      "description_i18n": {
+        "id": "Risalah strategi Tiongkok Kuno yang dikaitkan dengan jenderal dan pemikir militer Sun Tzu. Dalam tiga belas bab singkat yang padat, teks ini mengulas seni perencanaan, pengenalan medan dan karakter diri sendiri, penghematan sumber daya, serta prinsip bahwa kemenangan tertinggi adalah menaklukkan situasi tanpa pertumpahan darah sia-sia.",
+        "en": "Attributed to ancient Chinese general and strategist Sun Tzu, The Art of War distills statecraft, tactical foresight, terrain analysis, and psychological restraint into thirteen concise chapters. Its core maxim—that supreme excellence consists in breaking resistance without unnecessary conflict—resonates far beyond military history."
+      },
+      "editorial_note": {
+        "id": "Edisi terjemahan klasik Lionel Giles di Internet Archive ini menyertakan catatan kaki konteks historis yang sangat membantu memahami idiom Tiongkok Kuno. Karena seluruh naskahnya sangat ringkas, buku ini ideal dibaca tuntas dalam satu atau dua malam menggunakan Mode Teks.",
+        "en": "Lionel Giles’s classic public-domain edition pairs concise translated aphorisms with helpful historical annotations. Its brevity makes it easy to read cover to cover in one or two evenings in Reflowable Text Mode."
+      }
+    },
     {
       "ocaid": "bub_gb_x-7OAAAAMAAJ",
       "work_key": "/works/OL872932W",
@@ -1008,8 +1143,7 @@
         "Buddha (The concept)",
         "Buddha and Buddhism",
         "Buddhism",
-        "Budismo",
-        "Chrestomathies and readers"
+        "Budismo"
       ],
       "subject_places": [
         "India",
@@ -1019,8 +1153,7 @@
         "Early period, to ca. 250 B.C."
       ],
       "collection_ids": [
-        "agama-spiritualitas",
-        "anak-dongeng"
+        "agama-spiritualitas"
       ],
       "description": "Hermann Hesse wrote Siddhartha after he traveled to India in the 1910s. It tells the story of a young boy who travels the country in a quest for spiritual enlightenment in the time of Guatama Buddha. It is a compact, lyrical work, which reads like an allegory about the finding of wisdom.",
       "first_sentence": null,
@@ -1054,13 +1187,13 @@
         "Conduct of life",
         "Miniature books",
         "Specimens",
-        "Inspirational",
-        "Body, Mind & Spirit"
+        "Inspirational"
       ],
       "subject_places": [],
       "subject_times": [],
       "collection_ids": [
-        "agama-spiritualitas"
+        "agama-spiritualitas",
+        "filsafat"
       ],
       "description": null,
       "first_sentence": null,
@@ -1131,90 +1264,6 @@
       }
     },
     {
-      "ocaid": "egyptianideasoff00budg_0",
-      "work_key": "/works/OL1146257W",
-      "author_keys": [
-        "/authors/OL116405A"
-      ],
-      "title": "Egyptian ideas of the future life",
-      "authors": [
-        "E. A. Wallis Budge"
-      ],
-      "first_publish_year": 1899,
-      "era": "1850-1899",
-      "language": [
-        "eng"
-      ],
-      "cover_id": 320689,
-      "subjects": [
-        "Egyptian Eschatology",
-        "Egyptian Gods",
-        "Future life",
-        "Future life.",
-        "Religion",
-        "Egypt"
-      ],
-      "subject_places": [
-        "Egypt"
-      ],
-      "subject_times": [],
-      "collection_ids": [
-        "agama-spiritualitas"
-      ],
-      "description": "xii, 198 p. : 19 cm",
-      "first_sentence": null,
-      "page_count": 226,
-      "reading_minutes": 407,
-      "duration_bucket": "medium",
-      "assets": {
-        "epub_file": null,
-        "pdf_file": "egyptianideasoff00budg_0.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "goldenboughvolxi029849mbp",
-      "work_key": "/works/OL1159648W",
-      "author_keys": [
-        "/authors/OL2689875A"
-      ],
-      "title": "The Golden Bough",
-      "authors": [
-        "James George Frazer"
-      ],
-      "first_publish_year": 1890,
-      "era": "1850-1899",
-      "language": [
-        "fre",
-        "ger",
-        "ita"
-      ],
-      "cover_id": 8876695,
-      "subjects": [
-        "Mythology",
-        "Magic",
-        "Superstition",
-        "Religion",
-        "Primitive Religion",
-        "Magie"
-      ],
-      "subject_places": [],
-      "subject_times": [],
-      "collection_ids": [
-        "agama-spiritualitas"
-      ],
-      "description": "- \"The Golden Bough: A Study in Comparative Religion (retitled The Golden Bough: A Study in Magic and Religion in its second edition) is a wide-ranging, comparative study of mythology and religion, written by the Scottish anthropologist Sir James George Frazer. The Golden Bough was first published in two volumes in 1890; in three volumes in 1900; and in twelve volumes in the third edition, published 1906–1915. It has also been published in several different one-volume abridgments. The work was…",
-      "first_sentence": null,
-      "page_count": 555,
-      "reading_minutes": 999,
-      "duration_bucket": "long",
-      "assets": {
-        "epub_file": "goldenboughvolxi029849mbp.epub",
-        "pdf_file": "goldenboughvolxi029849mbp.pdf",
-        "has_iiif": true
-      }
-    },
-    {
       "ocaid": "holybiblesoarran01unse",
       "work_key": "/works/OL17732W",
       "author_keys": [
@@ -1235,8 +1284,7 @@
         "Religion",
         "Bibles",
         "Theology",
-        "Scripture",
-        "General"
+        "Scripture"
       ],
       "subject_places": [],
       "subject_times": [],
@@ -1255,42 +1303,145 @@
       }
     },
     {
-      "ocaid": "lecturesonreligi0000smit",
-      "work_key": "/works/OL2425922W",
+      "ocaid": "peoplesmarxabrid00marxuoft",
+      "work_key": "/works/OL628450W",
       "author_keys": [
-        "/authors/OL334409A"
+        "/authors/OL48230A"
       ],
-      "title": "Lectures on the religion of the Semites",
+      "title": "Das Kapital",
       "authors": [
-        "W. Robertson Smith"
+        "Karl Marx"
       ],
-      "first_publish_year": 1889,
+      "first_publish_year": 1867,
       "era": "1850-1899",
       "language": [
         "eng"
       ],
-      "cover_id": 1445360,
+      "cover_id": 10995820,
       "subjects": [
-        "Sacrifice",
-        "Semitic Cultus",
-        "Semites",
-        "Semitic cults",
-        "Religion",
-        "Offers"
+        "Economics",
+        "Capital",
+        "Communism",
+        "Marxian economics",
+        "Socialism"
       ],
-      "subject_places": [],
+      "subject_places": [
+        "India"
+      ],
+      "subject_times": [
+        "19th century"
+      ],
+      "collection_ids": [
+        "agama-spiritualitas"
+      ],
+      "description": "Das Kapital, Karl Marx's seminal work, is the book that above all others formed the twentieth century. From Kapital sprung the economic and political systems that at one time dominated half the earth and for nearly a century kept the world on the brink of war.",
+      "first_sentence": null,
+      "page_count": 310,
+      "reading_minutes": 558,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "peoplesmarxabrid00marxuoft.epub",
+        "pdf_file": "peoplesmarxabrid00marxuoft.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "sayingsoflaotzu00laoz",
+      "work_key": "/works/OL45499W",
+      "author_keys": [
+        "/authors/OL18293A",
+        "/authors/OL5227685A",
+        "/authors/OL3202983A",
+        "/authors/OL116786A"
+      ],
+      "title": "Tao te Ching",
+      "authors": [
+        "老子",
+        "Yang Peng",
+        "Jordi Fibla",
+        "James Legge"
+      ],
+      "first_publish_year": 1842,
+      "era": "1800-1849",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 662232,
+      "subjects": [
+        "Chinese Philosophy",
+        "Chinese language materials",
+        "Peace",
+        "Tao",
+        "Taoism"
+      ],
+      "subject_places": [
+        "China"
+      ],
       "subject_times": [],
       "collection_ids": [
         "agama-spiritualitas"
       ],
-      "description": null,
+      "description": "\"Within ancient Chinese, a sole character possesses a broad, and sometimes contradictory, range of meanings. Moreover, the Tao Te Ching is rife with terms and expressions that have no exact counterpart in English. So while the Tao Te Ching ranks behind only the Bible as the most widely translated book in the world, it remains one of the least understood.\". \"Jonathan Star's Tao Te Ching: The Definitive Edition helps remedy this situation. The distinction of this new edition is that it supplies…",
       "first_sentence": null,
-      "page_count": 796,
-      "reading_minutes": 1433,
-      "duration_bucket": "long",
+      "page_count": 64,
+      "reading_minutes": 115,
+      "duration_bucket": "short",
       "assets": {
-        "epub_file": null,
-        "pdf_file": "lecturesonreligi0000smit.pdf",
+        "epub_file": "sayingsoflaotzu00laoz.epub",
+        "pdf_file": "sayingsoflaotzu00laoz.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "scarletletter0000nath_g4v2",
+      "work_key": "/works/OL455305W",
+      "author_keys": [
+        "/authors/OL26681A"
+      ],
+      "title": "The Scarlet Letter",
+      "authors": [
+        "Nathaniel Hawthorne"
+      ],
+      "first_publish_year": 1800,
+      "era": "1800-1849",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 5654516,
+      "subjects": [
+        "Fiction",
+        "Puritans",
+        "Puritans in fiction",
+        "History",
+        "Adultery in fiction"
+      ],
+      "subject_places": [
+        "Boston (Mass.)",
+        "Massachusetts",
+        "Boston",
+        "New England",
+        "England",
+        "History"
+      ],
+      "subject_times": [
+        "Colonial period, ca. 1600-1775",
+        "Colonial period, ca.1600-1775",
+        "19th century",
+        "17th Century",
+        "To 1775",
+        "19 w."
+      ],
+      "collection_ids": [
+        "agama-spiritualitas"
+      ],
+      "description": "A stark and allegorical tale of adultery, guilt, and social repression in Puritan New England, The Scarlet Letter is a foundational work of American literature. Nathaniel Hawthorne's exploration of the dichotomy between the public and private self, internal passion and external convention, gives us the unforgettable Hester Prynne, who discovers strength in the face of ostracism and emerges as a heroine ahead of her time.",
+      "first_sentence": null,
+      "page_count": 334,
+      "reading_minutes": 601,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "scarletletter0000nath_g4v2.epub",
+        "pdf_file": "scarletletter0000nath_g4v2.pdf",
         "has_iiif": true
       }
     },
@@ -1312,7 +1463,8 @@
       "cover_id": 10527843,
       "subjects": [
         "Fiction",
-        "Fantasy"
+        "Fantasy",
+        "Fairy Tales"
       ],
       "subject_places": [
         "Wonderland",
@@ -1340,6 +1492,166 @@
       }
     },
     {
+      "ocaid": "bwb_-W7-CSU-819",
+      "work_key": "/works/OL1527356W",
+      "author_keys": [
+        "/authors/OL162098A",
+        "/authors/OL10030511A",
+        "/authors/OL2660065A",
+        "/authors/OL6014133A"
+      ],
+      "title": "Le avventure di Pinocchio",
+      "authors": [
+        "Carlo Collodi",
+        "Enrico Mazzanti",
+        "Gioia Fiammenghi",
+        "Charles Copeland",
+        "Patti Mortensen",
+        "Margo Lundell",
+        "Stephanie Laslett",
+        "Sidney G. Firman",
+        "Carlo Chiostri",
+        "C. Collodi",
+        "Maria Czedik-Eysenberg",
+        "Leslie H. Morrill",
+        "W. S. Craig",
+        "GraphicBooks",
+        "Katie Dicker",
+        "Stephanie Dragone",
+        "David Cutts",
+        "Oscar Weigle",
+        "Walter S. Cramp",
+        "Mary Alice Murray",
+        "C. Mazzanti",
+        "Louise R. Bull",
+        "Maria L. Kirk",
+        "Charles Folkard",
+        "Chiesa Della",
+        "Jacopo Gorini",
+        "Carol Chiesa",
+        "Alice Carsey",
+        "Tranzlaty",
+        "Ancient Ink Press",
+        "W. T. Robinson",
+        "Carol Della Chiesa",
+        "Shelia Lane",
+        "Marion Kemp",
+        "L. Frank Baum",
+        "Roger Grass",
+        "F. Chiappelli",
+        "G. Vagnelli",
+        "Mary Murray",
+        "Soren Filipski",
+        "Carol Della Chiesa",
+        "J. M. Barrie",
+        "James Palmer",
+        "Frank La Marra",
+        "Alice Carsby",
+        "Emilio Goggio",
+        "Attilio Mussino",
+        "Lewis Carroll",
+        "Nora Rutanen",
+        "Kirjalito (yhtiö)",
+        "Marjatta Kurenniemi",
+        "Tammi (yhtiö)",
+        "Rafael Calleja",
+        "E. T. Griffiths",
+        "Ivor Owen",
+        "徐亞倩",
+        "Antonio José Restrepo",
+        "Maija Halonen",
+        "Maij Halonen",
+        "Karisto, kustannusosakeyhtiö",
+        "Pdraig Ó Buachalla",
+        "Franco STAINO",
+        "Emily Gray",
+        "Stella Gurney",
+        "Collodi",
+        "et al Bob Blaisdell",
+        "Collodi Charles",
+        "Translated from the Romanian By Andreea Gheorghitoiu; Illustreted By Val Munteanu",
+        "Charles Collodi",
+        "C. Collidi",
+        "C. COLLODI",
+        "c. collodi and fritz kredel",
+        "J. J. Gardner",
+        "Neil Morris",
+        "Fabiana Attanasio",
+        "Gabriella Ballarin",
+        "Giulio Peranzoni",
+        "Howard Pyle C. Collodi",
+        "G. Ballarin",
+        "PublikumArt",
+        "W. T. ROBINSON",
+        "ALASTAIR GRAHAM",
+        "KATHRYN KNIGHT",
+        "CAROL DELLA CHIESA",
+        "Stuart Ackerman",
+        "Mabel Powers",
+        "Giorgio Agamben",
+        "Adam Kotsko",
+        "Piera M. Weiss",
+        "Anne de la Vergne Weiss",
+        "Walt Disney Productions",
+        "Walt Disney Productions Staff",
+        "Campbell (adapted by) Collodi; Grant",
+        "Rongrong Ren",
+        "Rafael Diaz Santander",
+        "Giada Francia",
+        "Pep Montserrat",
+        "Celia Filipetto",
+        "Carmen Guerra",
+        "Miquel Izquierdo Ramón",
+        "José Sánchez López",
+        "Books",
+        "Miguel Jimenez Hernandez",
+        "Laura Devetach",
+        "Gustavo Roldan",
+        "Mireya Fonseca Leal",
+        "Felipe Garrido",
+        "Germán Berdiales",
+        "ʻAṭarah Ofeḳ",
+        "Binah Ofeḳ"
+      ],
+      "first_publish_year": 1883,
+      "era": "1850-1899",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 8597022,
+      "subjects": [
+        "Fantasy",
+        "Puppets",
+        "Fiction",
+        "Fairy tales",
+        "Children's stories, Italian"
+      ],
+      "subject_places": [
+        "Italy",
+        "Tuscany",
+        "Field of Miracles",
+        "Catchfools",
+        "Fairy's house",
+        "Island of Busy Bees"
+      ],
+      "subject_times": [
+        "Jin dai"
+      ],
+      "collection_ids": [
+        "anak-dongeng"
+      ],
+      "description": "A wooden puppet full of tricks and mischief wants more than anything else to become a real boy.",
+      "first_sentence": "How it happened that Mastro Cherry, carpenter, found a piece of wood that wept and laughed like a child Centuries ago there lived- \"A king!\" my little readers will say immediately.",
+      "page_count": 234,
+      "reading_minutes": 421,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": null,
+        "pdf_file": "bwb_-W7-CSU-819.pdf",
+        "has_iiif": true
+      }
+    },
+    {
       "ocaid": "bwb_KS-238-396",
       "work_key": "/works/OL151411W",
       "author_keys": [
@@ -1360,8 +1672,7 @@
         "anthropomorphism",
         "british and irish fiction (fictional works by one author)",
         "children's literature, english",
-        "children's stories, english",
-        "curiosity in children"
+        "children's stories, english"
       ],
       "subject_places": [
         "Wonderland",
@@ -1386,96 +1697,6 @@
       }
     },
     {
-      "ocaid": "kinderundhausm00grim",
-      "work_key": "/works/OL45361W",
-      "author_keys": [
-        "/authors/OL2658408A"
-      ],
-      "title": "Kinder- und Hausmärchen",
-      "authors": [
-        "Gebrüder Grimm [Brothers Grimm]"
-      ],
-      "first_publish_year": 1812,
-      "era": "1800-1849",
-      "language": [
-        "fre",
-        "ger",
-        "swe"
-      ],
-      "cover_id": 8236293,
-      "subjects": [
-        "Fairy tales",
-        "Folk literature",
-        "Folklore",
-        "German",
-        "German Tales",
-        "German language"
-      ],
-      "subject_places": [
-        "Germany"
-      ],
-      "subject_times": [],
-      "collection_ids": [
-        "anak-dongeng"
-      ],
-      "description": "An illustrated edition of more than 200 traditional tales collected from German folklore by the Brothers Grimm.",
-      "first_sentence": null,
-      "page_count": 530,
-      "reading_minutes": 954,
-      "duration_bucket": "long",
-      "assets": {
-        "epub_file": "kinderundhausm00grim.epub",
-        "pdf_file": "kinderundhausm00grim.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "lodysse02hom",
-      "work_key": "/works/OL61982W",
-      "author_keys": [
-        "/authors/OL18404A"
-      ],
-      "title": "Ὀδύσσεια",
-      "authors": [
-        "Ὅμηρος"
-      ],
-      "first_publish_year": 1488,
-      "era": "pre-1800",
-      "language": [
-        "fre"
-      ],
-      "cover_id": 9045853,
-      "subjects": [
-        "Epic Poetry",
-        "Classical Literature"
-      ],
-      "subject_places": [
-        "Belluno",
-        "Italy",
-        "Troy (Extinct city)",
-        "Turkey"
-      ],
-      "subject_times": [
-        "Trojan War",
-        "Guerre de Troie"
-      ],
-      "collection_ids": [
-        "anak-dongeng",
-        "perjalanan",
-        "sastra-fiksi"
-      ],
-      "description": "The Odyssey (/ˈɒdəsi/; Greek: Ὀδύσσεια, Odýsseia) is one of two major ancient Greek epic poems attributed to Homer. It is, in part, a sequel to the Iliad, the other work ascribed to Homer. The poem is fundamental to the modern Western canon, and is the second oldest extant work of Western literature, the Iliad being the oldest. Scholars believe it was composed near the end of the 8th century BC, somewhere in Ionia, the Greek coastal region of Anatolia.",
-      "first_sentence": "Άρχισε, Μούσα, να μιλείς, να βγάνεις μελωδία.",
-      "page_count": 270,
-      "reading_minutes": 486,
-      "duration_bucket": "medium",
-      "assets": {
-        "epub_file": "lodysse02hom.epub",
-        "pdf_file": "lodysse02hom.pdf",
-        "has_iiif": true
-      }
-    },
-    {
       "ocaid": "newwizardofoz00baum",
       "work_key": "/works/OL18417W",
       "author_keys": [
@@ -1496,15 +1717,15 @@
         "Spanish language materials",
         "Fiction",
         "Wizards",
-        "Juvenile literature",
-        "Wizards in fiction"
+        "Juvenile literature"
       ],
       "subject_places": [
         "Oz",
         "Kansas",
         "United States",
         "Oz (Imaginary place)",
-        "Etats-Unis"
+        "Etats-Unis",
+        "Mei guo"
       ],
       "subject_times": [
         "20th Century",
@@ -1527,6 +1748,89 @@
       }
     },
     {
+      "ocaid": "peterwendyhodder0000unse",
+      "work_key": "/works/OL462007W",
+      "author_keys": [
+        "/authors/OL26997A"
+      ],
+      "title": "Peter Pan",
+      "authors": [
+        "J. M. Barrie"
+      ],
+      "first_publish_year": 1911,
+      "era": "1900-1929",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 8237052,
+      "subjects": [
+        "Open Library Staff Picks",
+        "English Children's fiction",
+        "Pop-up books",
+        "Toy and movable books",
+        "Never-Never Land (Imaginary place)"
+      ],
+      "subject_places": [
+        "Kensington Gardens (London, England)",
+        "Neverland"
+      ],
+      "subject_times": [],
+      "collection_ids": [
+        "anak-dongeng"
+      ],
+      "description": "The adventures of the three Darling children in Never-Never Land with Peter Pan, the boy who would not grow up. ---------- German-language description: Peter Pan, das ist der Junge, der nie erwachsen wird und auf einer Insel lebt, auf der alles möglich st. Wendy und ihre Brüder können noch nicht ahnen, was sie erwartet, als sie auf der Insel landen: Zusammen mit anderen Kindern geraten sie in die Hände gefährlicher Piraten! Doch Rettung naht, denn auf Peter Pan können sich seine Freunde…",
+      "first_sentence": null,
+      "page_count": 302,
+      "reading_minutes": 544,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "peterwendyhodder0000unse.epub",
+        "pdf_file": "peterwendyhodder0000unse.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "throughlookinggl0000lewi",
+      "work_key": "/works/OL151406W",
+      "author_keys": [
+        "/authors/OL22098A"
+      ],
+      "title": "Through the Looking-Glass",
+      "authors": [
+        "Lewis Carroll"
+      ],
+      "first_publish_year": 1865,
+      "era": "1850-1899",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 11272464,
+      "subjects": [
+        "Fantasy",
+        "Fiction",
+        "English Nonsense verses",
+        "Children's poetry, English",
+        "Nonsense verses"
+      ],
+      "subject_places": [
+        "Wonderland"
+      ],
+      "subject_times": [],
+      "collection_ids": [
+        "anak-dongeng"
+      ],
+      "description": "Through the Looking-Glass, and What Alice Found There (1871) is a work of children's literature by Lewis Carroll (Charles Lutwidge Dodgson), generally categorized in the fairy tale genre. It is the sequel to Alice's Adventures in Wonderland (1865). Although it makes no reference to the events in the earlier book, the themes and settings of Through the Looking-Glass make it a kind of mirror image of Wonderland: the first book begins outdoors, in the warm month of May, uses frequent changes in…",
+      "first_sentence": null,
+      "page_count": 202,
+      "reading_minutes": 364,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "throughlookinggl0000lewi.epub",
+        "pdf_file": "throughlookinggl0000lewi.pdf",
+        "has_iiif": true
+      }
+    },
+    {
       "ocaid": "treasureisland0000unse_k0j8",
       "work_key": "/works/OL24034W",
       "author_keys": [
@@ -1544,7 +1848,8 @@
       "cover_id": 13859660,
       "subjects": [
         "Adventure",
-        "Fiction"
+        "Fiction",
+        "Juvenile Fiction"
       ],
       "subject_places": [
         "Caribbean Area",
@@ -1596,8 +1901,7 @@
         "Juvenile",
         "Fiction",
         "Fantasy",
-        "Utopias",
-        "Classic"
+        "Utopias"
       ],
       "subject_places": [
         "England",
@@ -1610,10 +1914,14 @@
         "15th and 16th centuries",
         "18th century",
         "Siglo XVIII",
-        "Jin dai"
+        "Jin dai",
+        "Xian dai",
+        "Early works to 1800"
       ],
       "collection_ids": [
-        "anak-dongeng"
+        "anak-dongeng",
+        "biografi",
+        "perjalanan"
       ],
       "description": "A parody of traveler’s tales and a satire of human nature, “Gulliver’s Travels” is Jonathan Swift’s most famous work which was first published in 1726. An immensely popular tale ever since its original publication, “Gulliver’s Travels” is the story of its titular character, Lemuel Gulliver, a man who loves to travel. A series of four journeys are detailed in which Gulliver finds himself in a number of amusing and precarious situations. In the first voyage, Gulliver is imprisoned by a race of…",
       "first_sentence": null,
@@ -1623,6 +1931,55 @@
       "assets": {
         "epub_file": "voyagesdegullive00swif.epub",
         "pdf_file": "voyagesdegullive00swif.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "windinwillows01grah",
+      "work_key": "/works/OL28570037W",
+      "author_keys": [
+        "/authors/OL23761A"
+      ],
+      "title": "The Wind in the Willows",
+      "authors": [
+        "Kenneth Grahame"
+      ],
+      "first_publish_year": 1908,
+      "era": "1900-1929",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 13335427,
+      "subjects": [
+        "Children's fiction",
+        "Animals, fiction",
+        "Friendship, fiction",
+        "England, fiction",
+        "Fiction"
+      ],
+      "subject_places": [
+        "England",
+        "Xian dai",
+        "Ying guo"
+      ],
+      "subject_times": [
+        "Yingguo",
+        "Xian dai",
+        "Xian dai .",
+        "Jin dai"
+      ],
+      "collection_ids": [
+        "anak-dongeng",
+        "perjalanan"
+      ],
+      "description": "The adventures of four amiable animals, Rat, Toad, Mole and Badger, along a river in the English countryside.",
+      "first_sentence": null,
+      "page_count": 328,
+      "reading_minutes": 590,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "windinwillows01grah.epub",
+        "pdf_file": "windinwillows01grah.pdf",
         "has_iiif": true
       }
     },
@@ -1647,8 +2004,7 @@
         "Juvenile fiction",
         "Country life",
         "Friendship",
-        "Orphans",
-        "Friendship in fiction"
+        "Orphans"
       ],
       "subject_places": [
         "Prince Edward Island",
@@ -1661,10 +2017,12 @@
         "Jindai",
         "1867-1914",
         "Xian dai",
-        "Jianada"
+        "Jianada",
+        "Jin dai"
       ],
       "collection_ids": [
-        "biografi"
+        "biografi",
+        "seni-arsitektur"
       ],
       "description": "Anne, an eleven-year-old orphan, is sent by mistake to live with a lonely, middle-aged brother and sister on a Prince Edward Island farm and proceeds to make an indelible impression on everyone around her.",
       "first_sentence": "MRS. RACHEL LYNDE lived just where the Avonlea main road dipped down into a little hollow, fringed with alders and ladies' eardrops and traversed by a brook that had its source away back in the woods of the old Cuthbert place; it was reputed to be an intricate, headlong brook in its earlier course through those…",
@@ -1690,9 +2048,7 @@
       "first_publish_year": 1791,
       "era": "pre-1800",
       "language": [
-        "jpn",
-        "fre",
-        "ger"
+        "eng"
       ],
       "cover_id": 5647361,
       "subjects": [
@@ -1700,8 +2056,7 @@
         "Scientists",
         "Printers",
         "American Maxims",
-        "Inventors",
-        "Correspondence"
+        "Inventors"
       ],
       "subject_places": [
         "United States",
@@ -1732,101 +2087,149 @@
       }
     },
     {
-      "ocaid": "confessionsofsai0000augu",
-      "work_key": "/works/OL137872W",
+      "ocaid": "b3001024x",
+      "work_key": "/works/OL1067314W",
       "author_keys": [
-        "/authors/OL22060A"
+        "/authors/OL108070A"
       ],
-      "title": "Confessions",
+      "title": "Mein Kampf",
       "authors": [
-        "Augustine of Hippo"
+        "Adolf Hitler"
       ],
-      "first_publish_year": 1482,
-      "era": "pre-1800",
+      "first_publish_year": 1922,
+      "era": "1900-1929",
       "language": [
-        "English"
+        "eng",
+        "ger"
       ],
-      "cover_id": 9022521,
+      "cover_id": 12724015,
       "subjects": [
-        "Religious aspects of Truth",
-        "Christian saints",
-        "Christianity",
-        "Spiritual life",
-        "Religion & Spirituality",
-        "Bishop of Hippo"
+        "Politics and government",
+        "Nationalsozialistische Deutsche Arbeiter-Partei",
+        "National socialism",
+        "Political science, germany",
+        "Germany, history, 1933-1945"
       ],
       "subject_places": [
-        "Algeria",
-        "Hippo",
-        "Hippo (Extinct city)"
+        "Germany",
+        "Allemagne"
       ],
       "subject_times": [
-        "Early church, ca. 30-600",
-        "Early works to 1800",
-        "Late Antiquity"
+        "20th century"
       ],
       "collection_ids": [
-        "biografi"
+        "biografi",
+        "ilmu-sosial",
+        "sejarah"
       ],
-      "description": "Garry Wills’s complete translation of Saint Augustine’s spiritual masterpiece—available now for the first time Garry Wills is an exceptionally gifted translator and one of our best writers on religion today. His bestselling translations of individual chapters of Saint Augustine’s Confessions have received widespread and glowing reviews. Now for the first time, Wills’s translation of the entire work is being published as a Penguin Classics Deluxe Edition. Removed by time and place but not by…",
-      "first_sentence": "i (1) 'You are great, Lord, and highly to be praised (Ps. 47: 2): great is your power and your wisdom is immeasurable' (Ps. 146:5).",
-      "page_count": 262,
-      "reading_minutes": 472,
+      "description": "1925 autobiographical book \"My Struggle\" (USA: \"My Battle\") by Nazi Party leader Adolf Hitler On April 1, 1924, because of the sentence handed down by the People's Court of Munich, I had to begin that day, serving my term in the fortress at Landsberg on the Lech. Thus, after years of uninterrupted work, I was afforded for the first time an opportunity to embark on a task insisted upon by many and felt to be serviceable to the movement by myself. Therefore, I resolved not only to set forth, in…",
+      "first_sentence": null,
+      "page_count": 304,
+      "reading_minutes": 547,
       "duration_bucket": "medium",
       "assets": {
-        "epub_file": "confessionsofsai0000augu.epub",
-        "pdf_file": "confessionsofsai0000augu.pdf",
+        "epub_file": "b3001024x.epub",
+        "pdf_file": "b3001024x.pdf",
         "has_iiif": true
       }
     },
     {
-      "ocaid": "dubliners02814gut",
-      "work_key": "/works/OL86320W",
+      "ocaid": "communistmanifes00marx_490",
+      "work_key": "/works/OL629052W",
       "author_keys": [
-        "/authors/OL31827A"
+        "/authors/OL48230A",
+        "/authors/OL1368A"
       ],
-      "title": "Dubliners",
+      "title": "Manifest der Kommunistischen Partei",
       "authors": [
-        "James Joyce"
+        "Karl Marx",
+        "Friedrich Engels"
       ],
-      "first_publish_year": 1914,
-      "era": "1900-1929",
+      "first_publish_year": 1848,
+      "era": "1800-1849",
       "language": [
-        "eng"
+        "eng",
+        "ger"
       ],
-      "cover_id": 8216412,
+      "cover_id": 11048623,
       "subjects": [
-        "Daily Express",
-        "West Briton",
-        "Three Graces",
-        "The Lass of Aughrim",
-        "confessionals",
-        "Jesuits"
+        "Communism",
+        "Sources",
+        "Capitalism",
+        "Socialism",
+        "Social conflict"
       ],
       "subject_places": [
-        "Ireland",
-        "Galway",
-        "Jesuit church in Gardiner Street",
-        "Committee Room",
-        "Dublin"
+        "Germany",
+        "France"
       ],
       "subject_times": [
-        "20th century",
-        "Ivy Day",
-        "Irish Revival"
+        "February Revolution, 1848",
+        "19th century"
+      ],
+      "collection_ids": [
+        "biografi",
+        "ilmu-sosial",
+        "sejarah"
+      ],
+      "description": "Available under a Creative Commons Attribution-ShareAlike License: http://www.marxists.org/archive/marx/works/1848/communist-manifesto/ One of the most influential political tracts ever published this short book succinctly explains the aims and purpose of the Communist League of the 19th century, giving the author’s theories of the class struggle which they assumed would inevitably lead to world wide communism. Full text available at Project Gutenberg too…",
+      "first_sentence": null,
+      "page_count": 44,
+      "reading_minutes": 79,
+      "duration_bucket": "short",
+      "assets": {
+        "epub_file": null,
+        "pdf_file": null,
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "elingeniosohidal00cervrs",
+      "work_key": "/works/OL503666W",
+      "author_keys": [
+        "/authors/OL66452A"
+      ],
+      "title": "Don Quijote de la Mancha",
+      "authors": [
+        "Miguel de Cervantes Saavedra"
+      ],
+      "first_publish_year": 1600,
+      "era": "pre-1800",
+      "language": [
+        "spa"
+      ],
+      "cover_id": 14428305,
+      "subjects": [
+        "Don Quixote (Cervantes Saavedra, Miguel de)",
+        "Quotations",
+        "Knights and knighthood",
+        "Social life and customs",
+        "Fiction"
+      ],
+      "subject_places": [
+        "Spain",
+        "España"
+      ],
+      "subject_times": [
+        "16th century",
+        "Siglo XVI",
+        "15th and 16th centuries",
+        "17 century",
+        "Classical period, 1500-1700",
+        "17th century"
       ],
       "collection_ids": [
         "biografi"
       ],
-      "description": "James Joyce's disillusion with the publication of Dubliners in 1914 was the result of ten years battling with publishers, resisting their demands to remove swear words, real place names and much else, including two entire stories. Although only 24 when he signed his first publishing contract for the book, Joyce already knew its worth: to alter it in any way would 'retard the course of civilisation in Ireland'. Joyce's aim was to tell the truth -- to create a work of art that would reflect life…",
+      "description": "Don Quijote de la Mancha es una novela escrita por el español Miguel de Cervantes Saavedra. Publicada su primera parte con el título de El ingenioso hidalgo don Quijote de la Mancha a comienzos de 1605, es la obra más destacada de la literatura española y una de las principales de la literatura universal. En 1615 apareció su continuación con el título de Segunda parte del ingenioso caballero don Quijote de la Mancha. Es la primera obra genuinamente desmitificadora de la tradición caballeresca…",
       "first_sentence": null,
-      "page_count": null,
-      "reading_minutes": null,
-      "duration_bucket": "unknown",
+      "page_count": 244,
+      "reading_minutes": 439,
+      "duration_bucket": "medium",
       "assets": {
-        "epub_file": "pg2814.epub",
-        "pdf_file": null,
-        "has_iiif": false
+        "epub_file": "elingeniosohidal00cervrs.epub",
+        "pdf_file": "elingeniosohidal00cervrs.pdf",
+        "has_iiif": true
       }
     },
     {
@@ -1850,21 +2253,23 @@
         "ethnic relations",
         "Dutch literature",
         "Jews-Netherlands",
-        "German occupation",
-        "Library Staff Picks"
+        "German occupation"
       ],
       "subject_places": [
         "Netherlands",
         "Amsterdam (Netherlands)",
         "Amsterdam",
         "De guo",
-        "Europe"
+        "Europe",
+        "Pays-Bas"
       ],
       "subject_times": [
         "1940-45",
         "1944",
         "1942",
-        "1943"
+        "1943",
+        "Jin dai",
+        "Xian dai"
       ],
       "collection_ids": [
         "biografi",
@@ -1902,24 +2307,30 @@
         "Machiavel, Nicolas, 1469-1527. Prince",
         "Classic Literature",
         "Fiction",
-        "Ouvrages avant 1800",
-        "Science politique"
+        "Ouvrages avant 1800"
       ],
       "subject_places": [
         "Italy",
         "Milan",
         "Venice",
         "Naples",
-        "Papal States"
+        "Papal States",
+        "Rome"
       ],
       "subject_times": [
         "1273-1517",
         "1328-1589",
         "16th century",
-        "Early works to 1800"
+        "Early works to 1800",
+        "To 1700",
+        "16. sz"
       ],
       "collection_ids": [
-        "biografi"
+        "biografi",
+        "filsafat",
+        "ilmu-sosial",
+        "sejarah",
+        "seni-arsitektur"
       ],
       "description": "The Prince (Italian: Il Principe [il ˈprintʃipe]; Latin: De Principatibus) is a 16th-century political treatise written by Italian diplomat and political theorist Niccolò Machiavelli as an instruction guide for new princes and royals. The general theme of The Prince is of accepting that the aims of princes – such as glory and survival – can justify the use of immoral means to achieve those ends. From Machiavelli's correspondence, a version appears to have been distributed in 1513, using a…",
       "first_sentence": null,
@@ -1929,159 +2340,6 @@
       "assets": {
         "epub_file": "machiavelli00machuoft.epub",
         "pdf_file": "machiavelli00machuoft.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "waldenorlifei00thor",
-      "work_key": "/works/OL55649W",
-      "author_keys": [
-        "/authors/OL19690A"
-      ],
-      "title": "Walden",
-      "authors": [
-        "Henry David Thoreau"
-      ],
-      "first_publish_year": 1854,
-      "era": "1850-1899",
-      "language": [
-        "eng"
-      ],
-      "cover_id": 11248037,
-      "subjects": [
-        "Biography",
-        "Homes and haunts",
-        "American Authors",
-        "Social life and customs",
-        "Solitude",
-        "Natural history"
-      ],
-      "subject_places": [
-        "Massachusetts",
-        "Walden Woods",
-        "Walden Woods (Mass.)",
-        "Walden Pond Region (Middlesex County, Mass.)",
-        "Walden Pond Region (Middlesex County)"
-      ],
-      "subject_times": [
-        "19th century",
-        "1854",
-        "19e siècle"
-      ],
-      "collection_ids": [
-        "biografi",
-        "sains-alam"
-      ],
-      "description": "Walden first published in 1854 as Walden; or, Life in the Woods) is a book by American transcendentalist writer Henry David Thoreau. The text is a reflection upon the author's simple living in natural surroundings. The work is part personal declaration of independence, social experiment, voyage of spiritual discovery, satire, and—to some degree—a manual for self-reliance. Walden details Thoreau's experiences over the course of two years, two months, and two days in a cabin he built near Walden…",
-      "first_sentence": null,
-      "page_count": 384,
-      "reading_minutes": 691,
-      "duration_bucket": "long",
-      "assets": {
-        "epub_file": "waldenorlifei00thor.epub",
-        "pdf_file": "waldenorlifei00thor.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "artofwaroldestmi00suntuoft",
-      "work_key": "/works/OL244537W",
-      "author_keys": [
-        "/authors/OL30553A"
-      ],
-      "title": "The Art of War",
-      "authors": [
-        "孙武 (Sun Tzu)"
-      ],
-      "first_publish_year": 1900,
-      "era": "1900-1929",
-      "language": [
-        "eng"
-      ],
-      "cover_id": 4849549,
-      "subjects": [
-        "Philosophy",
-        "Strategy"
-      ],
-      "subject_places": [
-        "China"
-      ],
-      "subject_times": [
-        "Obras anteriores a 1800",
-        "20th century",
-        "Early works to 1880",
-        "Ouvrages avant 1800",
-        "Ancient China"
-      ],
-      "collection_ids": [
-        "filsafat",
-        "sejarah",
-        "seni-arsitektur",
-        "ilmu-sosial",
-        "agama-spiritualitas"
-      ],
-      "description": "The Art of War is an ancient Chinese military treatise dating from the Late Spring and Autumn Period. The work, which is attributed to the ancient Chinese military strategist Sun Tzu",
-      "first_sentence": "1. Sun Tzu said: The art of war is of vital importance to the State.",
-      "page_count": 268,
-      "reading_minutes": 482,
-      "duration_bucket": "medium",
-      "assets": {
-        "epub_file": "artofwaroldestmi00suntuoft.epub",
-        "pdf_file": "artofwaroldestmi00suntuoft.pdf",
-        "has_iiif": true
-      },
-      "description_i18n": {
-        "id": "Risalah strategi Tiongkok Kuno yang dikaitkan dengan jenderal dan pemikir militer Sun Tzu. Dalam tiga belas bab singkat yang padat, teks ini mengulas seni perencanaan, pengenalan medan dan karakter diri sendiri, penghematan sumber daya, serta prinsip bahwa kemenangan tertinggi adalah menaklukkan situasi tanpa pertumpahan darah sia-sia.",
-        "en": "Attributed to ancient Chinese general and strategist Sun Tzu, The Art of War distills statecraft, tactical foresight, terrain analysis, and psychological restraint into thirteen concise chapters. Its core maxim—that supreme excellence consists in breaking resistance without unnecessary conflict—resonates far beyond military history."
-      },
-      "editorial_note": {
-        "id": "Edisi terjemahan klasik Lionel Giles di Internet Archive ini menyertakan catatan kaki konteks historis yang sangat membantu memahami idiom Tiongkok Kuno. Karena seluruh naskahnya sangat ringkas, buku ini ideal dibaca tuntas dalam satu atau dua malam menggunakan Mode Teks.",
-        "en": "Lionel Giles’s classic public-domain edition pairs concise translated aphorisms with helpful historical annotations. Its brevity makes it easy to read cover to cover in one or two evenings in Reflowable Text Mode."
-      }
-    },
-    {
-      "ocaid": "lekamasoutraregl00vats",
-      "work_key": "/works/OL239940W",
-      "author_keys": [
-        "/authors/OL4328A"
-      ],
-      "title": "कामसूत्र",
-      "authors": [
-        "Vatsyāyana"
-      ],
-      "first_publish_year": 1883,
-      "era": "1850-1899",
-      "language": [
-        "fre"
-      ],
-      "cover_id": 8003766,
-      "subjects": [
-        "Sex customs",
-        "Love",
-        "Sexual intercourse",
-        "Sex",
-        "New York Times reviewed",
-        "Early works to 1800"
-      ],
-      "subject_places": [
-        "India"
-      ],
-      "subject_times": [
-        "Ancient India",
-        "200 AD"
-      ],
-      "collection_ids": [
-        "filsafat",
-        "seni-arsitektur"
-      ],
-      "description": "A work of philosophy, psychology, sociology, Hindu dogma, scientific inquiry, and sexology, the \"Kama Sutra\" has been a classic of world literature for more than 1700 years.",
-      "first_sentence": "Hindu love manuals are full of advice at a practical level - although the positions described in some of them are practical only for the double-jointed or professional gymnasts - but there is a far more important message common to all the teachings.",
-      "page_count": 336,
-      "reading_minutes": 605,
-      "duration_bucket": "medium",
-      "assets": {
-        "epub_file": "lekamasoutraregl00vats.epub",
-        "pdf_file": "lekamasoutraregl00vats.pdf",
         "has_iiif": true
       }
     },
@@ -2108,8 +2366,8 @@
       "subject_places": [],
       "subject_times": [],
       "collection_ids": [
-        "filsafat",
-        "biografi"
+        "biografi",
+        "filsafat"
       ],
       "description": "Meditations is a collection of personal reflections and notes by the Roman Emperor Marcus Aurelius (reigned 161 to 180 AD), offering a profound look into the philosophy of Stoicism. It was never intended for publication, making it a raw and intimate self-help manual for the emperor during his campaigns and rule. The central theme revolves around living a good, rational, and virtuous life in harmony with nature and the cosmos. Aurelius continually reminds himself that everything in the universe…",
       "first_sentence": null,
@@ -2128,6 +2386,105 @@
       "editorial_note": {
         "id": "Karena tersusun dari ratusan entri pendek yang berdiri sendiri, Meditations tidak menuntut pembacaan berurutan dari sampul ke sampul dalam sekali duduk. Anda bisa membuka halaman mana saja untuk membaca dua atau tiga refleksi singkat selama lima menit, lalu menandai kutipan favoritnya sebagai pengingat pribadi di Rak Nakamoto.",
         "en": "Because Meditations consists of self-contained reflections rather than a single linear treatise, it requires no marathon session. Reading just two or three short entries in the morning offers immediate Stoic clarity, and Nakamoto’s highlight tool makes it easy to collect favorite passages."
+      }
+    },
+    {
+      "ocaid": "hamlet0000will_a9x5",
+      "work_key": "/works/OL9170454W",
+      "author_keys": [
+        "/authors/OL9388A"
+      ],
+      "title": "Hamlet",
+      "authors": [
+        "William Shakespeare"
+      ],
+      "first_publish_year": 1603,
+      "era": "pre-1800",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 8281954,
+      "subjects": [
+        "performing arts",
+        "Stage history",
+        "Reyes, reinas, soberanos",
+        "Venganza",
+        "History and criticism"
+      ],
+      "subject_places": [
+        "Denmark",
+        "Norway",
+        "Great Britain",
+        "Russia",
+        "Israel",
+        "Prince Hamlet"
+      ],
+      "subject_times": [
+        "1500-1700",
+        "17 w.",
+        "1600-1601",
+        "Zhong shi ji",
+        "Yingguo"
+      ],
+      "collection_ids": [
+        "filsafat",
+        "seni-arsitektur"
+      ],
+      "description": "In this quintessential Shakespeare tragedy, a young prince's halting pursuit of revenge for the murder of his father unfolds in a series of highly charged confrontations that have held audiences spellbound for nearly four centuries. Those fateful exchanges, and the anguished soliloquies that precede and follow them, probe depths of human feeling rarely sounded in any art. The title role of Hamlet, perhaps the most demanding in all of Western drama, has provided generations of leading actors…",
+      "first_sentence": null,
+      "page_count": 202,
+      "reading_minutes": 364,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": null,
+        "pdf_file": "hamlet0000will_a9x5.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "lekamasoutraregl00vats",
+      "work_key": "/works/OL239940W",
+      "author_keys": [
+        "/authors/OL4328A"
+      ],
+      "title": "कामसूत्र",
+      "authors": [
+        "Vatsyāyana"
+      ],
+      "first_publish_year": 1883,
+      "era": "1850-1899",
+      "language": [
+        "fre"
+      ],
+      "cover_id": 8003766,
+      "subjects": [
+        "Sex customs",
+        "Love",
+        "Sexual intercourse",
+        "Sex",
+        "New York Times reviewed"
+      ],
+      "subject_places": [
+        "India"
+      ],
+      "subject_times": [
+        "Ancient India",
+        "200 AD"
+      ],
+      "collection_ids": [
+        "filsafat",
+        "sastra-fiksi",
+        "seni-arsitektur"
+      ],
+      "description": "A work of philosophy, psychology, sociology, Hindu dogma, scientific inquiry, and sexology, the \"Kama Sutra\" has been a classic of world literature for more than 1700 years.",
+      "first_sentence": "Hindu love manuals are full of advice at a practical level - although the positions described in some of them are practical only for the double-jointed or professional gymnasts - but there is a far more important message common to all the teachings.",
+      "page_count": 336,
+      "reading_minutes": 605,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "lekamasoutraregl00vats.epub",
+        "pdf_file": "lekamasoutraregl00vats.pdf",
+        "has_iiif": true
       }
     },
     {
@@ -2151,8 +2508,7 @@
         "Conduct of life, fiction",
         "Fantasy fiction",
         "Appearance (Philosophy)",
-        "Fiction",
-        "Conduct of life"
+        "Fiction"
       ],
       "subject_places": [
         "Great Britain",
@@ -2192,6 +2548,7 @@
       "era": "pre-1800",
       "language": [
         "eng",
+        "grc",
         "grc"
       ],
       "cover_id": 14418448,
@@ -2229,354 +2586,128 @@
       }
     },
     {
-      "ocaid": "stoicismitsinflu0000wenl",
-      "work_key": "/works/OL1103835W",
+      "ocaid": "kolhosptvaryn00orwe",
+      "work_key": "/works/OL1168007W",
       "author_keys": [
-        "/authors/OL113841A"
+        "/authors/OL118077A"
       ],
-      "title": "Stoicism and its influence",
+      "title": "Animal Farm",
       "authors": [
-        "Wenley, Robert Mark"
+        "George Orwell"
       ],
-      "first_publish_year": 1924,
-      "era": "1900-1929",
+      "first_publish_year": 1945,
+      "era": "1930-plus",
       "language": [
-        "eng"
+        "ukr"
       ],
-      "cover_id": 9686963,
+      "cover_id": 11261770,
       "subjects": [
-        "Stoics",
-        "Stoicism"
-      ],
-      "subject_places": [],
-      "subject_times": [],
-      "collection_ids": [
-        "filsafat"
-      ],
-      "description": null,
-      "first_sentence": null,
-      "page_count": 222,
-      "reading_minutes": 400,
-      "duration_bucket": "medium",
-      "assets": {
-        "epub_file": "stoicismitsinflu0000wenl.epub",
-        "pdf_file": "stoicismitsinflu0000wenl.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "stoicismitsinflu0000wenl_o1u0",
-      "work_key": "/works/OL18527152W",
-      "author_keys": [
-        "/authors/OL2539318A"
-      ],
-      "title": "Stoicism and its influence",
-      "authors": [
-        "R. M. Wenley"
-      ],
-      "first_publish_year": 1924,
-      "era": "1900-1929",
-      "language": [
-        "eng"
-      ],
-      "cover_id": 9271929,
-      "subjects": [
-        "Stoics",
-        "Stoïcisme"
-      ],
-      "subject_places": [],
-      "subject_times": [],
-      "collection_ids": [
-        "filsafat"
-      ],
-      "description": null,
-      "first_sentence": null,
-      "page_count": 222,
-      "reading_minutes": 400,
-      "duration_bucket": "medium",
-      "assets": {
-        "epub_file": null,
-        "pdf_file": "stoicismitsinflu0000wenl_o1u0.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "bwb_P9-EAT-563",
-      "work_key": "/works/OL66562W",
-      "author_keys": [
-        "/authors/OL21594A"
-      ],
-      "title": "Sense and Sensibility",
-      "authors": [
-        "Jane Austen"
-      ],
-      "first_publish_year": 1811,
-      "era": "1800-1849",
-      "language": [
-        "eng"
-      ],
-      "cover_id": 9278292,
-      "subjects": [
-        "Fiction, Romance, Historical, Regency",
-        "Inheritance and succession, fiction",
-        "Mate selection, fiction",
-        "Social classes, fiction",
-        "Family life, fiction",
-        "Text-books for foreigners"
+        "British and Irish fiction (fictional works by one author)",
+        "classic",
+        "animal drama",
+        "Fiction, political",
+        "English literature: literary criticism"
       ],
       "subject_places": [
-        "England"
-      ],
-      "subject_times": [
-        "19th century",
-        "1950-",
-        "18th century"
-      ],
-      "collection_ids": [
-        "ilmu-sosial"
-      ],
-      "description": "When Mr. Dashwood dies, he must leave the bulk of his estate to the son by his first marriage, which leaves his second wife and three daughters (Elinor, Marianne, and Margaret) in straitened circumstances. They are taken in by a kindly cousin, but their lack of fortune affects the marriageability of both practical Elinor and romantic Marianne. When Elinor forms an attachment for the wealthy Edward Ferrars, his family disapproves and separates them. And though Mrs. Jennings tries to match the…",
-      "first_sentence": null,
-      "page_count": 394,
-      "reading_minutes": 709,
-      "duration_bucket": "long",
-      "assets": {
-        "epub_file": "bwb_P9-EAT-563.epub",
-        "pdf_file": "bwb_P9-EAT-563.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "greatgatsby0000unse_p9z0",
-      "work_key": "/works/OL468431W",
-      "author_keys": [
-        "/authors/OL27349A"
-      ],
-      "title": "The Great Gatsby",
-      "authors": [
-        "F. Scott Fitzgerald"
-      ],
-      "first_publish_year": 1920,
-      "era": "1900-1929",
-      "language": [
-        "eng"
-      ],
-      "cover_id": 10590366,
-      "subjects": [
-        "Married people, fiction",
-        "American fiction (fictional works by one author)",
-        "Fiction, psychological",
-        "Long island (n.y.), fiction",
-        "Fiction",
-        "Rich people"
-      ],
-      "subject_places": [
-        "Long Island",
-        "New York",
-        "United States",
-        "East Egg",
-        "West Egg"
-      ],
-      "subject_times": [
-        "1922",
-        "Modern times",
-        "Xian dai",
-        "1922-"
-      ],
-      "collection_ids": [
-        "ilmu-sosial"
-      ],
-      "description": "Here is a novel, glamorous, ironical, compassionate – a marvelous fusion into unity of the curious incongruities of the life of the period – which reveals a hero like no other – one who could live at no other time and in no other place. But he will live as a character, we surmise, as long as the memory of any reader lasts. \"There was something gorgeous about him, some heightened sensitivity to the promises of life.... It was an extraordinary gift for hope, a romantic readiness such as I have…",
-      "first_sentence": null,
-      "page_count": 134,
-      "reading_minutes": 241,
-      "duration_bucket": "medium",
-      "assets": {
-        "epub_file": "greatgatsby0000unse_p9z0.epub",
-        "pdf_file": "greatgatsby0000unse_p9z0.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "inquiryintonatur01smituoft",
-      "work_key": "/works/OL76827W",
-      "author_keys": [
-        "/authors/OL39302A"
-      ],
-      "title": "The Wealth of Nations",
-      "authors": [
-        "Adam Smith"
-      ],
-      "first_publish_year": 1776,
-      "era": "pre-1800",
-      "language": [
-        "ger",
-        "eng"
-      ],
-      "cover_id": 12816911,
-      "subjects": [
-        "Economische filosofie",
-        "Communism",
-        "Finance",
-        "Business",
-        "Open Library Staff Picks",
-        "Economics"
-      ],
-      "subject_places": [
-        "Germany"
+        "United Kingdom"
       ],
       "subject_times": [],
       "collection_ids": [
         "ilmu-sosial"
       ],
-      "description": "Adam Smith's The Wealth of Nations was recognized as a landmark of human thought upon its publication in 1776. As the first scientific argument for the principles of political economy, it is the point of departure for all subsequent economic thought. Smith's theories of capital accumulation, growth, and secular change, among others, continue to be influential in modern economics. This reprint of Edwin Cannan's definitive 1904 edition of The Wealth of Nations includes Cannan's famous…",
+      "description": "Animal Farm is a brilliant political satire and a powerful and affecting story of revolutions and idealism, power and corruption. 'All animals are equal. But some animals are more equal than others.' Mr Jones of Manor Farm is so lazy and drunken that one day he forgets to feed his livestock. The ensuing rebellion under the leadership of the pigs Napoleon and Snowball leads to the animals taking over the farm. Vowing to eliminate the terrible inequities of the farmyard, the renamed Animal Farm…",
       "first_sentence": null,
-      "page_count": 446,
-      "reading_minutes": 803,
-      "duration_bucket": "long",
-      "assets": {
-        "epub_file": "inquiryintonatur01smituoft.epub",
-        "pdf_file": "inquiryintonatur01smituoft.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "isbn_9781435100466",
-      "work_key": "/works/OL3792044W",
-      "author_keys": [
-        "/authors/OL2660366A",
-        "/authors/OL3302842A",
-        "/authors/OL3075134A"
-      ],
-      "title": "The science of getting rich, or, financial success through creative thought",
-      "authors": [
-        "Wallace D. Wattles",
-        "Ruth L Miller",
-        "Patricia J. Crane",
-        "Rick Nichols"
-      ],
-      "first_publish_year": 1910,
-      "era": "1900-1929",
-      "language": [
-        "eng"
-      ],
-      "cover_id": 854989,
-      "subjects": [
-        "Success",
-        "Wealth",
-        "New Thought",
-        "Riqueza",
-        "Éxito",
-        "Finance"
-      ],
-      "subject_places": [],
-      "subject_times": [],
-      "collection_ids": [
-        "ilmu-sosial"
-      ],
-      "description": "As featured in the bestselling book The Secret, here is the landmark guide to wealth creation republished with the classic essay How to Get What You Want.Wallace D. Wattles spent a lifetime considering the laws of success as he found them in the work of the worlds great philosophers. He then turned his life effort into this simple, slender book a volume that he vowed could replace libraries of philosophy, spirituality, and self-help for the purpose of attaining one definite goal: a life of…",
-      "first_sentence": null,
-      "page_count": 106,
-      "reading_minutes": 191,
+      "page_count": 102,
+      "reading_minutes": 184,
       "duration_bucket": "short",
       "assets": {
-        "epub_file": "isbn_9781435100466.epub",
-        "pdf_file": "isbn_9781435100466.pdf",
+        "epub_file": "kolhosptvaryn00orwe.epub",
+        "pdf_file": "kolhosptvaryn00orwe.pdf",
         "has_iiif": true
       }
     },
     {
-      "ocaid": "isbn_9798395421142",
-      "work_key": "/works/OL8165007W",
+      "ocaid": "metaphysicsofari00aris",
+      "work_key": "/works/OL151515W",
       "author_keys": [
-        "/authors/OL2280043A"
+        "/authors/OL22105A"
       ],
-      "title": "The Richest Man in Babylon",
+      "title": "La Poetica",
       "authors": [
-        "George S. Clason"
+        "Aristotle"
       ],
-      "first_publish_year": 1926,
-      "era": "1900-1929",
+      "first_publish_year": 1479,
+      "era": "pre-1800",
       "language": [
         "eng"
       ],
-      "cover_id": 10491331,
+      "cover_id": 129771,
       "subjects": [
-        "Business ethics",
-        "Personal Finance",
-        "Moral and ethical aspects",
-        "Wealth",
-        "Finance, Personal",
-        "Wealth, moral and ethical aspects"
+        "Metaphysics",
+        "Early works to 1800",
+        "Metaphysica (Aristoteles)",
+        "Ethics, greece",
+        "Athens (greece), politics and government"
       ],
-      "subject_places": [
-        "Chicago Illinois"
-      ],
+      "subject_places": [],
       "subject_times": [
-        "1926-1945"
+        "Ancient Greece"
       ],
       "collection_ids": [
         "ilmu-sosial"
       ],
-      "description": "To bring your dreams and desires to fulfillment, you must be successful with money. This book shows you how to amass personal wealth by sharing the secrets of the ancient Babylonians, who were the first to discover the universal laws of prosperity. Hailed as the greatest of all inspirational works on the subject of thrift, financial planning, and personal wealth, The Richest Man in Babylon is a timeless classic that holds the key to all you desire and everything you wish to accomplish. Through…",
+      "description": "Few, if any, writers in history have made major contributions to as many fields of knowledge as Aristotle... 'If there are two definitive features of ancient Greek civilization,' writes Hugh Lawson-Tancred in his wide-ranging Introduction, 'they are articulacy and competition.' In the city-states oratorical competence was an essential asset for politicians in the Assemblies and Councils and even for ordinary citizens in the courts of law. In response, the technique of rhetoric rapidly…",
       "first_sentence": null,
-      "page_count": 126,
-      "reading_minutes": 227,
-      "duration_bucket": "medium",
+      "page_count": 540,
+      "reading_minutes": 972,
+      "duration_bucket": "long",
       "assets": {
-        "epub_file": "isbn_9798395421142.epub",
-        "pdf_file": "isbn_9798395421142.pdf",
+        "epub_file": "metaphysicsofari00aris.epub",
+        "pdf_file": "metaphysicsofari00aris.pdf",
         "has_iiif": true
       }
     },
     {
-      "ocaid": "scarletletter0000nath_g4v2",
-      "work_key": "/works/OL455305W",
+      "ocaid": "polnoesobranesoc12unse",
+      "work_key": "/works/OL10432709W",
       "author_keys": [
-        "/authors/OL26681A"
+        "/authors/OL22242A"
       ],
-      "title": "The Scarlet Letter",
+      "title": "Братья Карамазовы",
       "authors": [
-        "Nathaniel Hawthorne"
+        "Фёдор Достоевский"
       ],
-      "first_publish_year": 1800,
-      "era": "1800-1849",
+      "first_publish_year": 1880,
+      "era": "1850-1899",
       "language": [
-        "eng"
+        "rus"
       ],
-      "cover_id": 5654516,
+      "cover_id": 8272336,
       "subjects": [
-        "Fiction",
-        "Puritans",
-        "Puritans in fiction",
-        "History",
-        "Adultery in fiction",
-        "Adultery"
+        "Literature - Classics / Criticism",
+        "Russian",
+        "Literature: Classics",
+        "Classics",
+        "Literary"
       ],
       "subject_places": [
-        "Boston (Mass.)",
-        "Massachusetts",
-        "Boston",
-        "New England",
-        "England"
+        "Russia",
+        "Russia (Federation)"
       ],
       "subject_times": [
-        "Colonial period, ca. 1600-1775",
-        "Colonial period, ca.1600-1775",
-        "19th century",
-        "17th Century"
+        "1533-1917"
       ],
       "collection_ids": [
         "ilmu-sosial"
       ],
-      "description": "A stark and allegorical tale of adultery, guilt, and social repression in Puritan New England, The Scarlet Letter is a foundational work of American literature. Nathaniel Hawthorne's exploration of the dichotomy between the public and private self, internal passion and external convention, gives us the unforgettable Hester Prynne, who discovers strength in the face of ostracism and emerges as a heroine ahead of her time.",
+      "description": "The Brothers Karamazov, Dostoevsky’s crowning achievement, is a tale of patricide and family rivalry that embodies the moral and spiritual dissolution of an entire society (Russia in the 1870s). It created a national furor comparable only to the excitement stirred by the publication, in 1866, of Crime and Punishment. To Dostoevsky, The Brothers Karamazov captured the quintessence of Russian character in all its exaltation, compassion, and profligacy. Significantly, the book was on Tolstoy’s…",
       "first_sentence": null,
-      "page_count": 334,
-      "reading_minutes": 601,
-      "duration_bucket": "medium",
+      "page_count": 888,
+      "reading_minutes": 1598,
+      "duration_bucket": "long",
       "assets": {
-        "epub_file": "scarletletter0000nath_g4v2.epub",
-        "pdf_file": "scarletletter0000nath_g4v2.pdf",
+        "epub_file": "polnoesobranesoc12unse.epub",
+        "pdf_file": "polnoesobranesoc12unse.pdf",
         "has_iiif": true
       }
     },
@@ -2601,8 +2732,7 @@
         "American fiction (fictional works by one author)",
         "American literature",
         "Boys",
-        "Child and youth fiction",
-        "Children's fiction"
+        "Child and youth fiction"
       ],
       "subject_places": [
         "Mississippi River",
@@ -2628,46 +2758,88 @@
       }
     },
     {
-      "ocaid": "bwb_KR-223-812",
-      "work_key": "/works/OL262460W",
+      "ocaid": "bwb_W9-CNP-717",
+      "work_key": "/works/OL102749W",
       "author_keys": [
-        "/authors/OL161167A"
+        "/authors/OL29497A"
       ],
-      "title": "The Lost World",
+      "title": "Moby Dick",
       "authors": [
-        "Arthur Conan Doyle"
+        "Herman Melville"
       ],
-      "first_publish_year": 1900,
-      "era": "1900-1929",
+      "first_publish_year": 1851,
+      "era": "1850-1899",
       "language": [
-        "eng"
+        "Eng"
       ],
-      "cover_id": 8231444,
+      "cover_id": 10544254,
       "subjects": [
-        "Adventure stories",
-        "Atlantis",
-        "Dinosaurs",
-        "Discovery and exploration",
-        "English Detective and mystery stories",
-        "Fiction"
+        "Adventure",
+        "Classic Literature"
       ],
       "subject_places": [
-        "South America",
-        "England",
-        "London"
+        "Massachusetts",
+        "Nantucket",
+        "New Bedford",
+        "Cape Horn",
+        "Cape of Good Hope",
+        "Atlantic Ocean"
       ],
-      "subject_times": [],
+      "subject_times": [
+        "19th century"
+      ],
       "collection_ids": [
-        "perjalanan"
+        "perjalanan",
+        "sastra-fiksi"
       ],
-      "description": "Journalist Ed Malone is looking for an adventure, and that's exactly what he finds when he meets the eccentric Professor Challenger - an adventure that leads Malone and his three companions deep into the Amazon jungle, to a lost world where dinosaurs roam free.",
+      "description": "\"Command the murderous chalices! Drink ye harpooners! Drink and swear, ye men that man the deathful whaleboat's bow -- Death to Moby Dick!\" So Captain Ahab binds his crew to fulfil his obsession -- the destruction of the great white whale. Under his lordly but maniacal command the Pequod's commercial mission is perverted to one of vengeance. To Ahab, the monster that destroyed his body is not a creature, but the symbol of \"some unknown but still reasoning thing.\" Uncowed by natural disasters…",
       "first_sentence": null,
-      "page_count": 230,
-      "reading_minutes": 414,
+      "page_count": 600,
+      "reading_minutes": 1080,
+      "duration_bucket": "long",
+      "assets": {
+        "epub_file": "bwb_W9-CNP-717.epub",
+        "pdf_file": "bwb_W9-CNP-717.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "cihm_77498",
+      "work_key": "/works/OL1099280W",
+      "author_keys": [
+        "/authors/OL113611A"
+      ],
+      "title": "Vingt mille lieues sous les mers",
+      "authors": [
+        "Jules Verne"
+      ],
+      "first_publish_year": 1870,
+      "era": "1850-1899",
+      "language": [
+        "fre"
+      ],
+      "cover_id": 6573517,
+      "subjects": [
+        "Science Fiction",
+        "Voyages and Travels"
+      ],
+      "subject_places": [],
+      "subject_times": [
+        "1870",
+        "19th century"
+      ],
+      "collection_ids": [
+        "perjalanan",
+        "sastra-fiksi"
+      ],
+      "description": "A nineteenth-century science fiction tale of an electric submarine, its eccentric captain, and undersea world, which anticipated many of the scientific achievements of the twentieth century.",
+      "first_sentence": null,
+      "page_count": 218,
+      "reading_minutes": 392,
       "duration_bucket": "medium",
       "assets": {
-        "epub_file": "bwb_KR-223-812.epub",
-        "pdf_file": "bwb_KR-223-812.pdf",
+        "epub_file": null,
+        "pdf_file": "cihm_77498.pdf",
         "has_iiif": true
       }
     },
@@ -2692,15 +2864,15 @@
         "genre:historical fiction",
         "Fiction",
         "Romance",
-        "Degeneration",
-        "Literature"
+        "Degeneration"
       ],
       "subject_places": [
         "Africa",
         "Congo (Democratic Republic)",
         "Congo River",
         "África",
-        "Afrique"
+        "Afrique",
+        "Zentralafrika"
       ],
       "subject_times": [
         "19th century"
@@ -2720,46 +2892,192 @@
       }
     },
     {
-      "ocaid": "malayarchipelago02wall",
-      "work_key": "/works/OL1463203W",
+      "ocaid": "lodysse02hom",
+      "work_key": "/works/OL61982W",
       "author_keys": [
-        "/authors/OL154978A"
+        "/authors/OL18404A"
       ],
-      "title": "The Malay Archipelago",
+      "title": "Ὀδύσσεια",
       "authors": [
-        "Alfred Russel Wallace"
+        "Ὅμηρος"
       ],
-      "first_publish_year": 1869,
-      "era": "1850-1899",
+      "first_publish_year": 1488,
+      "era": "pre-1800",
       "language": [
-        "ita",
-        "eng"
+        "fre"
       ],
-      "cover_id": 1056114,
+      "cover_id": 9045853,
       "subjects": [
-        "Description and travel",
-        "Ethnology",
-        "Journeys",
-        "Natural history",
-        "Travel",
-        "Zoology"
+        "Epic Poetry",
+        "Classical Literature",
+        "Mythology"
       ],
       "subject_places": [
-        "Malay Archipelago"
+        "Belluno",
+        "Italy",
+        "Troy (Extinct city)",
+        "Turkey"
       ],
-      "subject_times": [],
+      "subject_times": [
+        "Trojan War",
+        "Guerre de Troie"
+      ],
       "collection_ids": [
         "perjalanan",
-        "sejarah"
+        "sastra-fiksi"
       ],
-      "description": "The wisdom of peace and the absurdity of fighting are demonstrated in seventeen stories and poems by outstanding authors of today such as Jean Fritz, Milton Meltzer, and Nancy Willard, illustrated by famous illustrators such as Paul Zelinsky, the Dillons, and Maurice Sendak.",
+      "description": "The Odyssey (/ˈɒdəsi/; Greek: Ὀδύσσεια, Odýsseia) is one of two major ancient Greek epic poems attributed to Homer. It is, in part, a sequel to the Iliad, the other work ascribed to Homer. The poem is fundamental to the modern Western canon, and is the second oldest extant work of Western literature, the Iliad being the oldest. Scholars believe it was composed near the end of the 8th century BC, somewhere in Ionia, the Greek coastal region of Anatolia. .org/wiki/Odyssey",
       "first_sentence": null,
-      "page_count": 554,
-      "reading_minutes": 997,
+      "page_count": 270,
+      "reading_minutes": 486,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "lodysse02hom.epub",
+        "pdf_file": "lodysse02hom.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "tourofworldineig00vern_1",
+      "work_key": "/works/OL1100007W",
+      "author_keys": [
+        "/authors/OL113611A"
+      ],
+      "title": "Le Tour du Monde en Quatre-Vingts Jours",
+      "authors": [
+        "Jules Verne"
+      ],
+      "first_publish_year": 1872,
+      "era": "1850-1899",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 6976035,
+      "subjects": [
+        "Viajes alrededor del mundo",
+        "Translations into Gujarati",
+        "Fiction",
+        "Translations from French",
+        "Children's stories, French"
+      ],
+      "subject_places": [
+        "London",
+        "Suez",
+        "Bombay",
+        "Calcutta",
+        "Hong Kong",
+        "Yokahama"
+      ],
+      "subject_times": [
+        "19th century",
+        "1872",
+        "jin dai"
+      ],
+      "collection_ids": [
+        "perjalanan"
+      ],
+      "description": "Phileas Fogg, a very punctual man had broken into an argument while conversing about the recent bank robbery. To keep his word of proving that he would travel around the world in 80 days and win the bet, he sets on a long trip, where he is joined by a few other people on the way. A wonderful adventure is about to begin!",
+      "first_sentence": null,
+      "page_count": 330,
+      "reading_minutes": 594,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": null,
+        "pdf_file": "tourofworldineig00vern_1.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "variorumshakespe0010unse",
+      "work_key": "/works/OL259010W",
+      "author_keys": [
+        "/authors/OL9388A"
+      ],
+      "title": "A Midsummer Night's Dream",
+      "authors": [
+        "William Shakespeare"
+      ],
+      "first_publish_year": 1600,
+      "era": "pre-1800",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 7205924,
+      "subjects": [
+        "Drama",
+        "Courtship",
+        "Plays",
+        "Hippolyta (Greek mythology)",
+        "Theseus (Greek mythology)"
+      ],
+      "subject_places": [
+        "Athens (Greece)",
+        "Atenas (Grecia)",
+        "Israel",
+        "Athens",
+        "Greece",
+        "Ireland"
+      ],
+      "subject_times": [
+        "16th cent",
+        "20th century",
+        "1595"
+      ],
+      "collection_ids": [
+        "perjalanan"
+      ],
+      "description": "One night two young couples run into an enchanted forest in an attempt to escape their problems. But these four humans do not realize that the forest is filled with fairies and hobgoblins who love making mischief. When Oberon, the Fairy King, and his loyal hobgoblin servant, Puck, intervene in human affairs, the fate of these young couples is magically and hilariously transformed. Like a classic fairy tale, this retelling of William Shakespeare's most beloved comedy is perfect for older…",
+      "first_sentence": "Now, fair Hippolyta, our nuptial hour",
+      "page_count": 404,
+      "reading_minutes": 727,
       "duration_bucket": "long",
       "assets": {
-        "epub_file": "malayarchipelago02wall.epub",
-        "pdf_file": "malayarchipelago02wall.pdf",
+        "epub_file": null,
+        "pdf_file": "variorumshakespe0010unse.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "voyageaucentrede0000vern_k5b6",
+      "work_key": "/works/OL1099513W",
+      "author_keys": [
+        "/authors/OL113611A"
+      ],
+      "title": "Voyage au Centre de la Terre",
+      "authors": [
+        "Jules Verne"
+      ],
+      "first_publish_year": 1867,
+      "era": "1850-1899",
+      "language": [
+        "fre"
+      ],
+      "cover_id": 5890987,
+      "subjects": [
+        "Fiction",
+        "Science fiction",
+        "Imaginary Voyages",
+        "Imaginary voyages in fiction",
+        "Explorers in fiction"
+      ],
+      "subject_places": [
+        "Iceland",
+        "Snæfelljökull"
+      ],
+      "subject_times": [
+        "19th century"
+      ],
+      "collection_ids": [
+        "perjalanan"
+      ],
+      "description": "Three explorers descend to the center of the earth, where they encounter tumultuous storms, wild prehistoric animals, and fierce cavemen.",
+      "first_sentence": null,
+      "page_count": 422,
+      "reading_minutes": 760,
+      "duration_bucket": "long",
+      "assets": {
+        "epub_file": "voyageaucentrede0000vern_k5b6.epub",
+        "pdf_file": "voyageaucentrede0000vern_k5b6.pdf",
         "has_iiif": true
       }
     },
@@ -2784,8 +3102,7 @@
         "Ancient Philosophy",
         "Poetry",
         "Translations into English",
-        "Translations into Italian",
-        "Philosophy"
+        "Translations into Italian"
       ],
       "subject_places": [],
       "subject_times": [],
@@ -2804,44 +3121,95 @@
       }
     },
     {
-      "ocaid": "metaphysicsofari00aris",
-      "work_key": "/works/OL151515W",
+      "ocaid": "heartofthoreausj00thor_0",
+      "work_key": "/works/OL55611W",
       "author_keys": [
-        "/authors/OL22105A"
+        "/authors/OL19690A"
       ],
-      "title": "La Poetica",
+      "title": "Journal",
       "authors": [
-        "Aristotle"
+        "Henry David Thoreau"
       ],
-      "first_publish_year": 1479,
-      "era": "pre-1800",
+      "first_publish_year": 1906,
+      "era": "1900-1929",
       "language": [
         "eng"
       ],
-      "cover_id": 129771,
+      "cover_id": 308595,
       "subjects": [
-        "Metaphysics",
-        "Early works to 1800",
-        "Metaphysica (Aristoteles)",
-        "Ethics, greece",
-        "Athens (greece), politics and government",
-        "Meteorology, early works to 1800"
+        "Diaries",
+        "American Authors",
+        "Birds",
+        "Landscapes",
+        "Landscape"
       ],
-      "subject_places": [],
+      "subject_places": [
+        "United States",
+        "New England",
+        "Massachusetts",
+        "Concord"
+      ],
       "subject_times": [
-        "Ancient Greece"
+        "19th century",
+        "19e siècle"
       ],
       "collection_ids": [
         "sains-alam"
       ],
-      "description": "Few, if any, writers in history have made major contributions to as many fields of knowledge as Aristotle... 'If there are two definitive features of ancient Greek civilization,' writes Hugh Lawson-Tancred in his wide-ranging Introduction, 'they are articulacy and competition.' In the city-states oratorical competence was an essential asset for politicians in the Assemblies and Councils and even for ordinary citizens in the courts of law. In response, the technique of rhetoric rapidly…",
+      "description": "The conflict between scientific observation and poetry, reflections on abolition, transcendental philosophy, other concerns are explored in this superb general selection from Thoreau{u2019}s voluminous Journal. Here are \"...the choicest fruits of Thoreau...\"{u2014}Nation.",
       "first_sentence": null,
-      "page_count": 540,
-      "reading_minutes": 972,
+      "page_count": 386,
+      "reading_minutes": 695,
       "duration_bucket": "long",
       "assets": {
-        "epub_file": "metaphysicsofari00aris.epub",
-        "pdf_file": "metaphysicsofari00aris.pdf",
+        "epub_file": null,
+        "pdf_file": "heartofthoreausj00thor_0.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "journaldarwin00darwiala",
+      "work_key": "/works/OL515065W",
+      "author_keys": [
+        "/authors/OL35839A"
+      ],
+      "title": "Charles Darwin's The Voyage of the Beagle:",
+      "authors": [
+        "Charles Darwin"
+      ],
+      "first_publish_year": 1839,
+      "era": "1800-1849",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 12973721,
+      "subjects": [
+        "Long Now Manual for Civilization",
+        "Diaries",
+        "Travel",
+        "Naturalists",
+        "Naturalistes"
+      ],
+      "subject_places": [
+        "Chile",
+        "Patagonia (Argentina and Chile)",
+        "South America",
+        "Galapagos Islands"
+      ],
+      "subject_times": [
+        "19th century"
+      ],
+      "collection_ids": [
+        "sains-alam"
+      ],
+      "description": "I have stated in the preface to the first Edition of this work, and in the Zoology of the Voyage of the Beagle, that it was in consequence of a wish expressed by Captain Fitz Roy, of having some scientific person on board, accompanied by an offer from him of giving up part of his own accommodations, that I volunteered my services, which received, through the kindness of the hydrographer, Captain Beaufort, the sanction of the Lords of the Admiralty.",
+      "first_sentence": null,
+      "page_count": 546,
+      "reading_minutes": 983,
+      "duration_bucket": "long",
+      "assets": {
+        "epub_file": null,
+        "pdf_file": "journaldarwin00darwiala.pdf",
         "has_iiif": true
       }
     },
@@ -2866,8 +3234,7 @@
         "Art",
         "Art, Greco-Roman",
         "Astronomy",
-        "Cosmography",
-        "Early works to 1800"
+        "Cosmography"
       ],
       "subject_places": [],
       "subject_times": [
@@ -2904,7 +3271,7 @@
       ],
       "cover_id": 7153600,
       "subjects": [
-        "Science",
+        "Natural History",
         "Biology",
         "Evolution"
       ],
@@ -2935,48 +3302,43 @@
       }
     },
     {
-      "ocaid": "polnoesobranesoc12unse",
-      "work_key": "/works/OL10432709W",
+      "ocaid": "poeticalworksofp00shelrich",
+      "work_key": "/works/OL14853463W",
       "author_keys": [
-        "/authors/OL22242A"
+        "/authors/OL20743A"
       ],
-      "title": "Братья Карамазовы",
+      "title": "Poems",
       "authors": [
-        "Фёдор Достоевский"
+        "Percy Bysshe Shelley"
       ],
-      "first_publish_year": 1880,
-      "era": "1850-1899",
+      "first_publish_year": 1800,
+      "era": "1800-1849",
       "language": [
-        "rus"
+        "eng"
       ],
-      "cover_id": 8272336,
+      "cover_id": 8231548,
       "subjects": [
-        "Literature - Classics / Criticism",
-        "Russian",
-        "Literature: Classics",
-        "Classics",
-        "Literary",
-        "19th century fiction"
+        "Children's poetry, English",
+        "English Manuscripts",
+        "English poetry",
+        "Facsimiles",
+        "German poetry"
       ],
-      "subject_places": [
-        "Russia",
-        "Russia (Federation)"
-      ],
+      "subject_places": [],
       "subject_times": [
-        "1533-1917"
+        "19th century"
       ],
       "collection_ids": [
-        "sains-alam",
-        "sejarah"
+        "sains-alam"
       ],
-      "description": "The Brothers Karamazov, Dostoevsky’s crowning achievement, is a tale of patricide and family rivalry that embodies the moral and spiritual dissolution of an entire society (Russia in the 1870s). It created a national furor comparable only to the excitement stirred by the publication, in 1866, of Crime and Punishment. To Dostoevsky, The Brothers Karamazov captured the quintessence of Russian character in all its exaltation, compassion, and profligacy. Significantly, the book was on Tolstoy’s…",
+      "description": "A brief introduction to the life of Shelley, called the poet of \"uncompromising spirit,\" and his most praised works, some extracted from the whole, others presented in full.",
       "first_sentence": null,
-      "page_count": 888,
-      "reading_minutes": 1598,
+      "page_count": 486,
+      "reading_minutes": 875,
       "duration_bucket": "long",
       "assets": {
-        "epub_file": "polnoesobranesoc12unse.epub",
-        "pdf_file": "polnoesobranesoc12unse.pdf",
+        "epub_file": null,
+        "pdf_file": "poeticalworksofp00shelrich.pdf",
         "has_iiif": true
       }
     },
@@ -3001,8 +3363,7 @@
         "English Bible plays",
         "Fiction",
         "British and irish drama (dramatic works by one author)",
-        "English drama",
-        "Art"
+        "English drama"
       ],
       "subject_places": [],
       "subject_times": [
@@ -3044,21 +3405,22 @@
         "Voyages and travels",
         "History",
         "Mongols",
-        "Early works to 1800",
-        "Chinese Inscriptions"
+        "Early works to 1800"
       ],
       "subject_places": [
         "Asia",
         "Italy",
         "Mongol Empire",
         "Mongols",
-        "China"
+        "China",
+        "Mongolia"
       ],
       "subject_times": [
         "Early works to 1800",
         "To 1500",
         "To 1900",
-        "Before 1450"
+        "Before 1450",
+        "Before 1500"
       ],
       "collection_ids": [
         "sains-alam"
@@ -3071,6 +3433,100 @@
       "assets": {
         "epub_file": "travelsofmarc00polo.epub",
         "pdf_file": "travelsofmarc00polo.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "waldenorlifei00thor",
+      "work_key": "/works/OL55649W",
+      "author_keys": [
+        "/authors/OL19690A"
+      ],
+      "title": "Walden",
+      "authors": [
+        "Henry David Thoreau"
+      ],
+      "first_publish_year": 1854,
+      "era": "1850-1899",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 11248037,
+      "subjects": [
+        "Biography",
+        "Homes and haunts",
+        "American Authors",
+        "Social life and customs",
+        "Solitude"
+      ],
+      "subject_places": [
+        "Massachusetts",
+        "Walden Woods",
+        "Walden Woods (Mass.)",
+        "Walden Pond Region (Middlesex County, Mass.)",
+        "Walden Pond Region (Middlesex County)",
+        "Walden"
+      ],
+      "subject_times": [
+        "19th century",
+        "1854",
+        "19e siècle"
+      ],
+      "collection_ids": [
+        "sains-alam"
+      ],
+      "description": "Walden first published in 1854 as Walden; or, Life in the Woods) is a book by American transcendentalist writer Henry David Thoreau. The text is a reflection upon the author's simple living in natural surroundings. The work is part personal declaration of independence, social experiment, voyage of spiritual discovery, satire, and—to some degree—a manual for self-reliance. Walden details Thoreau's experiences over the course of two years, two months, and two days in a cabin he built near Walden…",
+      "first_sentence": null,
+      "page_count": 384,
+      "reading_minutes": 691,
+      "duration_bucket": "long",
+      "assets": {
+        "epub_file": "waldenorlifei00thor.epub",
+        "pdf_file": "waldenorlifei00thor.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "2tragedyofromeoj00shakuoft",
+      "work_key": "/works/OL362427W",
+      "author_keys": [
+        "/authors/OL9388A"
+      ],
+      "title": "Romeo and Juliet",
+      "authors": [
+        "William Shakespeare"
+      ],
+      "first_publish_year": 1597,
+      "era": "pre-1800",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 8257991,
+      "subjects": [
+        "Classical Literature",
+        "British and irish drama (dramatic works by one author)",
+        "Conflicto entre generaciones",
+        "Conflict of generations",
+        "Drama"
+      ],
+      "subject_places": [
+        "Italy",
+        "Verona",
+        "Verona (Italy)"
+      ],
+      "subject_times": [],
+      "collection_ids": [
+        "sastra-fiksi",
+        "seni-arsitektur"
+      ],
+      "description": "Romeo and Juliet is a tragedy written by William Shakespeare early in his career about two young Italian star-crossed lovers whose deaths ultimately reconcile their feuding families. It was among Shakespeare's most popular plays during his lifetime and, along with Hamlet, is one of his most frequently performed plays. Today, the title characters are regarded as archetypal young lovers.",
+      "first_sentence": null,
+      "page_count": 200,
+      "reading_minutes": 360,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "2tragedyofromeoj00shakuoft.epub",
+        "pdf_file": "2tragedyofromeoj00shakuoft.pdf",
         "has_iiif": true
       }
     },
@@ -3114,7 +3570,7 @@
         "sastra-fiksi"
       ],
       "description": "The Adventures of Sherlock Holmes is a collection of twelve short stories by Arthur Conan Doyle, first published on 14 October 1892. It contains the earliest short stories featuring the consulting detective Sherlock Holmes, which had been published in twelve monthly issues of The Strand Magazine from July 1891 to June 1892. The stories are collected in the same sequence, which is not supported by any fictional chronology. The only characters common to all twelve are Holmes and Dr. Watson and…",
-      "first_sentence": "Para Sherlock Holmes, ela é sempre a mulher.",
+      "first_sentence": null,
       "page_count": 338,
       "reading_minutes": 608,
       "duration_bucket": "medium",
@@ -3172,88 +3628,51 @@
       }
     },
     {
-      "ocaid": "bwb_W9-CNP-717",
-      "work_key": "/works/OL102749W",
+      "ocaid": "crime_and_punishment_0902_librivox",
+      "work_key": "/works/OL166894W",
       "author_keys": [
-        "/authors/OL29497A"
+        "/authors/OL22242A"
       ],
-      "title": "Moby Dick",
+      "title": "Преступление и наказание",
       "authors": [
-        "Herman Melville"
+        "Фёдор Достоевский"
       ],
-      "first_publish_year": 1851,
+      "first_publish_year": 1866,
       "era": "1850-1899",
       "language": [
-        "Eng"
+        "eng"
       ],
-      "cover_id": 10544254,
+      "cover_id": 9411873,
       "subjects": [
-        "Adventure",
-        "Classic Literature"
+        "English Translations",
+        "Russian literature",
+        "Novela psicológica",
+        "Fiction",
+        "Translations into Yiddish"
       ],
       "subject_places": [
-        "Massachusetts",
-        "Nantucket",
-        "New Bedford",
-        "Cape Horn",
-        "Cape of Good Hope",
-        "Atlantic Ocean"
+        "Russia",
+        "Russia (Federation)",
+        "Saint Petersburg",
+        "Saint Petersburg (Russia)",
+        "San Petersburgo (Rusia)",
+        "St. Petersburg Russia"
       ],
       "subject_times": [
+        "1533-1917",
         "19th century"
       ],
       "collection_ids": [
-        "sastra-fiksi",
-        "perjalanan"
+        "sastra-fiksi"
       ],
-      "description": "\"Command the murderous chalices! Drink ye harpooners! Drink and swear, ye men that man the deathful whaleboat's bow -- Death to Moby Dick!\" So Captain Ahab binds his crew to fulfil his obsession -- the destruction of the great white whale. Under his lordly but maniacal command the Pequod's commercial mission is perverted to one of vengeance. To Ahab, the monster that destroyed his body is not a creature, but the symbol of \"some unknown but still reasoning thing.\" Uncowed by natural disasters…",
+      "description": "From (https://en. .org/wiki/Crime and Punishment): Crime and Punishment (Russian: Преступлéние и наказáние, tr. Prestupleniye i nakazaniye; IPA: \\[prʲɪstʊˈplʲenʲə ɪ nəkɐˈzanʲə\\]) is a novel by the Russian author Fyodor Dostoyevsky. It was first published in the literary journal The Russian Messenger in twelve monthly installments during 1866.1 It was later published in a single volume. It is the second of Dostoyevsky's full-length novels following his return from ten years of exile in Siberia.…",
       "first_sentence": null,
-      "page_count": 600,
-      "reading_minutes": 1080,
-      "duration_bucket": "long",
-      "assets": {
-        "epub_file": "bwb_W9-CNP-717.epub",
-        "pdf_file": "bwb_W9-CNP-717.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "cihm_77498",
-      "work_key": "/works/OL1099280W",
-      "author_keys": [
-        "/authors/OL113611A"
-      ],
-      "title": "Vingt mille lieues sous les mers",
-      "authors": [
-        "Jules Verne"
-      ],
-      "first_publish_year": 1870,
-      "era": "1850-1899",
-      "language": [
-        "fre"
-      ],
-      "cover_id": 6573517,
-      "subjects": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "subject_places": [],
-      "subject_times": [
-        "1870",
-        "19th century"
-      ],
-      "collection_ids": [
-        "sastra-fiksi",
-        "perjalanan"
-      ],
-      "description": "A nineteenth-century science fiction tale of an electric submarine, its eccentric captain, and undersea world, which anticipated many of the scientific achievements of the twentieth century.",
-      "first_sentence": null,
-      "page_count": 218,
-      "reading_minutes": 392,
-      "duration_bucket": "medium",
+      "page_count": null,
+      "reading_minutes": null,
+      "duration_bucket": "unknown",
       "assets": {
         "epub_file": null,
-        "pdf_file": "cihm_77498.pdf",
+        "pdf_file": "crime_punishment_1006.pdf",
         "has_iiif": true
       }
     },
@@ -3363,8 +3782,8 @@
       "authors": [
         "H. G. Wells"
       ],
-      "first_publish_year": null,
-      "era": "unknown",
+      "first_publish_year": 1906,
+      "era": "1900-1929",
       "language": [
         "fre"
       ],
@@ -3386,6 +3805,59 @@
       "assets": {
         "epub_file": "laguerredesmonde00well.epub",
         "pdf_file": "laguerredesmonde00well.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "littlewomencompl0000loui",
+      "work_key": "/works/OL29983W",
+      "author_keys": [
+        "/authors/OL26680A"
+      ],
+      "title": "Little Women",
+      "authors": [
+        "Louisa May Alcott"
+      ],
+      "first_publish_year": 1848,
+      "era": "1800-1849",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 8775559,
+      "subjects": [
+        "Romans",
+        "Jeunes filles",
+        "Soeurs",
+        "Sisters",
+        "Young women"
+      ],
+      "subject_places": [
+        "Nouvelle-Angleterre",
+        "New England",
+        "Nueva Inglaterra",
+        "United States",
+        "Concord",
+        "Massachusetts"
+      ],
+      "subject_times": [
+        "19th century",
+        "Civil War, 1861-1865",
+        "Siglo XIX",
+        "Jin dai .",
+        "Jindai",
+        "1868-"
+      ],
+      "collection_ids": [
+        "sastra-fiksi"
+      ],
+      "description": "Louisa May Alcotts classic novel, set during the Civil War, has always captivated even the most reluctant readers. Little girls, especially, love following the adventures of the four March sisters--Meg, Beth, Amy, and most of all, the tomboy Jo--as they experience the joys and disappointments, tragedies and triumphs, of growing up. This simpler version captures all the charm and warmth of the original.",
+      "first_sentence": null,
+      "page_count": 466,
+      "reading_minutes": 839,
+      "duration_bucket": "long",
+      "assets": {
+        "epub_file": "littlewomencompl0000loui.epub",
+        "pdf_file": "littlewomencompl0000loui.pdf",
         "has_iiif": true
       }
     },
@@ -3420,7 +3892,7 @@
         "sastra-fiksi"
       ],
       "description": "The Time Traveller, a dreamer obsessed with traveling through time, builds himself a time machine and, much to his surprise, travels over 800,000 years into the future. He lands in the year 802701: the world has been transformed by a society living in apparent harmony and bliss, but as the Traveler stays in the future he discovers a hidden barbaric and depraved subterranean class. Wells's transparent commentary on the capitalist society was an instant bestseller and launched the time-travel…",
-      "first_sentence": "The Time Traveller (for so it will be convenient to speak of him) was expounding a recondite matter to us.",
+      "first_sentence": null,
       "page_count": 234,
       "reading_minutes": 421,
       "duration_bucket": "medium",
@@ -3439,51 +3911,230 @@
       }
     },
     {
-      "ocaid": "communistmanifes00marx_490",
-      "work_key": "/works/OL629052W",
+      "ocaid": "wutheringheights0000kesh",
+      "work_key": "/works/OL21177W",
       "author_keys": [
-        "/authors/OL48230A",
-        "/authors/OL1368A"
+        "/authors/OL24529A"
       ],
-      "title": "Manifest der Kommunistischen Partei",
+      "title": "Wuthering Heights",
       "authors": [
-        "Karl Marx",
-        "Friedrich Engels"
+        "Emily Brontë"
       ],
-      "first_publish_year": 1848,
+      "first_publish_year": 1846,
       "era": "1800-1849",
       "language": [
-        "eng",
-        "ger"
+        "eng"
       ],
-      "cover_id": 11048623,
+      "cover_id": 12818862,
       "subjects": [
-        "Communism",
-        "Sources",
-        "Capitalism",
-        "Socialism",
-        "Social conflict",
-        "Marxism"
+        "form:novel",
+        "genre:tragedy",
+        "genre:gothic",
+        "British and irish fiction (fictional works by one author)",
+        "Children's fiction"
       ],
       "subject_places": [
-        "Germany",
-        "France"
+        "England",
+        "Yorkshire",
+        "Northern England",
+        "Wuthering Heights",
+        "Thrushcross Grange",
+        "Yorkshire (England)"
       ],
       "subject_times": [
-        "February Revolution, 1848",
+        "1801",
+        "19th Century",
+        "Siglo XIX",
+        "Jin dai",
+        "Jindai",
+        "19e siècle"
+      ],
+      "collection_ids": [
+        "sastra-fiksi"
+      ],
+      "description": "Wuthering Heights is an 1847 novel by Emily Brontë, initially published under the pseudonym Ellis Bell. It concerns two families of the landed gentry living on the West Yorkshire moors, the Earnshaws and the Lintons, and their turbulent relationships with Earnshaw's adopted son, Heathcliff. The novel was influenced by Romanticism and Gothic fiction.",
+      "first_sentence": "1801.-I have just returned from a visit to my landlord-the solitary neighbour that I shall be troubled with.",
+      "page_count": 394,
+      "reading_minutes": 709,
+      "duration_bucket": "long",
+      "assets": {
+        "epub_file": "wutheringheights0000kesh.epub",
+        "pdf_file": "wutheringheights0000kesh.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "2015ThinkPython",
+      "work_key": "/works/OL16976951W",
+      "author_keys": [
+        "/authors/OL6815485A",
+        "/authors/OL12493148A"
+      ],
+      "title": "Think Python",
+      "authors": [
+        "Allen B. Downey",
+        "Allen Downey"
+      ],
+      "first_publish_year": 2009,
+      "era": "1930-plus",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 7363360,
+      "subjects": [
+        "Computer programming",
+        "Software architecture",
+        "COMPUTERS / Programming Languages / C#",
+        "COMPUTERS / Programming Languages / Pascal",
+        "COMPUTERS / Programming Languages / Java"
+      ],
+      "subject_places": [],
+      "subject_times": [],
+      "collection_ids": [
+        "sejarah"
+      ],
+      "description": "If you want to learn how to program, working with Python is an excellent way to start. This hands-on guide takes you through the language one step at a time, beginning with basic programming concepts before moving on to functions, recursion, data structures, and object-oriented design. Through exercises in each chapter, you’ll try out programming concepts as you learn them. Think Python is ideal for students at the high school or college level, as well as self-learners, home-schooled students…",
+      "first_sentence": null,
+      "page_count": null,
+      "reading_minutes": null,
+      "duration_bucket": "unknown",
+      "assets": {
+        "epub_file": "2015_think-python_how-to-think-like-a-computer-scientist.epub",
+        "pdf_file": "2015_think-python_how-to-think-like-a-computer-scientist.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "alhambrabyirving0000wash_z7n6",
+      "work_key": "/works/OL63996W",
+      "author_keys": [
+        "/authors/OL19725A"
+      ],
+      "title": "The Alhambra",
+      "authors": [
+        "Washington Irving"
+      ],
+      "first_publish_year": 1800,
+      "era": "1800-1849",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 8237030,
+      "subjects": [
+        "Alhambra",
+        "Alhambra (Granada, España)",
+        "Alhambra (Granada, Spain)",
+        "Cuentos populares árabes",
+        "Fiction"
+      ],
+      "subject_places": [
+        "Alhambra",
+        "Alhambra (Granada, Spain)",
+        "Arab countries",
+        "Granada",
+        "Spain",
+        "España"
+      ],
+      "subject_times": [],
+      "collection_ids": [
+        "sejarah"
+      ],
+      "description": "Verhalen over het gebouwencomplex in Granada, dat eigendom was van de laatste islamitische vorsten in Spanje.",
+      "first_sentence": null,
+      "page_count": 388,
+      "reading_minutes": 698,
+      "duration_bucket": "long",
+      "assets": {
+        "epub_file": null,
+        "pdf_file": "alhambrabyirving0000wash_z7n6.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "bwb_T4-AKA-850",
+      "work_key": "/works/OL38684W",
+      "author_keys": [
+        "/authors/OL19441A"
+      ],
+      "title": "Lord Jim",
+      "authors": [
+        "Joseph Conrad"
+      ],
+      "first_publish_year": 1899,
+      "era": "1850-1899",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 8236295,
+      "subjects": [
+        "Fiction",
+        "British",
+        "Officers",
+        "Merchant marine",
+        "Atonement"
+      ],
+      "subject_places": [
+        "Dutch East Indies",
+        "Indonesia"
+      ],
+      "subject_times": [
         "19th century"
       ],
       "collection_ids": [
         "sejarah"
       ],
-      "description": "Available under a Creative Commons Attribution-ShareAlike License: http://www.marxists.org/archive/marx/works/1848/communist-manifesto/ One of the most influential political tracts ever published this short book succinctly explains the aims and purpose of the Communist League of the 19th century, giving the author’s theories of the class struggle which they assumed would inevitably lead to world wide communism. Full text available at Project Gutenberg too…",
+      "description": "This compact novel, completed in 1900, as with so many of the great novels of the time, is at its baseline a book of the sea. An English boy in a simple town has dreams bigger than the outdoors and embarks at an early age into the sailor's life. The waters he travels reward him with the ability to explore the human spirit, while Joseph Conrad launches the story into both an exercise of his technical prowess and a delicately crafted picture of a character who reaches the status of a literary…",
       "first_sentence": null,
-      "page_count": 44,
-      "reading_minutes": 79,
-      "duration_bucket": "short",
+      "page_count": 444,
+      "reading_minutes": 799,
+      "duration_bucket": "long",
       "assets": {
-        "epub_file": null,
-        "pdf_file": null,
+        "epub_file": "bwb_T4-AKA-850.epub",
+        "pdf_file": "bwb_T4-AKA-850.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "cu31924024920492",
+      "work_key": "/works/OL28577W",
+      "author_keys": [
+        "/authors/OL26460A"
+      ],
+      "title": "The Souls of Black Folk",
+      "authors": [
+        "W. E. B. Du Bois"
+      ],
+      "first_publish_year": 1903,
+      "era": "1900-1929",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 6564090,
+      "subjects": [
+        "African Americans",
+        "Race relations",
+        "History",
+        "Afro-Americans",
+        "Intellectual life"
+      ],
+      "subject_places": [
+        "United States",
+        "Schwarze"
+      ],
+      "subject_times": [
+        "Geschichte 1903"
+      ],
+      "collection_ids": [
+        "sejarah"
+      ],
+      "description": "Du Bois' 1903 collection of essays is a thoughtful, articulate exploration of the moral and intellectual issues surrounding the perception of blacks within American society.",
+      "first_sentence": "BETWEEN me and the other world there is ever an unasked question: unasked by some through feelings of delicacy; by others through the difficulty of rightly framing it.",
+      "page_count": 288,
+      "reading_minutes": 518,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "cu31924024920492.epub",
+        "pdf_file": "cu31924024920492.pdf",
         "has_iiif": true
       }
     },
@@ -3509,8 +4160,7 @@
         "genre:history",
         "Ancient History",
         "History",
-        "Early works to 1800",
-        "Plataea, Battle of, Plataiai, Greece, 479 B.C."
+        "Early works to 1800"
       ],
       "subject_places": [
         "Greece",
@@ -3522,7 +4172,9 @@
         "To 146 B.C.",
         "Persian Wars, 500-449 B.C.",
         "Peloponnesian War, 431-404 B.C.",
-        "Ionian Revolt, 499-494 B.C."
+        "Ionian Revolt, 499-494 B.C.",
+        "To 168 B.C.",
+        "Persian Wars, 500-449"
       ],
       "collection_ids": [
         "sejarah"
@@ -3539,329 +4191,338 @@
       }
     },
     {
-      "ocaid": "historyofegyptch04maspuoft",
-      "work_key": "/works/OL1101827W",
+      "ocaid": "lettersofjavanes00kart",
+      "work_key": "/works/OL1628788W",
       "author_keys": [
-        "/authors/OL113738A"
+        "/authors/OL180332A"
       ],
-      "title": "History of Egypt, Chaldea, Syria, Babylonia, And Assyria",
+      "title": "Door duisternis tot licht",
       "authors": [
-        "Gaston Maspero"
+        "Kartini Raden Adjeng"
       ],
-      "first_publish_year": 1901,
+      "first_publish_year": 1912,
       "era": "1900-1929",
       "language": [
         "eng"
       ],
-      "cover_id": 5570337,
+      "cover_id": 1554059,
       "subjects": [
-        "Ancient History",
-        "Ancient Civilization",
-        "History"
+        "Correspondence",
+        "Feminists",
+        "Social conditions",
+        "Women",
+        "Women, indonesia, java"
       ],
       "subject_places": [
-        "Egypt",
-        "Middle East"
-      ],
-      "subject_times": [
-        "To 640 A.D."
-      ],
-      "collection_ids": [
-        "sejarah"
-      ],
-      "description": null,
-      "first_sentence": null,
-      "page_count": 442,
-      "reading_minutes": 796,
-      "duration_bucket": "long",
-      "assets": {
-        "epub_file": "historyofegyptch04maspuoft.epub",
-        "pdf_file": "historyofegyptch04maspuoft.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "romanempire03gibbuoft",
-      "work_key": "/works/OL1285005W",
-      "author_keys": [
-        "/authors/OL130168A"
-      ],
-      "title": "History of the Decline and Fall of the Roman Empire Complete and Unabridged",
-      "authors": [
-        "Edward Gibbon"
-      ],
-      "first_publish_year": 1776,
-      "era": "pre-1800",
-      "language": [
-        "spa",
-        "grc",
-        "eng"
-      ],
-      "cover_id": 5978577,
-      "subjects": [
-        "C.",
-        "20 av. J.",
-        "Open Library Staff Picks",
-        "Histoire",
-        "Ancient History",
-        "Historia"
-      ],
-      "subject_places": [
-        "Rome",
-        "Byzantine Empire",
-        "Rome (Italy)"
-      ],
-      "subject_times": [
-        "Empire, 30 B.C.-476 A.D.",
-        "To 527",
-        "Empire, 30 B.C.-476 A.D"
-      ],
-      "collection_ids": [
-        "sejarah"
-      ],
-      "description": "Gibbon's masterpiece, which narrates the history of the Roman Empire from the second century a.d. to its collapse in the west in the fifth century and in the east in the fifteenth century, is widely considered the greatest work of history ever written. This abridgment retains the full scope of the original, but in a compass equivalent to a long novel. Casual readers now have access to the full sweep of Gibbon's narrative, while instructors and students have a volume that can be read in a…",
-      "first_sentence": null,
-      "page_count": 674,
-      "reading_minutes": 1213,
-      "duration_bucket": "long",
-      "assets": {
-        "epub_file": null,
-        "pdf_file": "romanempire03gibbuoft.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "xenophonsanabasi00xeno_3",
-      "work_key": "/works/OL687015W",
-      "author_keys": [
-        "/authors/OL54128A"
-      ],
-      "title": "Ἀνάβασις",
-      "authors": [
-        "Xenophon"
-      ],
-      "first_publish_year": 1623,
-      "era": "pre-1800",
-      "language": [
-        "grc",
-        "grc"
-      ],
-      "cover_id": 6133592,
-      "subjects": [
-        "History",
-        "Cyrus, the younger, approximately 423 b.c.-approximately 401 b.c.",
-        "Iran, history, to 640",
-        "Greece, history, to 146 b.c.",
-        "Historical geography",
-        "Early works to 1800"
-      ],
-      "subject_places": [
-        "Iran",
-        "Greece",
-        "Middle East",
-        "History",
-        "Irán"
-      ],
-      "subject_times": [
-        "To 640",
-        "Expedition of Cyrus, 401 B.C.",
-        "Persian Wars, 500-449 B.C.",
-        "To 640 A.D."
-      ],
-      "collection_ids": [
-        "sejarah"
-      ],
-      "description": "The Anabasis by Xenophon (c. 430-c. 354 BCE) is an eyewitness account of Greek mercenaries' challenging \"March Up-Country\" from Babylon back to the coast of Asia Minor under Xenophon's guidance in 401 BCE, after their leader Cyrus the Younger fell in a failed campaign against his brother.",
-      "first_sentence": null,
-      "page_count": 176,
-      "reading_minutes": 317,
-      "duration_bucket": "medium",
-      "assets": {
-        "epub_file": "xenophonsanabasi00xeno_3.epub",
-        "pdf_file": "xenophonsanabasi00xeno_3.pdf",
-        "has_iiif": true
-      }
-    },
-    {
-      "ocaid": "2tragedyofromeoj00shakuoft",
-      "work_key": "/works/OL362427W",
-      "author_keys": [
-        "/authors/OL9388A"
-      ],
-      "title": "Romeo and Juliet",
-      "authors": [
-        "William Shakespeare"
-      ],
-      "first_publish_year": 1597,
-      "era": "pre-1800",
-      "language": [
-        "eng"
-      ],
-      "cover_id": 8257991,
-      "subjects": [
-        "Classical Literature",
-        "British and irish drama (dramatic works by one author)",
-        "Conflicto entre generaciones",
-        "Conflict of generations",
-        "Drama",
-        "Drama inglés"
-      ],
-      "subject_places": [
-        "Italy",
-        "Verona",
-        "Verona (Italy)"
+        "Indonesia",
+        "Java"
       ],
       "subject_times": [],
       "collection_ids": [
-        "seni-arsitektur"
+        "sejarah"
       ],
-      "description": "Romeo and Juliet is a tragedy written by William Shakespeare early in his career about two young Italian star-crossed lovers whose deaths ultimately reconcile their feuding families. It was among Shakespeare's most popular plays during his lifetime and, along with Hamlet, is one of his most frequently performed plays. Today, the title characters are regarded as archetypal young lovers.",
+      "description": "Collection of letters of Kartini, a pioneer of women's rights for native Indonesians.",
       "first_sentence": null,
-      "page_count": 200,
-      "reading_minutes": 360,
+      "page_count": 340,
+      "reading_minutes": 612,
       "duration_bucket": "medium",
       "assets": {
-        "epub_file": "2tragedyofromeoj00shakuoft.epub",
-        "pdf_file": "2tragedyofromeoj00shakuoft.pdf",
+        "epub_file": "lettersofjavanes00kart.epub",
+        "pdf_file": "lettersofjavanes00kart.pdf",
         "has_iiif": true
       }
     },
     {
-      "ocaid": "isbn_9781496138422",
-      "work_key": "/works/OL78871W",
+      "ocaid": "levoyageetnauiga00piga",
+      "work_key": "/works/OL20207213W",
       "author_keys": [
-        "/authors/OL39732A"
+        "/authors/OL489211A"
       ],
-      "title": "Twelve years a slave",
+      "title": "Relazione del primo viaggio intorno al mondo",
       "authors": [
-        "Solomon Northup"
+        "Antonio Pigafetta"
       ],
-      "first_publish_year": 1853,
+      "first_publish_year": 1525,
+      "era": "pre-1800",
+      "language": [
+        "fre"
+      ],
+      "cover_id": 6779591,
+      "subjects": [
+        "History",
+        "Travel literature",
+        "Spanish Empire",
+        "Discovery and explorations",
+        "Exploration of the Pacific Ocean"
+      ],
+      "subject_places": [
+        "Maluku (Indonesia)",
+        "Pacific Ocean",
+        "America",
+        "Islas Molucas",
+        "Océano pacífico",
+        "América"
+      ],
+      "subject_times": [
+        "1519-1522"
+      ],
+      "collection_ids": [
+        "sejarah"
+      ],
+      "description": "Con la edición de la Relación del Primer viaje alrededor del Mundo. Noticias del Mundo Nuevo con las figuras de los países que se descubrieron señalados por Antonio Pigafetta. Vicentino. Caballero de Rodas , el lector está ante un libro de aventuras, que contiene la auténtica vivida por los los que lograron dar la vuelta a la tierra. Es mejor copiar a Ramusio que glosar sus palabras: «El viaje relaizado por los españoles alrededor del mundo es una de las cosas más grandes y maravillosas que se…",
+      "first_sentence": null,
+      "page_count": 174,
+      "reading_minutes": 313,
+      "duration_bucket": "medium",
+      "assets": {
+        "epub_file": "levoyageetnauiga00piga.epub",
+        "pdf_file": "levoyageetnauiga00piga.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "maxhavelaarorcof0000mult",
+      "work_key": "/works/OL658280W",
+      "author_keys": [
+        "/authors/OL51132A"
+      ],
+      "title": "Max Havelaar of de koffijveilingen der Nederlansche handelmaatschappij",
+      "authors": [
+        "Multatuli"
+      ],
+      "first_publish_year": 1868,
       "era": "1850-1899",
       "language": [
         "eng"
       ],
-      "cover_id": 14856045,
+      "cover_id": 4270871,
       "subjects": [
-        "Slavery",
-        "Plantation life",
-        "History",
-        "Biography",
-        "African Americans",
-        "Slaves"
+        "Colonies",
+        "Culture conflict",
+        "Dutch",
+        "Fiction",
+        "Coffee industry"
       ],
       "subject_places": [
-        "Louisiana",
-        "United States",
-        "Maryland",
-        "Baltimore",
-        "Mei guo"
+        "Indonesia",
+        "Java (Indonesia)",
+        "Oceania",
+        "East Indies",
+        "Netherlands"
       ],
       "subject_times": [
         "19th century",
-        "Antebellum",
-        "Jindai",
-        "Siglo XIX"
+        "1798-1942"
       ],
       "collection_ids": [
-        "seni-arsitektur"
+        "sejarah"
       ],
-      "description": "Twelve Years a Slave is a harrowing memoir about one of the darkest periods in American history. It recounts how Solomon Northup, born a free man in New York, was lured to Washington, D.C., in 1841 with the promise of fast money, then drugged and beaten and sold into slavery. He spent the next twelve years of his life in captivity on a Louisiana cotton plantation.",
+      "description": "Max Havelaar; or, The Coffee Auctions of the Dutch Trading Company (Dutch: Max Havelaar; of, De koffi-veilingen der Nederlandsche Handel-Maatschappy ) is an 1860 novel by Multatuli (the pen name of Eduard Douwes Dekker), which played a key role in shaping and modifying Dutch colonial policy in the Dutch East Indies in the nineteenth and early twentieth century. In the novel, the protagonist, Max Havelaar, tries to battle against a corrupt government system in Java, which was then a Dutch…",
       "first_sentence": null,
-      "page_count": 246,
-      "reading_minutes": 443,
+      "page_count": 338,
+      "reading_minutes": 608,
       "duration_bucket": "medium",
       "assets": {
-        "epub_file": "isbn_9781496138422.epub",
-        "pdf_file": "isbn_9781496138422.pdf",
+        "epub_file": "maxhavelaarorcof0000mult.epub",
+        "pdf_file": "maxhavelaarorcof0000mult.pdf",
         "has_iiif": true
       }
     },
     {
-      "ocaid": "mtamorphoses00ovid",
-      "work_key": "/works/OL15292640W",
+      "ocaid": "muqaddimatalalla008800",
+      "work_key": "/works/OL1597257W",
       "author_keys": [
-        "/authors/OL18770A"
+        "/authors/OL173442A",
+        "/authors/OL8013794A"
       ],
-      "title": "Metamorphoses",
+      "title": "The Muqaddimah, an introduction to history",
       "authors": [
-        "Ovid"
+        "Ibn Khaldūn",
+        "عبد الرحمن ابن خلدون Abdel Rahman Ibn Khaldun"
       ],
-      "first_publish_year": 1479,
-      "era": "pre-1800",
+      "first_publish_year": 1858,
+      "era": "1850-1899",
       "language": [
-        "fre"
+        "ara"
       ],
-      "cover_id": 7212118,
+      "cover_id": 440215,
       "subjects": [
-        "Poetry",
-        "Classical Mythology",
-        "Metamorphosis",
-        "Mythology",
-        "Latin Fables",
-        "Translations into English"
+        "Early works to 1800",
+        "Philosophy",
+        "Civilization",
+        "History",
+        "Arab countries"
       ],
       "subject_places": [
-        "Constanța",
-        "Romania",
-        "Rome"
+        "Islamic Empire",
+        "North Africa",
+        "Yemen",
+        "Yemen (Republic)"
       ],
       "subject_times": [
-        "Dawn of time-Roman antiquity"
+        "المطبعة الادبية بيروت لبنان 1900"
       ],
       "collection_ids": [
-        "seni-arsitektur"
+        "sejarah"
       ],
-      "description": "The Metamorphoses is a narrative poem penned by the Roman poet Ovid. Widely considered to be his ultimate work, comprising fifteen books and over 250 myths. The poem portrays a history of the world from creation up to the deification of Julius Caesar. Metamorphoses is viewed as one of the most influential works in Western culture, inspiring authors such as Dante, Shakespeare, Chaucer, and Boccaccio. It has also inspired countless works of art from various artists throughout the centuries.",
+      "description": "This prolegomenon was written in the 14th century by the Arab scholar Ibn Khaldūn, & laid the intellectual foundations for philosophy of history, sociology, ethnography & economics. This translation was first published in 1958 in three volumes.",
       "first_sentence": null,
-      "page_count": 462,
-      "reading_minutes": 832,
+      "page_count": 598,
+      "reading_minutes": 1076,
       "duration_bucket": "long",
       "assets": {
-        "epub_file": null,
-        "pdf_file": "mtamorphoses00ovid.pdf",
+        "epub_file": "muqaddimatalalla008800.epub",
+        "pdf_file": "muqaddimatalalla008800.pdf",
         "has_iiif": true
       }
     },
     {
-      "ocaid": "sevenlampsofarch017126mbp",
-      "work_key": "/works/OL88638W",
+      "ocaid": "pdfy-Q5RxkaoCNpvVPLTt",
+      "work_key": "/works/OL2693772W",
       "author_keys": [
-        "/authors/OL20108A"
+        "/authors/OL393705A",
+        "/authors/OL1542161A",
+        "/authors/OL6078930A",
+        "/authors/OL919011A"
       ],
-      "title": "The Seven Lamps of Architecture",
+      "title": "Confessions of an economic hit man",
       "authors": [
-        "John Ruskin"
+        "Perkins, John",
+        "John Perkins",
+        "John Perkins",
+        "Perkins, John"
       ],
-      "first_publish_year": 1800,
-      "era": "1800-1849",
+      "first_publish_year": 2004,
+      "era": "1930-plus",
       "language": [
-        "eng",
-        "ger",
-        "fre"
+        "spa"
       ],
-      "cover_id": 5790382,
+      "cover_id": 13977093,
       "subjects": [
-        "Architecture",
-        "Athena (Greek deity)",
-        "Conduct of life",
-        "Crystallography",
-        "Greek Art",
-        "Painting"
+        "Economistas",
+        "Intelligence officers",
+        "Imperialismo",
+        "Energy consultants",
+        "Compañías estadounidenses"
+      ],
+      "subject_places": [
+        "United States",
+        "Foreign countries",
+        "Developing countries",
+        "Estados Unidos",
+        "Países extranjeros",
+        "Países en desarrollo"
+      ],
+      "subject_times": [
+        "20th century",
+        "21st century",
+        "Siglo XX",
+        "Siglo XXI",
+        "21e siècle",
+        "20e siècle"
+      ],
+      "collection_ids": [
+        "sejarah"
+      ],
+      "description": "Sinhalese translation of a controversial book on the economic policies of U.S. government with respect to developing countries.",
+      "first_sentence": null,
+      "page_count": null,
+      "reading_minutes": null,
+      "duration_bucket": "unknown",
+      "assets": {
+        "epub_file": "221149361-Confesiones-de-Un-Gangster-Economico-Jhon-Perkins.epub",
+        "pdf_file": "221149361-Confesiones-de-Un-Gangster-Economico-Jhon-Perkins.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "sevenpillarsofwi00tela",
+      "work_key": "/works/OL830503W",
+      "author_keys": [
+        "/authors/OL70857A"
+      ],
+      "title": "Seven Pillars of Wisdom",
+      "authors": [
+        "T. E. Lawrence"
+      ],
+      "first_publish_year": 1905,
+      "era": "1900-1929",
+      "language": [
+        "eng"
+      ],
+      "cover_id": 1448352,
+      "subjects": [
+        "Arabs",
+        "Bedouins",
+        "Campaigns",
+        "Social life and customs",
+        "Wahhabis"
+      ],
+      "subject_places": [
+        "Arabian Peninsula",
+        "بيروت لبنان",
+        "Turkey",
+        "Middle East",
+        "Arabie",
+        "Turquie"
+      ],
+      "subject_times": [
+        "1963",
+        "20e siècle",
+        "20th century"
+      ],
+      "collection_ids": [
+        "sejarah"
+      ],
+      "description": "Seven Pillars of Wisdom is the autobiographical account of the experiences of British Army Colonel T. E. Lawrence (\"Lawrence of Arabia\") while serving as a military advisor to Bedouin forces during the Arab Revolt against the Ottoman Empire of 1916 to 1918. It was completed in February 1922, but first published in December 1926, originally published for the US market in 1927 as Revolt in the Desert and is the only version that was commercially released while he was alive. Seven Pillars of…",
+      "first_sentence": null,
+      "page_count": 784,
+      "reading_minutes": 1411,
+      "duration_bucket": "long",
+      "assets": {
+        "epub_file": "sevenpillarsofwi00tela.epub",
+        "pdf_file": "sevenpillarsofwi00tela.pdf",
+        "has_iiif": true
+      }
+    },
+    {
+      "ocaid": "sistemas-operativos-3-ed.-andrew-tanenbaum",
+      "work_key": "/works/OL1970688W",
+      "author_keys": [
+        "/authors/OL236786A",
+        "/authors/OL7863146A"
+      ],
+      "title": "Modern Operating Systems",
+      "authors": [
+        "Andrew S. Tanenbaum",
+        "Herbert Bos"
+      ],
+      "first_publish_year": 1992,
+      "era": "1930-plus",
+      "language": [
+        "spa"
+      ],
+      "cover_id": 9378721,
+      "subjects": [
+        "Besturingssystemen",
+        "İşletim sistemleri (Bilgisayarlar)",
+        "Operating systems (Computers)",
+        "ÇIðsletim sistemleri (Bilgisayarlar",
+        "Computers and IT"
       ],
       "subject_places": [],
       "subject_times": [],
       "collection_ids": [
-        "seni-arsitektur"
+        "sejarah"
       ],
-      "description": "Beauty, life, memory, obedience, power, sacrifice, and truth – these are the seven lamps of architecture. In this illustrated edition, Ruskin explains that the value of architecture hinges on both “the image it bears of the natural creation” and “the impression it receives from human power.”First published in 1880, The Seven Lamps of Architecture remains a primary reference on design at the turn of the nineteenth century while also establishing in print key elements of architecture that…",
+      "description": "Modern Operating Systems, Fourth Edition, is intended for introductory courses in Operating Systems in Computer Science, Computer Engineering, and Electrical Engineering programs. It also serves as a useful reference for OS professionals The widely anticipated revision of this worldwide best-seller incorporates the latest developments in operating systems (OS) technologies. The Fourth Edition includes up-to-date materials on relevant¿OS. Tanenbaum also provides information on current research…",
       "first_sentence": null,
-      "page_count": 225,
-      "reading_minutes": 405,
-      "duration_bucket": "medium",
+      "page_count": null,
+      "reading_minutes": null,
+      "duration_bucket": "unknown",
       "assets": {
-        "epub_file": null,
-        "pdf_file": "sevenlampsofarch017126mbp.pdf",
+        "epub_file": "Sistemas Operativos 3 ed. Andrew Tanenbaum.epub",
+        "pdf_file": "Sistemas Operativos 3 ed. Andrew Tanenbaum.pdf",
         "has_iiif": true
       }
     }
